@@ -333,6 +333,24 @@ partis en version courte sur Facebook et Instagram les 24, 25 et 26 novembre (73
 - **La question à poser au propriétaire** (choix) : couper le reste du stock pour Facebook et Instagram, refaire
   l'essai sur trois autres shorts, ou en rester au short entier.
 
+### Couper la fin des vidéos thématiques sur YouTube ? (question du propriétaire, 2026-11-28)
+
+Son idée : « personne ne regarde la fin, la supprimer augmenterait la rétention ». Lue sur `youtube-detail.json` du
+2026-11-28 (8 shorts thématiques entiers de 94 à 125 s, `retention` : fraction des vues encore là, par centième) :
+
+- **On perd les gens au début, pas à la fin** : en médiane, 65 % encore là au quart, 39 % aux trois quarts, 23 % à la
+  dernière seconde ; **de ceux encore là aux trois quarts, 70 % vont jusqu'au bout**. Le premier quart va de 85 %
+  (« They walked out of the Friday sermon ») à 25 % (« Why did he tear a hole in the boat? »).
+- **Couper les 10 dernières secondes** (annonce et « تابعنا… ») : « % regardé » médian de 55,5 à 57,5 (+ 2 points,
+  l'effet mécanique), 3 s regardées de moins par vue. Une chute nette n'y est visible que sur deux shorts : « One sentence
+  could have disproved the Quran » (42 → 24 % sur « الحلقة الجاية… تابعنا ») et « His hair turned white » (31 → 16 %) ;
+  ailleurs 3 à 6 points.
+- **Les versions courtes de Dhul-Qarnayn sur YouTube** (82 s) : regardées à 26 et 36 %, 14 et 17 % de vues engagées,
+  contre 55,5 % et 38 % pour les shorts entiers (n = 2, autre histoire, autre ouverture : à lire avec l'essai ci-dessus).
+- **Son choix, le 2026-11-28** : garder les fins, en parler à cette revue. Recommandation de la session : travailler
+  les 10 premières secondes (l'écart entre ouvertures est de 60 points au quart) ; si la fin doit être essayée, retirer
+  seulement « تابعنا… » sur 3 shorts (`drop`, sans requête de voix) et mesurer la fin et les abonnés.
+
 Aussi à cette revue (décidé à celle du 22 novembre) :
 
 - **Instagram** : combien des reels publiés depuis le 22 novembre (légende sans versets) restent sous 10 vues. **L'envoi
