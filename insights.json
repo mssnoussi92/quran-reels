@@ -13142,6 +13142,594 @@
    },
    "source": "capture (7 jours)",
    "added": "2026-11-29T13:01:52+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:signs/short-1",
+   "published": "2026-11-21",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 89,
+    "ctr": 2.25
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "hand:93:1-11",
+   "published": "2026-11-04",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 69,
+    "ctr": 4.35
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-17/morning",
+   "published": "2026-11-17",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 507,
+    "ctr": 1.78
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-11/morning",
+   "published": "2026-11-11",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 537,
+    "ctr": 1.12
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-09/morning",
+   "published": "2026-11-09",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 649,
+    "ctr": 2.93
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:qarnayn/short-3",
+   "published": "2026-11-26",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 18,
+    "ctr": 5.56
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-06/morning",
+   "published": "2026-11-06",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 337,
+    "ctr": 2.97
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-05/evening",
+   "published": "2026-11-05",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 230,
+    "ctr": 3.48
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-08/morning",
+   "published": "2026-11-08",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 79,
+    "ctr": 7.59
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:signs/short-2",
+   "published": "2026-11-28",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 17,
+    "ctr": 5.88
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:moussa-khidr/short-2",
+   "published": "2026-11-14",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 89,
+    "ctr": 6.74
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-07/morning",
+   "published": "2026-11-07",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 265,
+    "ctr": 1.51
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:moussa-khidr-9x16/film",
+   "published": "2026-11-12",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 7328,
+    "ctr": 2.55
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-13/evening",
+   "published": "2026-11-13",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 573,
+    "ctr": 1.22
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-18/morning",
+   "published": "2026-11-18",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 234,
+    "ctr": 2.56
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:dua/short-2",
+   "published": "2026-11-18",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 127,
+    "ctr": 2.36
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-12/morning",
+   "published": "2026-11-12",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 368,
+    "ctr": 2.99
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-05/morning",
+   "published": "2026-11-05",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 116,
+    "ctr": 1.72
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-08/evening",
+   "published": "2026-11-08",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 381,
+    "ctr": 6.04
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-07/evening",
+   "published": "2026-11-07",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 482,
+    "ctr": 2.07
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-14/morning",
+   "published": "2026-11-14",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 290,
+    "ctr": 1.03
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-10/morning",
+   "published": "2026-11-10",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 183,
+    "ctr": 5.46
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-16/morning",
+   "published": "2026-11-16",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 526,
+    "ctr": 2.09
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-19/morning",
+   "published": "2026-11-19",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 235,
+    "ctr": 2.13
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-28/morning",
+   "published": "2026-11-28",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 222,
+    "ctr": 2.7
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-20/morning",
+   "published": "2026-11-20",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 808,
+    "ctr": 0.25
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-24/morning",
+   "published": "2026-11-24",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 375,
+    "ctr": 2.4
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:ayah/short-1",
+   "published": "2026-11-20",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 74,
+    "ctr": 2.7
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-26/morning",
+   "published": "2026-11-26",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 177,
+    "ctr": 3.39
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-06/evening",
+   "published": "2026-11-06",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 127,
+    "ctr": 4.72
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-22/evening",
+   "published": "2026-11-22",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 381,
+    "ctr": 3.41
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-25/morning",
+   "published": "2026-11-25",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 602,
+    "ctr": 1.83
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:moussa-khidr/short-3",
+   "published": "2026-11-15",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 82,
+    "ctr": 3.66
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-21/morning",
+   "published": "2026-11-21",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 143,
+    "ctr": 1.4
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-10/evening",
+   "published": "2026-11-10",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 290,
+    "ctr": 3.45
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-11/evening",
+   "published": "2026-11-11",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 493,
+    "ctr": 1.83
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:ayah/short-2",
+   "published": "2026-11-27",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 9,
+    "ctr": 11.11
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-09/evening",
+   "published": "2026-11-09",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 444,
+    "ctr": 1.58
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:moussa-khidr/short-1",
+   "published": "2026-11-13",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 161,
+    "ctr": 7.45
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:qarnayn/short-1",
+   "published": "2026-11-24",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 40,
+    "ctr": 10.0
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:dua/short-3",
+   "published": "2026-11-19",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 64,
+    "ctr": 1.56
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-23/morning",
+   "published": "2026-11-23",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 425,
+    "ctr": 1.18
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:dua/short-1",
+   "published": "2026-11-17",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 98,
+    "ctr": 5.1
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:qarnayn/short-2",
+   "published": "2026-11-25",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 22,
+    "ctr": 9.09
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "youtube:MSgc53c2684",
+   "published": "2026-11-27",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 1202,
+    "ctr": 2.25
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "slot:2026-11-22/morning",
+   "published": "2026-11-22",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 221,
+    "ctr": 2.26
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:qarnayn-9x16/film",
+   "published": "2026-11-23",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 880,
+    "ctr": 1.48
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:dua-9x16/film",
+   "published": "2026-11-16",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 332,
+    "ctr": 3.01
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "youtube",
+   "video": "theme:trailer/film",
+   "published": "2026-11-22",
+   "seen": "2026-11-29",
+   "m": {
+    "impressions": 187,
+    "ctr": 2.67
+   },
+   "source": "export YouTube Studio",
+   "added": "2026-11-29T13:04:15+00:00"
   }
  ],
  "runs": [
