@@ -34,7 +34,8 @@
     "munjiyat/11:6-6",
     "munjiyat/11:56-56",
     "munjiyat/29:60-60",
-    "munjiyat/35:2-2"
+    "munjiyat/35:2-2",
+    "munjiyat/29:61-61"
    ]
   },
   "kahf-first-ten": {
@@ -1084,6 +1085,41 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/096_001-005.mp4"
+   }
+  },
+  "2026-11-29/evening": {
+   "queue": "themes",
+   "item": "munjiyat/29:61-61",
+   "passage": "29:61-61",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "966653532995462",
+     "url": "https://www.facebook.com/reel/966653532995462/",
+     "error": null,
+     "at": "2026-11-29T16:49:11+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "17982892212140167",
+     "url": "https://www.instagram.com/reel/DgVSyqlz0vG/",
+     "error": null,
+     "at": "2026-11-29T16:49:11+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "0vsKzuTFlJA",
+     "url": "https://youtube.com/shorts/0vsKzuTFlJA",
+     "error": null,
+     "at": "2026-11-29T16:51:42+00:00"
+    }
+   },
+   "reciter": "minshawi",
+   "background": "dawn",
+   "seconds": 18.9,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/029_061-061.mp4"
    }
   }
  },
