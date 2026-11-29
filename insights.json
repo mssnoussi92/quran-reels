@@ -13004,19 +13004,6 @@
   },
   {
    "platform": "tiktok",
-   "video": "97:1-5",
-   "published": "2026-11-28",
-   "seen": "2026-11-29",
-   "m": {
-    "views": 588,
-    "likes": 117,
-    "comments": 1
-   },
-   "source": "capture (liste Gérer)",
-   "added": "2026-11-29T13:01:52+00:00"
-  },
-  {
-   "platform": "tiktok",
    "video": "qarnayn/short-3",
    "published": "2026-11-26",
    "seen": "2026-11-29",
@@ -13130,17 +13117,6 @@
     "comments": 0
    },
    "source": "capture (liste Gérer)",
-   "added": "2026-11-29T13:01:52+00:00"
-  },
-  {
-   "platform": "tiktok",
-   "video": "99:1-8",
-   "published": "2026-11-24",
-   "seen": "2026-11-29",
-   "m": {
-    "views": 333
-   },
-   "source": "capture (7 jours)",
    "added": "2026-11-29T13:01:52+00:00"
   },
   {
@@ -13730,6 +13706,43 @@
    },
    "source": "export YouTube Studio",
    "added": "2026-11-29T13:04:15+00:00"
+  },
+  {
+   "platform": "tiktok",
+   "video": "99:1-8",
+   "published": "2026-11-24",
+   "seen": "2026-11-29",
+   "m": {
+    "views": 333,
+    "likes": 73,
+    "comments": 0,
+    "shares": 1,
+    "saves": 3,
+    "avg_watch": 3.5,
+    "finished": 1.9,
+    "follows": 1,
+    "reach": 315
+   },
+   "source": "capture",
+   "added": "2026-11-29T13:11:47+00:00"
+  },
+  {
+   "platform": "tiktok",
+   "video": "97:1-5",
+   "published": "2026-11-28",
+   "seen": "2026-11-29",
+   "m": {
+    "views": 588,
+    "likes": 117,
+    "comments": 1,
+    "shares": 2,
+    "saves": 4,
+    "avg_watch": 3.0,
+    "finished": 1.41,
+    "follows": 2
+   },
+   "source": "capture",
+   "added": "2026-11-29T13:11:47+00:00"
   }
  ],
  "runs": [
