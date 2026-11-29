@@ -1,7 +1,53 @@
 {
- "updated": "2026-11-29T06:26:58+00:00",
+ "updated": "2026-11-29T16:51:47+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-11-29-evening",
+   "kind": "daily",
+   "key": "2026-11-29/evening",
+   "day": "2026-11-29",
+   "time": "18:00",
+   "created": "2026-11-29T16:51:46+00:00",
+   "title": "29:61-61 · Surah Al-'Ankabut · سورة العنكبوت",
+   "passage": "29:61-61",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/966653532995462/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DgVSyqlz0vG/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/0vsKzuTFlJA",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "السبع آيات المنجيات · 7 من 7\nسورة العنكبوت (29:61)\n\nوَلَئِن سَأَلْتَهُم مَّنْ خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ لَيَقُولُنَّ ٱللَّهُ ۖ فَأَنَّىٰ يُؤْفَكُونَ ﴿٦١﴾\n\nتلاوة: محمد صديق المنشاوي · الترجمة: Sahih International · معاني الكلمات: التفسير الميسر، مجمع الملك فهد\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_العنكبوت #المنجيات #السبع_المنجيات #المنشاوي\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-29-evening-029_061-061.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-29-evening-029_061-061-youtube.mp4"
+   },
+   "youtube": {
+    "title": "السبع آيات المنجيات · The seven munjiyat verses · 7/7 · سورة العنكبوت · Surah Al-'Ankabut (29:61)",
+    "description": "السبع آيات المنجيات · The seven munjiyat verses · 7/7\nسورة العنكبوت · Surah Al-'Ankabut (29:61)\n\nوَلَئِن سَأَلْتَهُم مَّنْ خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ لَيَقُولُنَّ ٱللَّهُ ۖ فَأَنَّىٰ يُؤْفَكُونَ ﴿٦١﴾\n61. If you asked them, \"Who created the heavens and earth and subjected the sun and the moon?\" they would surely say, \"Allāh.\" Then how are they deluded?\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #المنجيات #SurahAlAnkabut #سورة_العنكبوت #القرآن_الكريم #السبع_المنجيات #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-29-evening-029_061-061-youtube.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-11-29/evening"
+   ]
+  },
   {
    "id": "daily/2026-11-29-morning",
    "kind": "daily",
