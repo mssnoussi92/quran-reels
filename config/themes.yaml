@@ -30,7 +30,7 @@ times:                     # from a day on, another hour (themepub/run.py, time_
                            # trials do not mix; every platform, the run publishes them at once
 early_minutes: 20          # a run up to 20 min before takes the day's video
 window_hours: 3            # after that, the day's video is missed (an alert says so)
-platforms: [facebook, instagram, tiktok, youtube]
+platforms: [facebook, instagram, youtube]   # TikTok out since 2026-11-29 (owner's choice): a channel apart (project.yaml)
 youtube:                   # publishers/youtube.py: its own token, YOUTUBE_UPLOAD_REFRESH_TOKEN
   privacy: public
   made_for_kids: false
