@@ -234,6 +234,10 @@ chiffres sur l'image, les montre au propriétaire et demande, puis lance `insigh
   compte les reels publiés depuis le 22 qui restent sous 10 vues. **S'il y en a encore, essai la semaine suivante** (son
   choix) : le run envoie les reels à Instagram comme les vidéos thématiques (`video_url` de la release `reels`, une image de
   couverture), au lieu du fichier (`upload_type: resumable`), et on compte de nouveau.
+  **À la revue du 2026-11-29** : l'hypothèse de la légende ne tient pas. Des 6 reels publiés du 22 au 26 novembre sans
+  versets dans la légende, 3 restent à 6 vues (100:1-11, 99:1-8, 98:1-5) ; 101:1-11, 35:2-2 et 98:6-8 font 125 à 129. L'envoi
+  par `video_url` est parti le 27 : 97:1-5, 122 vues en 19 h (n = 1), et aucun échec au premier run les 28 et 29 (le reel du 27,
+  18:19-20, supprimé le 28, ne compte pas). **Recompte à la revue du 6 décembre**, sur les reels envoyés par `video_url`.
 - **Word of the day en pause** depuis le 2026-11-15 (choix du propriétaire : 4 vues en médiane par publication sur
   Instagram, 21 vues en tout sur Facebook en 9 jours) ; ses relevés restent pour comparer s'il revient.
 
@@ -313,6 +317,13 @@ contre 101:1-11 (Royaume-Uni 47 %).
 - **La question à poser au propriétaire** (choix) : garder la question, la changer (la taille, le mot choisi), ou revenir
   sans ; YouTube aussi, si elle aide ailleurs.
 
+**Premier regard, revue du 2026-11-29** (3 à 5 reels avec la question) : pas encore de différence. Facebook : 248 vues à 48 h
+contre 269 (n = 3 et 14) ; le 4e point de la courbe Facebook (unité incertaine, mais comparable d'une vidéo à l'autre) à
+77 % contre 82 % (n = 5 et 11), le 10e à 54 % contre 51 %. Instagram : 0 partage (n = 3), et 2 des 3 reels font partie des
+reels presque pas montrés (ci-dessus). YouTube (témoin) : 962 (n = 1). TikTok : aucune capture depuis le 23 novembre.
+**Son choix** : garder la question jusqu'à la revue du 6 décembre (la semaine entière, avec les captures TikTok), puis
+décider.
+
 ## À la revue du dimanche 29 novembre : l'essai de la version courte
 
 Décidé avec le propriétaire le 2026-11-17 : « on fait le point dimanche ». Les shorts 1, 2 et 3 de Dhul-Qarnayn sont
@@ -333,6 +344,12 @@ partis en version courte sur Facebook et Instagram les 24, 25 et 26 novembre (73
 - **La question à poser au propriétaire** (choix) : couper le reste du stock pour Facebook et Instagram, refaire
   l'essai sur trois autres shorts, ou en rester au short entier.
 
+**Résultat (revue du 2026-11-29)** : aucun gain. Facebook : 203 vues à 48 h contre 207 pour les shorts entiers, 7 s
+regardées contre 5,5. Instagram : 115 vues contre 130, « passent 3 s » 23 % contre 27 %, 6 s regardées contre 10. YouTube :
+les vues tiennent (387 à 48 h ; le barrage, 961 à 57 h), mais la vidéo n'est regardée qu'à 26 et 36 % contre 55 %, avec 14 et
+17 % de vues engagées contre 38 %. Placer la question la plus forte au début (`open_with`) n'a pas non plus fait passer plus de
+monde les 3 premières secondes. **Son choix : rester au short entier** ; plus de version courte pour le stock.
+
 ### Couper la fin des vidéos thématiques sur YouTube ? (question du propriétaire, 2026-11-28)
 
 Son idée : « personne ne regarde la fin, la supprimer augmenterait la rétention ». Lue sur `youtube-detail.json` du
@@ -350,6 +367,12 @@ Son idée : « personne ne regarde la fin, la supprimer augmenterait la rétenti
 - **Son choix, le 2026-11-28** : garder les fins, en parler à cette revue. Recommandation de la session : travailler
   les 10 premières secondes (l'écart entre ouvertures est de 60 points au quart) ; si la fin doit être essayée, retirer
   seulement « تابعنا… » sur 3 shorts (`drop`, sans requête de voix) et mesurer la fin et les abonnés.
+- **À la revue du 2026-11-29** : on garde les fins. Sur Facebook aussi, le début est le point faible : au 4e point de la
+  courbe, un reel garde 82 % de ses spectateurs, une vidéo thématique 40 % (médianes, n = 11 et 12). La seule vidéo qui a
+  percé sur Instagram, la bande-annonce (1 304 vues, 10 partages, 6 enregistrements), s'ouvre sur une question sur un mot.
+  **Son choix : un essai d'ouverture sur 3 shorts du stock** (le mot ou le verset à l'écran, une question courte), que la
+  session propose dans quran-themes-demo et qu'il valide avant toute voix ou tout rendu ; mesuré au début de la courbe
+  Facebook, à « passent 3 s » sur Instagram et au premier quart sur YouTube.
 
 Aussi à cette revue (décidé à celle du 22 novembre) :
 
@@ -363,6 +386,25 @@ Aussi à cette revue (décidé à celle du 22 novembre) :
   être sous leur vidéo après le relevé de la nuit, plus sous « Captures sans vidéo reconnue ».
 - **Les légendes Facebook en 400 caractères** (ligne de la voix IA plus courte sur Facebook, trois accroches resserrées ;
   quran-themes-demo, PR #89) : premier regard, sans conclure (`trials`).
+
+**Réponses de la revue du 2026-11-29** : Instagram, voir « À regarder à la prochaine revue » (3 reels sur 6 encore à 6 vues,
+recompte le 6 décembre) ; les trois captures TikTok du 22 novembre sont sous leur vidéo ; légendes Facebook en 400
+caractères : 198,5 vues contre 222,5 (n = 4 et 10), pas de différence (l'heure change aussi le 27). Aussi lu ce jour-là :
+
+- **YouTube, Shorts mis en ligne par le run** (depuis le 22 novembre) : 612,5 vues à 48 h contre 953 avant (n = 4 et 17),
+  tirée par 101:1-11 (68 vues, le fil Shorts ne lui a donné que 22 % de ses vues) et 100:1-11 (282) ; les autres font 808 à
+  985. Une piste, pas une conclusion : à relire le 6 décembre.
+- **Vidéos thématiques à 13:00** (depuis le 27) : sur YouTube, 381 vues en 38 h et 512 en 14 h, contre 371 à 48 h en médiane
+  avant (n = 9) ; trop tôt (n = 2).
+
+## À la revue du dimanche 6 décembre : la question du mot, Instagram, l'ouverture
+
+- **La question du mot** : la semaine entière (Facebook, Instagram, YouTube témoin) et les captures TikTok de la semaine
+  de la légende tout en arabe (« Contenu », « Spectateurs → Emplacements » de 2 ou 3 reels) ; décider avec le propriétaire
+  (garder, changer, revenir sans).
+- **Instagram** : combien des reels envoyés par `video_url` (depuis le 27 novembre) restent sous 10 vues.
+- **YouTube** : les Shorts mis en ligne par le run, avant / après, avec une semaine de plus.
+- **L'essai d'ouverture** : où en est la proposition des 3 shorts (quran-themes-demo).
 
 ## À la revue du dimanche 6 décembre : les bordures
 
@@ -416,6 +458,9 @@ ces trois choses est vraie :
 
 Sinon : une seule Page, et la question ne revient que si les chiffres changent. La séparation de tout (quatre comptes)
 n'est pas proposée : sur Instagram et TikTok un short thématique fait autant qu'un reel.
+
+**Pour Meta, la réponse est venue avant cette revue** : la page test « معاك 5 ثواني » (ci-dessous) fait les mêmes chiffres que
+la Page, et le propriétaire a choisi une seule Page le 2026-11-29. Le 6 décembre, il reste la règle YouTube ci-dessus.
 
 ## Essai d'une deuxième page Meta : « معاك 5 ثواني » (quiz 4 à 6)
 
@@ -492,3 +537,11 @@ nouveaux, du 21 au 27 novembre (série `ma3ak` de quran-themes-demo, signée `@m
   relevé lui aussi s'il a moins de 35 jours).
 - **L'heure** : 18 h sur les deux pages (la Page passe aussi à 18 h le même jour, à la demande du propriétaire) ; la
   Page sort d'abord, la page test 5 à 30 min après (les runs passent l'un après l'autre).
+
+**Conclusion (revue du 2026-11-29)** : une page d'un seul type de vidéo ne fait pas mieux sur Meta. Médianes à 48 h, les
+9 quiz de la page test (4 à 12 ; le 13, du 27, pas encore à 48 h) contre les 12 shorts thématiques de la Page : Instagram
+123 vues contre 125, Facebook 210 contre 207. Ses quiz passent les 3 premières secondes sur Instagram à 9 à 50 %, comme
+la Page. Les deux pages butent sur le même plafond, environ 120 vues sur Instagram et 200 sur Facebook, quels que soient
+les abonnés (3 contre plus de 50). **Son choix : une seule Page** ; plus rien n'est produit pour la page test, sa tâche
+planifiée de 17:42 est désactivée le même jour, la page reste en ligne telle quelle et son relevé de nuit continue tant que
+ses publications ont moins de 35 jours. Les quiz 2 et 3 de la Page (30 novembre, 7 décembre) sortent comme prévus, sans paire.
