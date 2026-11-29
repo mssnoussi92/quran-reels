@@ -104,6 +104,13 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       shorts thématiques d'avant, à la revue du 6 décembre"
     platforms: [facebook]
     kinds: [Shorts thématiques]
+  - what: "Écran du mot avant 3 shorts thématiques (« سنريهم آياتنا » 4, « كلمة من القرآن » 1 et 3)"
+    since: 2026-12-12
+    where: "toutes les plateformes : womb le 12 décembre, kanud le 26, haluu le 5 janvier ; le mot du verset en grand, la
+      question du narrateur, 3,2 s (décision du propriétaire à la revue du 2026-11-29, quran-themes-demo PR #93)"
+    judge: "le début de la courbe Facebook (4e point : 40 % pour les vidéos thématiques, 82 % pour les reels), « passent 3 s »
+      sur Instagram, le premier quart et les vues engagées sur YouTube ; womb contre universe et sky (même série, même
+      créneau), kanud et haluu contre les shorts thématiques d'avant"
   - what: Page test « معاك 5 ثواني » (un seul type de vidéo)
     since: 2026-11-19
     where: sa propre page Facebook et Instagram
