@@ -78,7 +78,10 @@ et se mesure ensuite.
    récitation reconnue par Rights Manager fait couper ou rendre muet le reel (93:1-11 sur
    Facebook, 2026-11-05, Alafasy ; 2:255, Ar-Rifai, muette dans 24 territoires). Le propriétaire
    vérifie chaque nouveau récitateur sur Facebook avant Instagram ; un contrôle automatique après
-   publication existe (`rights_after_timeout`, désactivé pour l'instant).
+   publication existe (`rights_after_timeout`, désactivé pour l'instant). **Seule exception, sa décision du 2026-11-29** :
+   les brouillons de la chaîne TikTok à part (`config/themes-tiktok.yaml`) partent sans elle (« remove the check in meta,
+   publish directly to draft TikTok ») : le Rights Manager de Meta ne dit rien de la détection de TikTok, la récitation
+   est celle de Tawfiq As-Sayegh (jamais revendiquée), et il voit chaque brouillon avant de le publier.
 
 ## Seul le propriétaire
 
@@ -359,6 +362,10 @@ minutage. Le cache se remplit à la demande : `render` télécharge ce qui manqu
   seconde et part, quelle que soit la langue ; docs/insights.md) : ni reels (`platforms.tiktok.enabled: false`) ni vidéos
   thématiques (`platforms` de config/themes.yaml). **TikTok devient une chaîne à part**, avec un contenu propre pour les
   musulmans d'Europe (quran-themes-demo, `docs/tiktok.md`) ; la connexion reste (`enabled: true` renvoie les brouillons).
+  **Ses vidéos (en anglais) partent en brouillon TikTok chaque jour à 11:00 Paris tant qu'il y a du stock** (demande du
+  propriétaire, 2026-11-29 ; à partir du 2026-11-30) : `themes.yml` avec `page: tiktok`, `config/themes-tiktok.yaml`,
+  `calendar-tiktok.md` de quran-themes-demo, **directement, sans la vérification de Meta** (sa décision du même jour : voir
+  la règle 6) ; il les publie depuis l'application (docs/themes.md, « La chaîne TikTok »).
 - YouTube : **le run `daily` met en ligne le Short du calendrier** (2026-11-21, choix du
   propriétaire ; `publishers/youtube.py`, `daily.to_youtube`) : plus de verrouillage en privé
   ni d'audit depuis le 2026-11-02, 100 mises en ligne par jour ; **les vidéos thématiques aussi**
@@ -419,7 +426,7 @@ minutage. Le cache se remplit à la demande : `render` télécharge ce qui manqu
   Les workflows sont donc lancés par des **tâches planifiées Claude** (choix du propriétaire,
   2026-11-05) qui réveillent la session « Quran Words Daily – planificateur » (Sonnet, dépôt
   attaché, outils GitHub) : `prepare.yml` 02:41 Paris, `daily.yml` 07:12 Paris et le dimanche 17:40, `themes.yml` 12:40 Paris du lundi au samedi depuis le 2026-11-27 (17:40 avant ; le premier run de 13:00 a tout publié, le passage de 17:40 est retiré le même jour) (tâche
-  créée le 2026-11-15 après les essais à blanc ; rien n'est dû avant le 2026-11-19), `themes.yml` avec `page: ma3ak` 17:42 chaque jour (désactivée le 2026-11-29 : essai de la page test conclu)
+  créée le 2026-11-15 après les essais à blanc ; rien n'est dû avant le 2026-11-19), `themes.yml` avec `page: ma3ak` 17:42 chaque jour (désactivée le 2026-11-29 : essai de la page test conclu), `themes.yml` avec `page: tiktok` 10:42 chaque jour (la chaîne TikTok, brouillons à 11:00, depuis le 2026-11-30)
   (la page test ; les tâches d'une même session passent l'une après l'autre : la Page d'abord ; heures du 2026-11-19, avant 19:12 et 18:41)
   (`CRON_TZ=Europe/Paris`), `images.yml` 11:36 UTC ; chacune lance le workflow sur `main`,
   attend la fin, relance une fois en cas d'échec (sauf prepare) et résume (skill

@@ -17,13 +17,18 @@ name: themes
 # META_PAGE_TOKEN_5 and nothing else (its Page and Instagram account are read from the token). That
 # step never sees the Page's secrets, and the Page's step never sees this one: a missing token
 # fails the run, it can never post the test page's video on the Page.
+#
+# `page: tiktok`: the TikTok channel (owner's request, 2026-11-29: its videos in English sent as a TikTok draft every
+# day at 11:00 Paris, started by the scheduler session at 10:42): config/themes-tiktok.yaml, its calendar
+# (calendar-tiktok.md), its state (themes-tiktok.json), its failure issue. The Page's step: the TikTok draft, directly
+# (owner's decision, 2026-11-29: no Meta check for this channel; `rights_check` of its settings would bring it back).
 on:
   workflow_dispatch:
     inputs:
       page:
-        description: "main: the Page (calendar.md, 18:00); ma3ak: the test page (calendar-ma3ak.md, 18:00)"
+        description: "main: the Page (calendar.md, 13:00); ma3ak: the test page (calendar-ma3ak.md, 18:00); tiktok: the TikTok channel (calendar-tiktok.md, 11:00, drafts)"
         type: choice
-        options: [main, ma3ak]
+        options: [main, ma3ak, tiktok]
         default: main
       dry_run:
         description: "Dry run (nothing public, state unchanged)"
@@ -53,8 +58,8 @@ jobs:
     timeout-minutes: 75    # a 9:16 film is sent twice to Facebook (unpublished, then published);
                            # then the 16:9 one to YouTube, waited for while YouTube processes it
     env:
-      STATE_FILE: ${{ inputs.page == 'ma3ak' && 'themes-ma3ak.json' || 'themes.json' }}
-      SETTINGS: ${{ inputs.page == 'ma3ak' && 'config/themes-ma3ak.yaml' || 'config/themes.yaml' }}
+      STATE_FILE: ${{ inputs.page == 'ma3ak' && 'themes-ma3ak.json' || inputs.page == 'tiktok' && 'themes-tiktok.json' || 'themes.json' }}
+      SETTINGS: ${{ inputs.page == 'ma3ak' && 'config/themes-ma3ak.yaml' || inputs.page == 'tiktok' && 'config/themes-tiktok.yaml' || 'config/themes.yaml' }}
       GITHUB_TOKEN: ${{ github.token }}      # only to list quran-themes-demo's texts (public)
     steps:
       - uses: actions/checkout@v7
@@ -154,5 +159,5 @@ jobs:
           OUTCOME: ${{ job.status }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           OWNER: ${{ github.repository_owner }}
-          ALERT: ${{ inputs.page == 'ma3ak' && 'ma3ak' || 'themes' }}
+          ALERT: ${{ inputs.page == 'ma3ak' && 'ma3ak' || inputs.page == 'tiktok' && 'tiktok' || 'themes' }}
         run: quran-reels notify --alert "$ALERT" --outcome "$OUTCOME" --run-url "$RUN_URL" --owner "$OWNER" --report out/themes-report.json

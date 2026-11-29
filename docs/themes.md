@@ -148,6 +148,38 @@ quran-reels themes run --settings config/themes-ma3ak.yaml --dry-run --day 2026-
   le run, il ne publie jamais la vidéo de l'une sur l'autre.
 - Ni TikTok, ni YouTube, ni la page « À publier », ni le ticket des légendes : la page test n'est que sur Meta.
 
+## La chaîne TikTok (brouillons chaque jour à 11:00, depuis le 2026-11-30)
+
+Demande du propriétaire, 2026-11-29 : « published automatically to draft in TikTok every day at 11AM ». Ses choix du même
+jour (questions à choix) : chaque jour qui a une vidéo, tant qu'il y a du stock (« Daily while stock lasts »), à partir du
+lundi 30 novembre, à 11:00 heure de Paris. La chaîne TikTok à part de quran-themes-demo (`docs/tiktok.md` : ses vidéos en
+anglais, sous-titrées en français) ; le même code que la Page, d'autres réglages :
+
+| Pièce | Où |
+|---|---|
+| Réglages | `config/themes-tiktok.yaml` : 11:00 chaque jour qui a une ligne, TikTok seul, sans vérification de Meta |
+| Calendrier et textes | `docs/retention/calendar-tiktok.md` de quran-themes-demo ; `publication-tiktok.md` (validés par lui le 2026-11-29) |
+| Fichiers | pré-release `page-tiktok` (workflow `page-files tiktok`, après sa validation de chaque vidéo) |
+| Workflow | `themes.yml` avec `page: tiktok` : l'étape de la Page (ses secrets TikTok pour le brouillon) ; lancé par le planificateur à 10:42 Paris, chaque jour |
+| État | `themes-tiktok.json` sur la branche `state` |
+| Alerte | ticket « ⚠️ Brouillon TikTok en échec » (`notify --alert tiktok`) |
+
+- **Directement en brouillon, sans la vérification de Meta** (décision du propriétaire, 2026-11-29 : « remove the check
+  in meta, publish directly to draft TikTok » ; l'exception à la règle 6 pour cette chaîne seulement). Le Rights Manager
+  de Meta ne dit rien de la détection de TikTok, la récitation est celle de Tawfiq As-Sayegh (jamais revendiquée), et il
+  voit chaque brouillon avant de le publier. Le réglage `rights_check: [facebook, instagram]` la remettrait
+  (`themepub/run.py`, `check_reels`, `publish_row(check_only=…)` : le fichier TikTok envoyé non publié à Facebook et à
+  Instagram pour la vérification seulement, la copie Facebook supprimée ; le brouillon seulement si Facebook est propre
+  et que rien n'a de correspondance, Instagram laissé de côté comme pour les reels).
+- **Le brouillon** arrive dans la boîte de réception TikTok du compte `@quran.words.daily` ; **le propriétaire le
+  publie depuis l'application**, avec la légende de la page « À publier » (refaite par le run, `themes files`).
+- Un jour sans ligne au calendrier n'envoie rien, sans alerte. Une vidéo n'y entre qu'une fois validée et publique.
+
+```bash
+quran-reels themes check --settings config/themes-tiktok.yaml --days 14
+quran-reels themes run --settings config/themes-tiktok.yaml --dry-run --day 2026-11-30
+```
+
 ## À savoir
 
 - **Légendes courtes** (choix du propriétaire, 2026-11-15 : « un petit texte attirant, 3 à 5 hashtags ») : Facebook,

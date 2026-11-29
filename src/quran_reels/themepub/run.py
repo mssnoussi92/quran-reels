@@ -263,6 +263,25 @@ def reels_for(s: dict[str, Any], row: cal.Row, folder: Path,
     return out
 
 
+def check_reels(s: dict[str, Any], row: cal.Row, folder: Path, names: list[str],
+                download: Callable[..., Path] = _download,
+                encode: Callable[[Path], Path] = for_instagram,
+                publish_file: Callable[[Path], str] = host) -> dict[str, ThemeReel]:
+    """The TikTok channel (config/themes-tiktok.yaml, `rights_check`; 2026-11-29): the TikTok file, uploaded
+    unpublished to Facebook and Instagram for Meta's copyright check only (rule 6 of CLAUDE.md: nothing goes out
+    without it), never published there; as the YouTube version of a reel is checked."""
+    v = row.videos.get("tiktok")
+    if not names or not v:
+        return {}
+    video = download(s, v.doc, v.tiktok, folder)
+    out = {}
+    for name in names:
+        own = encode(video) if name == "instagram" else video
+        out[name] = ThemeReel(video=own, video_url=publish_file(own) if name == "instagram" else None,
+                              caption=v.captions.get("tiktok", ""), title=v.title, seconds=v.seconds)
+    return out
+
+
 def youtube_reel(s: dict[str, Any], v: texts_mod.Video, folder: Path,
                  download: Callable[..., Path] = _download) -> ThemeReel:
     """What YouTube gets: its file (the short, its short version, or the 16:9 film), its
@@ -372,8 +391,14 @@ def to_youtube(s: dict[str, Any], uploader: Any, reel: ThemeReel, checks: dict, 
 
 def publish_row(row: cal.Row, reels: dict[str, ThemeReel], publishers: dict, platforms: list[str],
                 dry_run: bool, s: dict[str, Any] | None = None,
-                previous: dict | None = None) -> dict[str, PublishResult]:
-    from quran_reels.publish import check_rights  # imported here, as in publishers_for
+                previous: dict | None = None, check_only: list[str] | None = None) -> dict[str, PublishResult]:
+    """`check_only`: Meta's platforms that get the video unpublished for the copyright check alone (the TikTok
+    channel): never published, the Facebook copy deleted, no result of their own; the TikTok draft goes only when
+    Facebook's check is clean and nothing matched (Instagram set aside when Meta could not check it twice, as for
+    the reels: publish.set_aside, owner's choice of 2026-11-20)."""
+    from quran_reels.publish import check_rights, set_aside  # imported here, as in publishers_for
+
+    check_only = check_only or []
 
     results: dict[str, PublishResult] = {}
     prepared: dict[str, str] = {}
@@ -391,9 +416,14 @@ def publish_row(row: cal.Row, reels: dict[str, ThemeReel], publishers: dict, pla
     for n, c in checks.items():
         print(f"{n}: rights check {c.status} after {c.seconds:.0f} s: {c.describe()}",
               file=sys.stderr)
-    blocked = {n: c for n, c in checks.items() if not c.clear}
+    aside = set_aside(checks) if check_only else set()
+    blocked = {n: c for n, c in checks.items() if not c.clear and n not in aside}
     reason = "; ".join(f"{n} : {c.describe()}" for n, c in blocked.items())
+    unchecked = bool(check_only) and not (checks.get("facebook") and checks["facebook"].clear)
     for name in platforms:
+        if name in check_only:
+            results.pop(name, None)            # an upload for the check only: no result of its own
+            continue
         if name in results:
             continue
         if name in prepared:
@@ -422,20 +452,26 @@ def publish_row(row: cal.Row, reels: dict[str, ThemeReel], publishers: dict, pla
             elif blocked:
                 results[name] = PublishResult(name, PublishStatus.BLOCKED,
                                               error=f"non envoyé, droits : {reason}")
+            elif unchecked:                    # tried again by a later run of the window
+                why = "; ".join(f"{n} : {c.describe()}" for n, c in checks.items()) or "envoi pour la vérification en échec"
+                results[name] = PublishResult(name, PublishStatus.FAILED,
+                                              error=f"non envoyé : pas de vérification des droits de Meta ({why})")
             else:
                 print(f"tiktok: uploading {reels[name].video.name} to the inbox", file=sys.stderr)
                 results[name] = publishers[name].publish(reels[name])
+            if check_only:
+                results[name].rights = {n: c.as_dict() for n, c in checks.items()}
         r = results[name]
         print(f"{name}: {r.status.value} {r.remote_id or ''} {r.url or ''} {r.error or ''}"
               .rstrip(), file=sys.stderr)
-    if dry_run and "facebook" in prepared:
+    if "facebook" in prepared and (dry_run or "facebook" in check_only):
         cover = getattr(publishers["facebook"], "cover", None)
-        if cover:                          # on the draft: does the token allow it?
+        if cover and dry_run:              # on the draft: does the token allow it?
             cover(prepared["facebook"], reels["facebook"])
         try:
             publishers["facebook"].remove(prepared["facebook"])
-            print(f"facebook: dry run, unpublished copy {prepared['facebook']} deleted",
-                  file=sys.stderr)
+            print(f"facebook: {'dry run' if dry_run else 'checked only'}, unpublished copy "
+                  f"{prepared['facebook']} deleted", file=sys.stderr)
         except Exception as e:             # noqa: BLE001  (a leftover copy is harmless)
             print(f"warning: facebook copy {prepared['facebook']} not deleted: {e}",
                   file=sys.stderr)
@@ -615,10 +651,14 @@ def run(cfg: Config, state_path: Path, now: datetime | None = None, dry_run: boo
         previous = entry.get("results") or {}
         wanted = [p for p in (platforms or s.get("platforms", ["facebook", "instagram", "tiktok"]))
                   if p in row.videos and (dry_run or not done(previous.get(p)))]
+        # The TikTok channel: Meta checks the TikTok file on unpublished copies before the draft (`rights_check`).
+        check_only = ([p for p in s.get("rights_check") or [] if p in META and p not in wanted]
+                      if "tiktok" in wanted else [])
         if wanted:
             reels = reels_for(s, row, cfg.out / "themes", download, encode, publish_file)
-            pubs = (make_publishers or publishers_for)(cfg, s, row, wanted)
-            results = publish_row(row, reels, pubs, wanted, dry_run, s, previous)
+            reels |= check_reels(s, row, cfg.out / "themes", check_only, download, encode, publish_file)
+            pubs = (make_publishers or publishers_for)(cfg, s, row, check_only + wanted)
+            results = publish_row(row, reels, pubs, check_only + wanted, dry_run, s, previous, check_only)
             # The day's entry, every row's platforms together (one video a day per platform).
             cut = (entry.get("cut") or {}) | {p: v.cut for p, v in row.videos.items()
                                                if p in CUT_PLATFORMS and v.cut}
