@@ -1,0 +1,30 @@
+# The TikTok channel (quran-themes-demo, docs/tiktok.md): its videos in English with French subtitles, sent as a
+# draft to the TikTok inbox by the workflow `themes` with its input `page: tiktok` (docs/themes.md, « La chaîne
+# TikTok »). Owner's request, 2026-11-29: « published automatically to draft in TikTok every day at 11AM »; his
+# choices the same day: every day that has a video while the stock lasts (a day with none sends nothing), from
+# Monday 30 November, 11:00 Paris. He publishes the draft from the TikTok app, with the caption of the page
+# « À publier ».
+#
+# Rule 6 of CLAUDE.md: nothing goes out without Meta's copyright check. The TikTok file is uploaded unpublished
+# to Facebook and Instagram for the check only (`rights_check`), never published there, the Facebook copy deleted;
+# the draft goes when Facebook's check is clean and nothing matched (Instagram set aside when Meta could not check
+# it twice, owner's choice of 2026-11-20), as for the YouTube version of a reel.
+#
+# What and when: docs/retention/calendar-tiktok.md of quran-themes-demo, as written; the texts: its
+# publication-tiktok.md (validated by the owner on 2026-11-29); the files: its public pre-release page-tiktok.
+# State: themes-tiktok.json on the branch `state`.
+
+enabled: true
+from: 2026-11-30
+repo: mssnoussi92/quran-themes-demo
+ref: main
+calendar: docs/retention/calendar-tiktok.md
+texts: docs/retention
+release_prefix: page-
+time: "11:00"              # Paris, every day that has a video (owner, 2026-11-29)
+early_minutes: 20
+window_hours: 3
+platforms: [tiktok]
+rights_check: [facebook, instagram]   # uploaded unpublished for Meta's check only
+reels_max_seconds: 900
+instagram_processing_seconds: 1200

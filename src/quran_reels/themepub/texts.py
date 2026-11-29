@@ -97,7 +97,9 @@ def parse(doc: str, text: str) -> dict[str, Video]:
             if current:
                 out[current.id] = current
             label = None
-        elif current and line.startswith("`") and not current.video:
+        # The line of files: the first line of backticked names after the heading (a series for TikTok alone names its
+        # TikTok version only, no plain video: 2026-11-29); never the « ```text » that opens a card.
+        elif current and line.startswith("`") and not line.startswith("```") and not (current.video or current.tiktok):
             names = re.findall(r"`([^`]+\.(?:mp4|jpg))`", line)
             for n in names:
                 if n.endswith("-tiktok.mp4"):
