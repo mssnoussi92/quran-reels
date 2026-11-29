@@ -1,0 +1,75 @@
+{
+ "source": "https://archive.org/download/omar-hisham-al-arabi/091.mp3",
+ "method": "word times recognised by tarteel-ai/whisper-base-ar-quran, aligned on the Uthmani text, cut at the quietest moment nearby; each segment recognised by tarteel-ai/whisper-base-ar-quran",
+ "segments": {
+  "basmala": [
+   1.49,
+   7.94
+  ],
+  "1": [
+   7.94,
+   13.98
+  ],
+  "2": [
+   13.98,
+   57.16
+  ],
+  "3": [
+   57.16,
+   65.57
+  ],
+  "4": [
+   68.57,
+   71.4
+  ],
+  "5": [
+   71.4,
+   78.76
+  ],
+  "6": [
+   78.76,
+   86.78
+  ],
+  "7": [
+   86.78,
+   92.64
+  ],
+  "8": [
+   92.64,
+   104.74
+  ],
+  "9": [
+   104.74,
+   112.34
+  ],
+  "10": [
+   112.34,
+   115.98
+  ],
+  "11": [
+   115.98,
+   125.47
+  ],
+  "12": [
+   125.47,
+   127.8
+  ],
+  "13": [
+   127.8,
+   182.767
+  ],
+  "14": [
+   182.767,
+   226.93
+  ],
+  "15": [
+   227.05,
+   235.174
+  ]
+ },
+ "match": {
+  "basmala": 1.0,
+  "10": 0.78,
+  "15": 0.88
+ }
+}
