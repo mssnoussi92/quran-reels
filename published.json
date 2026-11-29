@@ -21,7 +21,8 @@
     "juz-amma/99:1-8",
     "juz-amma/98:1-5",
     "juz-amma/98:6-8",
-    "juz-amma/97:1-5"
+    "juz-amma/97:1-5",
+    "juz-amma/96:1-5"
    ]
   },
   "themes": {
@@ -1040,6 +1041,49 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/097_001-005.mp4"
+   }
+  },
+  "2026-11-29/morning": {
+   "queue": "reading",
+   "item": "juz-amma/96:1-5",
+   "passage": "96:1-5",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "2399832427419141",
+     "url": "https://www.facebook.com/reel/2399832427419141/",
+     "error": null,
+     "at": "2026-11-29T06:23:50+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18030295004917641",
+     "url": "https://www.instagram.com/reel/DgULAztARHg/",
+     "error": null,
+     "at": "2026-11-29T06:23:50+00:00"
+    },
+    "tiktok": {
+     "status": "draft",
+     "id": "v_inbox_file~v2.7713474606963427350",
+     "url": null,
+     "error": null,
+     "at": "2026-11-29T06:23:50+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "taSIy2kkqT8",
+     "url": "https://youtube.com/shorts/taSIy2kkqT8",
+     "error": null,
+     "at": "2026-11-29T06:26:53+00:00"
+    }
+   },
+   "reciter": "budair",
+   "background": "night",
+   "seconds": 23.1,
+   "hook": "عَلَقٍ",
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/096_001-005.mp4"
    }
   }
  },
