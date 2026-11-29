@@ -320,9 +320,18 @@ contre 101:1-11 (Royaume-Uni 47 %).
 **Premier regard, revue du 2026-11-29** (3 à 5 reels avec la question) : pas encore de différence. Facebook : 248 vues à 48 h
 contre 269 (n = 3 et 14) ; le 4e point de la courbe Facebook (unité incertaine, mais comparable d'une vidéo à l'autre) à
 77 % contre 82 % (n = 5 et 11), le 10e à 54 % contre 51 %. Instagram : 0 partage (n = 3), et 2 des 3 reels font partie des
-reels presque pas montrés (ci-dessus). YouTube (témoin) : 962 (n = 1). TikTok : aucune capture depuis le 23 novembre.
+reels presque pas montrés (ci-dessus). YouTube (témoin) : 962 (n = 1). TikTok (captures du propriétaire du 29 novembre,
+pages de 99:1-8, 98:6-8 et 97:1-5) : 3,5, 2,7 et 3,0 s regardées en moyenne contre 2,9 à 3,6 s avant, vues complètes 0,8 à
+1,9 % comme avant : pas de différence (n = 3).
 **Son choix** : garder la question jusqu'à la revue du 6 décembre (la semaine entière, avec les captures TikTok), puis
 décider.
+
+**La légende TikTok tout en arabe (24 au 30 novembre), revue du 2026-11-29** : les pays ne changent pas. Aucun pays arabe
+dans les dix premiers des trois reels de la semaine : 99:1-8 Royaume-Uni 26,3 %, Pays-Bas 14,1 %, Allemagne 10,3 % ; 98:6-8
+France 35,6 %, Royaume-Uni 16,4 % ; 97:1-5 Royaume-Uni 33,1 %, Pays-Bas 9,1 %. Le compte du 21 au 27 novembre : Royaume-Uni
+36 %. Avant l'essai, 101:1-11 Royaume-Uni 47 %, 35:2-2 Royaume-Uni 54,5 % (et l'Irak 2,9 %). Ce que la session avait dit
+avant : sur TikTok, la région du compte choisit le public, pas la langue de la vidéo ni de la légende. L'essai finit le 30 ;
+la légende revient à l'arabe d'abord, comme prévu.
 
 ## À la revue du dimanche 29 novembre : l'essai de la version courte
 
