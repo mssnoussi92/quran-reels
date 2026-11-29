@@ -25,7 +25,8 @@ since 2026-11-18 (owner's choice; uploaded by hand from the page publier.html).
 Every text is taken as it is: nothing is cut, added or rewritten here (the owner validated them).
 A text the file's opening paragraph says is not validated yet (« pas encore validé(e)s », as
 tools/trial/publish.py writes it: the short captions proposed on 2026-11-15) is `pending`, and
-never published.
+never published; so is a video whose own section says it (a series in English that grows one video
+at a time, 2026-11-29).
 """
 
 from __future__ import annotations
@@ -122,6 +123,10 @@ def parse(doc: str, text: str) -> dict[str, Video]:
                 current.seconds = int(mm) * 60 + int(ss)
                 current.aspect = f["aspect"]
                 current.platforms = _platforms(f["where"])
+        elif current and PENDING.search(line) and not line.startswith(("**", "`")):
+            # A series that grows a video at a time (the TikTok channel, 2026-11-29): a video whose text is not
+            # validated yet says so in its own section; it alone is pending.
+            current.pending = True
         elif current and line.startswith("**") and line.rstrip().endswith("**"):
             low = line.strip("* ").casefold()
             c = CARD.match(low)

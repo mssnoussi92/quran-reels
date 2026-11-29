@@ -217,3 +217,15 @@ def test_the_tiktok_channel_has_its_own_failure_issue_and_its_own_files():
     env = wf["jobs"]["post"]["env"]
     assert "themes-tiktok.json" in env["STATE_FILE"] and "config/themes-tiktok.yaml" in env["SETTINGS"]
     assert "tiktok" in wf[True]["workflow_dispatch"]["inputs"]["page"]["options"]
+
+
+def test_a_video_whose_section_says_it_is_not_validated_is_pending_alone():
+    """The TikTok series grows a video at a time (2026-11-29): the 5th, not validated yet, says so in its section, and
+    the four validated ones go on (a « pas encore validé » of the head would have held them all back)."""
+    text = TEXTS.replace("tiktok-short-4-maryam-tiktok.mp4 (pas encore rendue : pas de voix), signée",
+                         "tiktok-short-4-maryam-tiktok.mp4 (pas encore rendue : pas de voix), signée") \
+        .replace("**TikTok · Titre**\n\n```text\nHave you ever",
+                 "Texte **proposé par la session, pas encore validé par le propriétaire** : quran-reels n'en publie rien."
+                 "\n\n**TikTok · Titre**\n\n```text\nHave you ever")
+    videos = T.parse("tiktok", text)
+    assert videos["tiktok/short-4"].pending and not videos["tiktok/short-1"].pending
