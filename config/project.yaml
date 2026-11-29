@@ -255,7 +255,14 @@ platforms:
   # (ProcessingFailedError, containers left IN_PROGRESS; on the 26th, nine). Its file can't be
   # put there (no token, GitHub down): sent as before (`file`).
   tiktok:
-    enabled: true                     # tiktok-auth saved TIKTOK_REFRESH_TOKEN (2026-11-04)
+    # Out of the automatic publication since 2026-11-29 (owner's choice at the review: « on commence par retirer
+    # tiktok de la publication automatique et on s'adapte pour le traiter comme une chaîne à part »): TikTok shows
+    # our videos to the account's region (Europe: the United Kingdom, the Netherlands, Germany; three viewers in four
+    # women of 18 to 34), who like at the first second and leave (2 to 4 s watched), whatever the language of the
+    # voice, the caption, the place or the hashtags (docs/insights.md). It gets content of its own, made for the
+    # Muslims of Europe (quran-themes-demo, docs/tiktok.md). The connection is kept (TIKTOK_REFRESH_TOKEN, valid to
+    # about 2027-11-04): `enabled: true` sends the reels' drafts again.
+    enabled: false                    # tiktok-auth saved TIKTOK_REFRESH_TOKEN (2026-11-04)
     mode: draft                       # inbox upload, posted by hand from the TikTok app
     max_hashtags: 5                   # TikTok accepts 5 (seen by the owner, 2026-11-05)
     hashtags: arabic_first            # owner's trial, 2026-11-23 (see instagram)
