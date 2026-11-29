@@ -669,3 +669,35 @@ def test_a_youtube_title_of_its_own_is_recognised():
         == "qarnayn/film"                                        # the heading's order still works
     assert themes.match("قصة ذو القرنين: 3 اختبارات للقوة", "youtube") is None   # its half: not whole
     assert themes.match(videos[1].title_youtube, "youtube").id == "qarnayn/short-1"
+
+
+def test_the_title_of_a_caption_of_its_own_is_recognised():
+    """2026-11-29: the trailer is titled on Facebook, Instagram and TikTok « القرآن كل صباح… آية تفهمها », not like
+    its heading: the « Facebook · Titre » (and Instagram, TikTok) blocks are read, so its posts and its TikTok
+    screenshots are put under it instead of « Captures sans vidéo reconnue »."""
+    texts = """# The channel's trailer · إعلان القناة : la bande-annonce en 9:16
+
+## Le film · The channel's trailer · إعلان القناة
+
+`trailer-film-9x16.mp4` (TikTok : `trailer-film-9x16-tiktok.mp4`) · 0:49 · 9:16 · Facebook, Instagram, TikTok · couverture : `c.jpg`
+
+**Facebook · Titre**
+
+```text
+القرآن كل صباح… آية تفهمها
+The Quran every morning, a verse you understand
+```
+
+**Instagram · Titre**
+
+```text
+القرآن كل صباح… آية تفهمها
+The Quran every morning, a verse you understand
+```
+"""
+    video = T.parse_texts("trailer-9x16", texts)[0]
+    assert video.titles_social == ["القرآن كل صباح… آية تفهمها", "The Quran every morning, a verse you understand"]
+    themes = T.ThemeIndex([video])
+    assert themes.match("القرآن كل صباح… آية تفهمها\nThe Quran every morning…", "facebook").id == "trailer-9x16/film"
+    assert themes.match("The Quran every morning, a verse you understand", "instagram").id == "trailer-9x16/film"
+    assert themes.match("القرآن كل صباح", "facebook") is None               # a part of it only: not its title
