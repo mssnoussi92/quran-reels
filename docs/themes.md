@@ -157,19 +157,20 @@ anglais, sous-titrées en français) ; le même code que la Page, d'autres régl
 
 | Pièce | Où |
 |---|---|
-| Réglages | `config/themes-tiktok.yaml` : 11:00 chaque jour qui a une ligne, TikTok seul, `rights_check: [facebook, instagram]` |
+| Réglages | `config/themes-tiktok.yaml` : 11:00 chaque jour qui a une ligne, TikTok seul, sans vérification de Meta |
 | Calendrier et textes | `docs/retention/calendar-tiktok.md` de quran-themes-demo ; `publication-tiktok.md` (validés par lui le 2026-11-29) |
 | Fichiers | pré-release `page-tiktok` (workflow `page-files tiktok`, après sa validation de chaque vidéo) |
-| Workflow | `themes.yml` avec `page: tiktok` : l'étape de la Page (ses secrets Meta pour la vérification, TikTok pour le brouillon) ; lancé par le planificateur à 10:42 Paris, chaque jour |
+| Workflow | `themes.yml` avec `page: tiktok` : l'étape de la Page (ses secrets TikTok pour le brouillon) ; lancé par le planificateur à 10:42 Paris, chaque jour |
 | État | `themes-tiktok.json` sur la branche `state` |
 | Alerte | ticket « ⚠️ Brouillon TikTok en échec » (`notify --alert tiktok`) |
 
-- **La vérification des droits d'abord** (règle 6) : le fichier TikTok est envoyé non publié à Facebook et à Instagram
-  pour la vérification de Meta seulement (`themepub/run.py`, `check_reels`, `publish_row(check_only=…)`), jamais publié
-  là-bas, la copie Facebook supprimée, le conteneur Instagram laissé expirer. Le brouillon part quand celle de Facebook
-  est propre et que rien n'a de correspondance ; Instagram est laissé de côté quand Meta n'a pas pu le vérifier deux fois
-  (`publish.set_aside`, choix du 2026-11-20), comme pour la version YouTube d'un reel. Sans vérification de Facebook,
-  rien ne part, et un run suivant de la fenêtre réessaie.
+- **Directement en brouillon, sans la vérification de Meta** (décision du propriétaire, 2026-11-29 : « remove the check
+  in meta, publish directly to draft TikTok » ; l'exception à la règle 6 pour cette chaîne seulement). Le Rights Manager
+  de Meta ne dit rien de la détection de TikTok, la récitation est celle de Tawfiq As-Sayegh (jamais revendiquée), et il
+  voit chaque brouillon avant de le publier. Le réglage `rights_check: [facebook, instagram]` la remettrait
+  (`themepub/run.py`, `check_reels`, `publish_row(check_only=…)` : le fichier TikTok envoyé non publié à Facebook et à
+  Instagram pour la vérification seulement, la copie Facebook supprimée ; le brouillon seulement si Facebook est propre
+  et que rien n'a de correspondance, Instagram laissé de côté comme pour les reels).
 - **Le brouillon** arrive dans la boîte de réception TikTok du compte `@quran.words.daily` ; **le propriétaire le
   publie depuis l'application**, avec la légende de la page « À publier » (refaite par le run, `themes files`).
 - Un jour sans ligne au calendrier n'envoie rien, sans alerte. Une vidéo n'y entre qu'une fois validée et publique.

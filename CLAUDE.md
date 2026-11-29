@@ -78,7 +78,10 @@ et se mesure ensuite.
    récitation reconnue par Rights Manager fait couper ou rendre muet le reel (93:1-11 sur
    Facebook, 2026-11-05, Alafasy ; 2:255, Ar-Rifai, muette dans 24 territoires). Le propriétaire
    vérifie chaque nouveau récitateur sur Facebook avant Instagram ; un contrôle automatique après
-   publication existe (`rights_after_timeout`, désactivé pour l'instant).
+   publication existe (`rights_after_timeout`, désactivé pour l'instant). **Seule exception, sa décision du 2026-11-29** :
+   les brouillons de la chaîne TikTok à part (`config/themes-tiktok.yaml`) partent sans elle (« remove the check in meta,
+   publish directly to draft TikTok ») : le Rights Manager de Meta ne dit rien de la détection de TikTok, la récitation
+   est celle de Tawfiq As-Sayegh (jamais revendiquée), et il voit chaque brouillon avant de le publier.
 
 ## Seul le propriétaire
 
@@ -361,8 +364,8 @@ minutage. Le cache se remplit à la demande : `render` télécharge ce qui manqu
   musulmans d'Europe (quran-themes-demo, `docs/tiktok.md`) ; la connexion reste (`enabled: true` renvoie les brouillons).
   **Ses vidéos (en anglais) partent en brouillon TikTok chaque jour à 11:00 Paris tant qu'il y a du stock** (demande du
   propriétaire, 2026-11-29 ; à partir du 2026-11-30) : `themes.yml` avec `page: tiktok`, `config/themes-tiktok.yaml`,
-  `calendar-tiktok.md` de quran-themes-demo, après la vérification de Meta sur des copies non publiées (règle 6) ; il les
-  publie depuis l'application (docs/themes.md, « La chaîne TikTok »).
+  `calendar-tiktok.md` de quran-themes-demo, **directement, sans la vérification de Meta** (sa décision du même jour : voir
+  la règle 6) ; il les publie depuis l'application (docs/themes.md, « La chaîne TikTok »).
 - YouTube : **le run `daily` met en ligne le Short du calendrier** (2026-11-21, choix du
   propriétaire ; `publishers/youtube.py`, `daily.to_youtube`) : plus de verrouillage en privé
   ni d'audit depuis le 2026-11-02, 100 mises en ligne par jour ; **les vidéos thématiques aussi**

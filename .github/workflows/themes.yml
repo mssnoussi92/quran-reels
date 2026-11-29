@@ -20,8 +20,8 @@ name: themes
 #
 # `page: tiktok`: the TikTok channel (owner's request, 2026-11-29: its videos in English sent as a TikTok draft every
 # day at 11:00 Paris, started by the scheduler session at 10:42): config/themes-tiktok.yaml, its calendar
-# (calendar-tiktok.md), its state (themes-tiktok.json), its failure issue. The Page's step: the TikTok draft, after
-# Meta's copyright check of the same file on unpublished Facebook and Instagram copies (never published there).
+# (calendar-tiktok.md), its state (themes-tiktok.json), its failure issue. The Page's step: the TikTok draft, directly
+# (owner's decision, 2026-11-29: no Meta check for this channel; `rights_check` of its settings would bring it back).
 on:
   workflow_dispatch:
     inputs:

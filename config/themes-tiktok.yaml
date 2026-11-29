@@ -5,10 +5,11 @@
 # Monday 30 November, 11:00 Paris. He publishes the draft from the TikTok app, with the caption of the page
 # « À publier ».
 #
-# Rule 6 of CLAUDE.md: nothing goes out without Meta's copyright check. The TikTok file is uploaded unpublished
-# to Facebook and Instagram for the check only (`rights_check`), never published there, the Facebook copy deleted;
-# the draft goes when Facebook's check is clean and nothing matched (Instagram set aside when Meta could not check
-# it twice, owner's choice of 2026-11-20), as for the YouTube version of a reel.
+# No Meta check (owner's decision, 2026-11-29: « remove the check in meta, publish directly to draft TikTok »; the
+# exception to rule 6 of CLAUDE.md, for this channel only): Meta's Rights Manager says nothing about TikTok's own
+# detection, the recitation is Tawfiq As-Sayegh's (never claimed), and the owner sees each draft before he publishes
+# it. `rights_check: [facebook, instagram]` would bring it back (themepub/run.py, check_reels: the TikTok file uploaded
+# unpublished to Facebook and Instagram for Meta's check only).
 #
 # What and when: docs/retention/calendar-tiktok.md of quran-themes-demo, as written; the texts: its
 # publication-tiktok.md (validated by the owner on 2026-11-29); the files: its public pre-release page-tiktok.
@@ -25,6 +26,3 @@ time: "11:00"              # Paris, every day that has a video (owner, 2026-11-2
 early_minutes: 20
 window_hours: 3
 platforms: [tiktok]
-rights_check: [facebook, instagram]   # uploaded unpublished for Meta's check only
-reels_max_seconds: 900
-instagram_processing_seconds: 1200

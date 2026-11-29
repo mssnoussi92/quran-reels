@@ -1,7 +1,8 @@
 """The TikTok channel (owner's request, 2026-11-29: « published automatically to draft in TikTok every day at 11AM »;
 his choices: every day that has a video while the stock lasts, from Monday 30 November, 11:00 Paris): the workflow
-`themes` with `page: tiktok` sends the day's video of calendar-tiktok.md as a TikTok draft, after Meta's copyright
-check of the same file on unpublished Facebook and Instagram copies (rule 6), never published there."""
+`themes` with `page: tiktok` sends the day's video of calendar-tiktok.md as a TikTok draft, directly (his decision of
+the same day: « remove the check in meta, publish directly to draft TikTok »). Meta's check on unpublished Facebook
+and Instagram copies stays available as a setting (`rights_check`), tested here."""
 import json
 from datetime import date, datetime
 
@@ -78,10 +79,10 @@ def sources():
     return R.Sources(videos, rows)
 
 
-def test_the_settings_say_11_00_tiktok_alone_after_metas_check_from_the_30th():
+def test_the_settings_say_11_00_tiktok_alone_without_metas_check_from_the_30th():
     s = settings()
     assert s["time"] == "11:00" and s["platforms"] == ["tiktok"] and str(s["from"]) == "2026-11-30"
-    assert s["rights_check"] == ["facebook", "instagram"]
+    assert not s.get("rights_check")                  # the owner's decision, 2026-11-29
     assert s["calendar"] == "docs/retention/calendar-tiktok.md"
 
 
@@ -134,7 +135,12 @@ class FakePub:
 def run(tmp_path, monkeypatch):
     cfg = load()
 
-    def go(pubs):
+    def go(pubs, check=True):
+        path = cfg.root / "config" / "themes-tiktok.yaml"
+        if check:                                     # the setting that brings Meta's check back
+            path = tmp_path / "themes-tiktok-checked.yaml"
+            path.write_text(yaml.safe_dump(settings() | {"rights_check": ["facebook", "instagram"]}), encoding="utf-8")
+
         def download(s, doc, name, folder):
             f = tmp_path / "files" / name
             f.parent.mkdir(parents=True, exist_ok=True)
@@ -149,7 +155,7 @@ def run(tmp_path, monkeypatch):
                     download=download, encode=lambda video: video.with_name(video.stem + "-instagram.mp4"),
                     publish_file=lambda path: f"https://example.org/reels/{path.name}",
                     make_publishers=make, report=tmp_path / "report.json",
-                    settings_path=cfg.root / "config" / "themes-tiktok.yaml")
+                    settings_path=path)
         state = json.loads((tmp_path / "themes-tiktok.json").read_text())["posts"]["2026-11-30"]
         return out, state, asked
     return go
@@ -159,7 +165,17 @@ def pubs(fb=("complete", False), ig=("complete", False)):
     return {"facebook": FakePub("facebook", fb), "instagram": FakePub("instagram", ig), "tiktok": FakePub("tiktok")}
 
 
-def test_the_draft_goes_to_tiktok_after_metas_check_and_nothing_is_published_on_meta(run):
+def test_the_channel_sends_the_draft_directly_without_meta(run):
+    p = pubs()
+    out, state, asked = run(p, check=False)
+    assert asked == [["tiktok"]] and not out["failed"]
+    assert not p["facebook"].calls and not p["instagram"].calls
+    assert p["tiktok"].calls[0][0] == "publish"
+    assert p["tiktok"].calls[0][1].video.name == "tiktok-short-1-lahab-en-tiktok.mp4"
+    assert state["results"]["tiktok"]["status"] == "draft" and not state["results"]["tiktok"].get("rights")
+
+
+def test_with_the_setting_the_draft_goes_after_metas_check_and_nothing_is_published_on_meta(run):
     p = pubs()
     out, state, asked = run(p)
     assert asked == [["facebook", "instagram", "tiktok"]] and not out["failed"]
