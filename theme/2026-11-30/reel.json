@@ -1,0 +1,41 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-11-30",
+ "created": "2026-11-30T12:25:03+00:00",
+ "key": "theme:2026-11-30",
+ "day": "2026-11-30",
+ "time": "13:00",
+ "title": "The People of the Cave: 3 moments · أصحاب الكهف: ٣ مواقف",
+ "passage": "Les gens de la caverne : le film",
+ "label": "The People of the Cave: 3 moments · أصحاب الكهف: ٣ مواقف",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/2252726132337478/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/watch?v=vaJodaxvBCw",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "قصة أصحاب الكهف: 3 مواقف · The story of the People of the Cave: 3 moments",
+  "description": "شباب سابوا مدينتهم بدعوة واحدة، وشمس بتميل عن كهفهم كل يوم، ونومة تلتمية وتسع سنين فاكرينها يوم: القصة اللي في أول سورة الكهف، في تلات مواقف. ربنا بيعمل إيه مع اللي يلجأ له.\n\nYoung men who leave their city with a single prayer, a sun that turns away from their cave every day, and a sleep of three hundred and nine years they took for a day: the story at the start of Surat al-Kahf, in three moments. What God does for those who take refuge in Him.\n\nChapters:\n0:00 تلات مواقف · Three moments\n0:12 أول سورة الكهف · The opening of Surat al-Kahf\n0:42 دعوة في كهف · A prayer in a cave\n1:49 شمس بتميل عنهم · A sun that turned away\n2:57 فاكرينها يوم · They thought it was a day\n4:01 ليه القصة دي؟ · Why this story?\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih Muslim 809a · Reading: Ryadussalihin.org · https://sunnah.com/muslim:809a\n• Surah Al-Kahf (18:9) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/9\n• Meaning after Al-Tafsir al-Muyassar (18:9) · https://quran.com/18:9/tafsirs/ar-tafsir-muyassar\n• Surah Al-Kahf (18:10) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/10\n• Surah Al-Kahf (18:17) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/17\n• Surah Al-Kahf (18:19) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/19\n• Surah Al-Kahf (18:25) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/25\n• Sahih al-Bukhari 6324 · Reading: Abu Malik Ibn Abd'Azeez as-Salafi al-Asqalane · https://sunnah.com/bukhari:6324\n• Surah Al-Kahf (18:21) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/21\n• Meaning after Al-Tafsir al-Muyassar (18:21) · https://quran.com/18:21/tafsirs/ar-tafsir-muyassar\n• Surah Al-Kahf (18:22) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/22\n• Meaning after Tafsir as-Sa'di (18:22) · https://quran.com/18:22/tafsirs/ar-tafseer-al-saddi\n• Surah Al-Kahf (18:26) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/26\n• Meaning after Tafsir as-Sa'di (18:26) · https://quran.com/18:26/tafsirs/ar-tafseer-al-saddi\n• Meaning after Tafsir as-Sa'di (18:21) · https://quran.com/18:21/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (adege, TeeFarm) · Ambience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#القرآن_الكريم #أصحاب_الكهف #Quran #سورة_الكهف",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-film-16x9.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-film-thumbnail-awake.jpg",
+  "url": "https://www.youtube.com/watch?v=vaJodaxvBCw"
+ },
+ "match": [
+  "theme:kahf/film",
+  "theme:kahf-9x16/film"
+ ],
+ "notes": []
+}
