@@ -22,7 +22,8 @@
     "juz-amma/98:1-5",
     "juz-amma/98:6-8",
     "juz-amma/97:1-5",
-    "juz-amma/96:1-5"
+    "juz-amma/96:1-5",
+    "juz-amma/96:6-19"
    ]
   },
   "themes": {
@@ -1120,6 +1121,42 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/029_061-061.mp4"
+   }
+  },
+  "2026-11-30/morning": {
+   "queue": "reading",
+   "item": "juz-amma/96:6-19",
+   "passage": "96:6-19",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1664409614610115",
+     "url": "https://www.facebook.com/reel/1664409614610115/",
+     "error": null,
+     "at": "2026-11-30T06:23:12+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "17901988980397132",
+     "url": "https://www.instagram.com/reel/DgWv3lLhJgO/",
+     "error": null,
+     "at": "2026-11-30T06:23:12+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "1_v-W82NPUg",
+     "url": "https://youtube.com/shorts/1_v-W82NPUg",
+     "error": null,
+     "at": "2026-11-30T06:27:22+00:00"
+    }
+   },
+   "reciter": "sayegh",
+   "background": "sea",
+   "seconds": 61.1,
+   "hook": "رَّءَاهُ ٱسْتَغْنَىٰٓ",
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/096_006-019.mp4"
    }
   }
  },
