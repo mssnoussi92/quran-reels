@@ -23,7 +23,8 @@
     "juz-amma/98:6-8",
     "juz-amma/97:1-5",
     "juz-amma/96:1-5",
-    "juz-amma/96:6-19"
+    "juz-amma/96:6-19",
+    "juz-amma/95:1-8"
    ]
   },
   "themes": {
@@ -1157,6 +1158,42 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/096_006-019.mp4"
+   }
+  },
+  "2026-12-01/morning": {
+   "queue": "reading",
+   "item": "juz-amma/95:1-8",
+   "passage": "95:1-8",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1506652851388478",
+     "url": "https://www.facebook.com/reel/1506652851388478/",
+     "error": null,
+     "at": "2026-12-01T06:20:43+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18190005247419674",
+     "url": "https://www.instagram.com/reel/DgZUaRACyCA/",
+     "error": null,
+     "at": "2026-12-01T06:20:43+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "u6izOeiHT0I",
+     "url": "https://youtube.com/shorts/u6izOeiHT0I",
+     "error": null,
+     "at": "2026-12-01T06:24:06+00:00"
+    }
+   },
+   "reciter": "fares_abbad",
+   "background": "forest-sunrise",
+   "seconds": 43.3,
+   "hook": "وَطُورِ سِينِينَ",
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/095_001-008.mp4"
    }
   }
  },
