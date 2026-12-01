@@ -710,6 +710,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-01": {
+   "label": "Les gens de la caverne, short 1 : la fuite",
+   "videos": {
+    "facebook": "kahf/short-1",
+    "instagram": "kahf/short-1",
+    "youtube": "kahf/short-1"
+   },
+   "at": "2026-12-01T11:41:22+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1660153578849439",
+     "url": "https://www.facebook.com/reel/1660153578849439/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.10012467499996092,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18141649789728755",
+     "url": "https://www.instagram.com/reel/DgZ5hboMJ58/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.05819083000006,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "t280K2R8T34",
+     "url": "https://youtube.com/shorts/t280K2R8T34",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
