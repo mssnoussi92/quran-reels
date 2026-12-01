@@ -1,0 +1,27 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-01",
+ "created": "2026-12-01T09:44:27+00:00",
+ "key": "theme:2026-12-01",
+ "day": "2026-12-01",
+ "time": "11:00",
+ "title": "A du'a for when you feel trapped · Un du'a pour quand tu te sens pris au piège",
+ "passage": "Younous : « A du'a for when you feel trapped »",
+ "label": "A du'a for when you feel trapped · Un du'a pour quand tu te sens pris au piège",
+ "results": [
+  {
+   "name": "TikTok",
+   "url": null,
+   "label": "brouillon, non publié"
+  }
+ ],
+ "tiktok": "A du'a for when you feel trapped\nUn du'a pour quand tu te sens pris au piège\n\nQuran 21:87-88 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nat-Tirmidhi 3505 · Al-Albani: Sahih\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Dua #Quran #Islam #Muslim #QuranRecitation\n",
+ "video": {
+  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-2-written-en-tiktok.mp4"
+ },
+ "youtube": null,
+ "match": [
+  "theme:tiktok/short-2"
+ ],
+ "notes": []
+}
