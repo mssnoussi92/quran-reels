@@ -1,27 +1,45 @@
 {
  "kind": "theme",
  "id": "theme/2026-12-01",
- "created": "2026-12-01T09:44:27+00:00",
+ "created": "2026-12-01T11:46:12+00:00",
  "key": "theme:2026-12-01",
  "day": "2026-12-01",
- "time": "11:00",
- "title": "A du'a for when you feel trapped · Un du'a pour quand tu te sens pris au piège",
- "passage": "Younous : « A du'a for when you feel trapped »",
- "label": "A du'a for when you feel trapped · Un du'a pour quand tu te sens pris au piège",
+ "time": "13:00",
+ "title": "They left their city… and hid in a cave! · سابوا مدينتهم… واستخبّوا في كهف!",
+ "passage": "Les gens de la caverne, short 1 : la fuite",
+ "label": "They left their city… and hid in a cave! · سابوا مدينتهم… واستخبّوا في كهف!",
  "results": [
   {
-   "name": "TikTok",
-   "url": null,
-   "label": "brouillon, non publié"
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1660153578849439/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DgZ5hboMJ58/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/t280K2R8T34",
+   "label": "publié"
   }
  ],
- "tiktok": "A du'a for when you feel trapped\nUn du'a pour quand tu te sens pris au piège\n\nQuran 21:87-88 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nat-Tirmidhi 3505 · Al-Albani: Sahih\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Dua #Quran #Islam #Muslim #QuranRecitation\n",
+ "tiktok": "",
  "video": {
-  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-2-written-en-tiktok.mp4"
+  "tiktok": null
  },
- "youtube": null,
+ "youtube": {
+  "title": "سابوا مدينتهم… واستخبّوا في كهف! · They left their city… and hid in a cave!",
+  "description": "شباب سابوا مدينتهم وبيوتهم واستخبّوا في كهف، عشان قومهم كانوا عايزين يجبروهم يعبدوا أصنام. ودخلوا بدعوة واحدة… عملوا اللي عليهم، وطلبوا الباقي من ربنا.\n\nYoung men left their city and their homes to hide in a cave, because their people wanted to force them to worship idols. They went in with a single prayer. They did their part, and asked God for the rest.\n\nأصحاب الكهف · الجزء ١ من ٣ · The People of the Cave · part 1/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Meaning after Al-Tafsir al-Muyassar (18:10) · https://quran.com/18:10/tafsirs/ar-tafsir-muyassar\n• Surah Al-Kahf (18:10) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/10\n• Meaning after Tafsir as-Sa'di (18:10) · https://quran.com/18:10/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (adege) · Ambience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الثبات #القرآن_الكريم #أصحاب_الكهف #Quran #قصص_القرآن",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-1-refuge.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-1-refuge-cover.jpg",
+  "url": "https://youtube.com/shorts/t280K2R8T34"
+ },
  "match": [
-  "theme:tiktok/short-2"
+  "theme:kahf/short-1"
  ],
  "notes": []
 }
