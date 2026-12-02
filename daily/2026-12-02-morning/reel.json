@@ -1,0 +1,68 @@
+{
+ "kind": "daily",
+ "id": "daily/2026-12-02-morning",
+ "stage": "daily",
+ "stage_label": "Publié par le calendrier",
+ "created": "2026-12-02T06:19:33+00:00",
+ "passage": "94:1-8",
+ "surah": {
+  "en": "Ash-Sharh",
+  "ar": "الشرح"
+ },
+ "title": "94:1-8 · Surah Ash-Sharh · سورة الشرح",
+ "reciter": "Muhammad Siddiq Al-Minshawi",
+ "seconds": null,
+ "background": "",
+ "platforms": [
+  "Facebook",
+  "Instagram",
+  "TikTok (brouillon)"
+ ],
+ "issue": {
+  "title": "📋 Légendes à copier (TikTok, YouTube)",
+  "url": "https://github.com/mssnoussi92/quran-reels/issues/5"
+ },
+ "video": {
+  "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-02-morning-094_001-008.mp4",
+  "youtube": null
+ },
+ "frames": [],
+ "captions": [
+  {
+   "label": "Facebook",
+   "text": "سورة الشرح · Surah Ash-Sharh (94:1-8)\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n🎙️ صوت بالذكاء الاصطناعي · AI voice\n\n@quran_words_daily\n\n#QuranWordsDaily #Quran #JuzAmma #SurahAshSharh #سورة_الشرح #القرآن_الكريم #جزء_عم #Minshawi"
+  },
+  {
+   "label": "Instagram",
+   "text": "سورة الشرح · Surah Ash-Sharh (94:1-8)\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n@quran_words_daily\n\n#القرآن_الكريم #سورة_الشرح #جزء_عم #QuranWordsDaily #Quran\n"
+  },
+  {
+   "label": "TikTok",
+   "text": "سورة الشرح · Surah Ash-Sharh (94:1-8)\n\nأَلَمْ نَشْرَحْ لَكَ صَدْرَكَ ﴿١﴾\nوَوَضَعْنَا عَنكَ وِزْرَكَ ﴿٢﴾\nٱلَّذِىٓ أَنقَضَ ظَهْرَكَ ﴿٣﴾\nوَرَفَعْنَا لَكَ ذِكْرَكَ ﴿٤﴾\nفَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ﴿٥﴾\nإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ﴿٦﴾\nفَإِذَا فَرَغْتَ فَٱنصَبْ ﴿٧﴾\nوَإِلَىٰ رَبِّكَ فَٱرْغَب ﴿٨﴾\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الشرح #جزء_عم #QuranWordsDaily #Quran\n"
+  }
+ ],
+ "youtube": null,
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1884514272968450/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/Dgb49Vthatp/",
+   "label": "publié"
+  }
+ ],
+ "notes": [
+  "YouTube : rien pour ce créneau, ne pas y mettre cette vidéo : sur YouTube, toujours Tawfiq As-Sayegh, et il n'est pas prêt pour ce passage."
+ ],
+ "key": "2026-12-02/morning",
+ "day": "2026-12-02",
+ "time": "07:30",
+ "tiktok": "سورة الشرح · Surah Ash-Sharh (94:1-8)\n\nأَلَمْ نَشْرَحْ لَكَ صَدْرَكَ ﴿١﴾\nوَوَضَعْنَا عَنكَ وِزْرَكَ ﴿٢﴾\nٱلَّذِىٓ أَنقَضَ ظَهْرَكَ ﴿٣﴾\nوَرَفَعْنَا لَكَ ذِكْرَكَ ﴿٤﴾\nفَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ﴿٥﴾\nإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ﴿٦﴾\nفَإِذَا فَرَغْتَ فَٱنصَبْ ﴿٧﴾\nوَإِلَىٰ رَبِّكَ فَٱرْغَب ﴿٨﴾\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الشرح #جزء_عم #QuranWordsDaily #Quran\n",
+ "match": [
+  "slot:2026-12-02/morning"
+ ],
+ "dry_run": false
+}
