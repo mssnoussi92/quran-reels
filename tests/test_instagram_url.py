@@ -138,5 +138,8 @@ def test_a_slot_the_owner_names_gets_its_youtube_version_once_its_reciter_is_rea
     got = daily.youtube_catch_up(sched, {}, state, now, set(), again)
     assert [(p.day, p.slot.name, p.platforms, p.retry) for p in got] == [
         (date(2026, 12, 2), "morning", ["youtube"], True)]
+    timed = daily.named_again(["2026-12-02/morning@17:45"], ZoneInfo("Europe/Paris"))    # not before 17:45 Paris
+    assert daily.youtube_catch_up(sched, {}, state, now.replace(hour=17, minute=30), set(), timed) == []
+    assert len(daily.youtube_catch_up(sched, {}, state, now, set(), timed)) == 1
     state.data["slots"]["2026-12-02/morning"]["results"]["youtube"] = {"status": "published", "id": "y"}
     assert daily.youtube_catch_up(sched, {}, state, now, set(), again) == []          # once only
