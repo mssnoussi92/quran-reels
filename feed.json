@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-02T06:19:33+00:00",
+ "updated": "2026-12-02T09:44:06+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-02",
+   "kind": "theme",
+   "key": "theme:2026-12-02",
+   "day": "2026-12-02",
+   "time": "11:00",
+   "created": "2026-12-02T09:44:05+00:00",
+   "title": "A word in the Quran that might describe you · Un mot du Coran qui te décrit peut-être",
+   "passage": "« كنود » : « A word in the Quran that might describe you »",
+   "label": "A word in the Quran that might describe you · Un mot du Coran qui te décrit peut-être",
+   "reciter": "",
+   "results": [
+    {
+     "name": "TikTok",
+     "url": null,
+     "label": "brouillon, non publié"
+    }
+   ],
+   "tiktok": "A word in the Quran that might describe you\nUn mot du Coran qui te décrit peut-être\n\nQuran 100:6-8 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nTafsir Ibn Kathir · Al-Tafsir al-Muyassar · Tafsir as-Sa'di\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Gratitude #Quran #Islam #Muslim #QuranRecitation\n",
+   "video": {
+    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-3-kanud-en-tiktok.mp4"
+   },
+   "youtube": null,
+   "notes": [],
+   "match": [
+    "theme:tiktok/short-3"
+   ]
+  },
   {
    "id": "daily/2026-12-02-morning",
    "kind": "daily",
