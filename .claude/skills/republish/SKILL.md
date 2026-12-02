@@ -35,7 +35,7 @@ steps below close them.
    ```
    The old record stays under `removed`; `--claimed` keeps the reciter out for good.
 3. **Publish.**
-   - Inside the slot window (3 h after 07:30 / 19:30 Paris): dispatch `daily.yml` on `main`,
+   - Inside the slot window (3 h after 10:00 / 18:00 Paris; the evening slot on Sundays): dispatch `daily.yml` on `main`,
      no inputs. It publishes the passage on every platform with the rotation's choice and
      records it.
    - Outside it: nothing to do, the next slot of the same queue publishes it.

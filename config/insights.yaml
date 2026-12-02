@@ -155,12 +155,24 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       (l'écran du mot et les hashtags arabes partent le 24 : avant / après sur Instagram, avec prudence)"
     platforms: [instagram]
     kinds: [Reels]
-  - what: "Une semaine sans reel : les six shorts des accroches à 07:30"
+  - what: "Reels du matin à 10:00 et vidéos thématiques à 16:00"
+    since: 2026-12-03
+    where: "partout (choix du propriétaire, 2026-12-02 : « changer les heures pour 10h et 16h », dès le 3) : les reels
+      du matin (07:30 avant), la semaine des accroches comprise, et les vidéos thématiques du lundi au dimanche (13:00
+      depuis le 27 novembre, 18:00 avant) ; config/schedule.yaml, config/themes.yaml, config/themes-matin.yaml"
+    judge: "les vues à 48 h, avant / après, par plateforme : les reels du matin sur YouTube (médianes du 2026-12-02 : 443
+      vers 07:30 par le run, 4 reels, contre ≈ 950 à 1 100 de 9 h à 12 h à la main avant le 21 novembre, quand la langue et
+      les sous-titres ont aussi changé) et sur Instagram (6 vers 07:30) ; les vidéos thématiques (13:00 : 1 ou 2 par
+      plateforme, aucune différence avec 18:00) ; les accroches partent le 7 : du 7 au 13, le matin ne compare plus
+      des reels"
+    platforms: [youtube, facebook, instagram]
+    kinds: [Reels, Shorts thématiques]
+  - what: "Une semaine sans reel : les six shorts des accroches à 10:00"
     since: 2026-12-07
     days: 7
     where: "le matin du 7 au 10, du 12 et du 13 décembre, partout (choix du propriétaire, 2026-12-02 ; Al-Kahf garde
-      le vendredi 11) : config/themes-matin.yaml"
-    judge: "les vues à 48 h des six shorts contre les reels du matin d'avant (médianes du 2026-12-02 : YouTube 907 contre
+      le vendredi 11) : config/themes-matin.yaml ; 10:00, comme les reels du matin depuis le 3 (07:30 avant)"
+    judge: "les vues à 48 h des six shorts contre les reels du matin d'avant, ceux de 10:00 du 3 au 6 surtout (médianes du 2026-12-02 : YouTube 907 contre
       276 pour un short thématique, Instagram 6 contre 128, Facebook 252 contre 207) ; entre eux, l'accroche (le défi,
       la croyance, l'aveu, chacune deux fois) à 3 s sur Instagram, au début de la courbe sur Facebook, au premier quart
       sur YouTube : deux vidéos par accroche donnent une piste, pas une preuve ; et les abonnés de la semaine"

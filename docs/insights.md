@@ -471,6 +471,24 @@ n'est pas proposée : sur Instagram et TikTok un short thématique fait autant q
 **Pour Meta, la réponse est venue avant cette revue** : la page test « معاك 5 ثواني » (ci-dessous) fait les mêmes chiffres que
 la Page, et le propriétaire a choisi une seule Page le 2026-11-29. Le 6 décembre, il reste la règle YouTube ci-dessus.
 
+## Les heures 10:00 et 16:00 (depuis le 3 décembre)
+
+**Choix du propriétaire, 2026-12-02** (question à choix : « changer les heures pour 10h et 16h », dès le lendemain) : les
+reels du matin à **10:00** (07:30 avant), la semaine des accroches comprise ; les vidéos thématiques à **16:00** (13:00
+depuis le 27 novembre, 18:00 avant), dimanche compris. Les chiffres du jour, en médiane à 48 h :
+
+- **Reels du matin sur YouTube** : 443 vues vers 07:30 par le run (n = 4) contre ≈ 950 à 1 100 de 9 h à 12 h, quand il les
+  mettait en ligne à la main avant le 21 novembre (n = 12) ; la langue déclarée et les sous-titres ont changé le même jour
+  que l'heure : une piste, pas une preuve. Sur Facebook, l'heure ne change rien (252 vers 07:30, 240 à 300 ailleurs) ; sur
+  Instagram, 6 vers 07:30.
+- **Vidéos thématiques** : 13:00 n'avait que 1 ou 2 vidéos par plateforme (Facebook 195, Instagram 142, YouTube 406, contre
+  207, 126, 387 à 18:00) ; l'essai de 13:00 s'arrête là, sans réponse. La session l'a dit : 16:00 tombe à la fin de la plage
+  où ses spectateurs YouTube sont là (14 h à 16 h en semaine), pas au début.
+
+**Quand le lire** : à la revue du 6 décembre, un premier regard seulement (3 ou 4 vidéos par heure) ; du 7 au 13, le matin
+n'a pas de reel (les accroches, à 10:00) ; le jugement des reels à 10:00 à la revue du 20 décembre, celui des vidéos
+thématiques à 16:00 à celle du 13. `trials` : « Reels du matin à 10:00 et vidéos thématiques à 16:00 ».
+
 ## Essai d'une deuxième page Meta : « معاك 5 ثواني » (quiz 4 à 6)
 
 Décidé avec le propriétaire le 2026-11-18 (questions à choix), après la question « une Page ou deux » ci-dessus : son

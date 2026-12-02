@@ -1,7 +1,7 @@
 # Vidéos thématiques sur la Page (publication automatique)
 
 Décidé avec le propriétaire le 2026-11-15 (« je valide ») : les vidéos de quran-themes-demo (films, shorts
-d'histoire, épisodes de séries) sortent sur la Page à **18:00, heure de France** (19:00 jusqu'au 2026-11-19, sa demande), **13:00 à partir du vendredi 27 novembre** (son choix du 2026-11-21 : ses spectateurs YouTube sont là surtout de 14 h à 16 h en semaine, d'après Studio ; après les versions courtes de Dhul-Qarnayn, 24-26, pour ne pas mélanger les deux essais ; toutes les plateformes, le run publie d'un coup ; `times` de config/themes.yaml), du lundi au samedi, sans geste de sa
+d'histoire, épisodes de séries) sortent sur la Page à **18:00, heure de France** (19:00 jusqu'au 2026-11-19, sa demande), **16:00 à partir du jeudi 3 décembre** (son choix du 2026-12-02 : « changer les heures pour 10h et 16h », dimanche compris ; les reels du matin passent à 10:00 le même jour), 13:00 du vendredi 27 novembre au 2 décembre (son choix du 2026-11-21 : ses spectateurs YouTube sont là surtout de 14 h à 16 h en semaine, d'après Studio ; après les versions courtes de Dhul-Qarnayn, 24-26, pour ne pas mélanger les deux essais ; toutes les plateformes, le run publie d'un coup ; `times` de config/themes.yaml), du lundi au samedi, sans geste de sa
 part, à partir du **jeudi 19 novembre** (le short 3 du du'a ; son choix du 2026-11-19, au lieu du lundi 23,
 le film de Dhul-Qarnayn). Avant, il les publie à la main.
 
@@ -108,7 +108,7 @@ version courte pour Facebook et Instagram : `qarnayn-short-1-west-cut.mp4`, 1:13
 |---|---|
 | Réglages | `config/themes.yaml` (`from`, heure, fenêtre, plateformes, `reels_max_seconds`) |
 | Code | `src/quran_reels/themepub/` : `texts.py` (les textes), `calendar.py` (le jour → la vidéo), `run.py` (dû, téléchargement, publication, état, rapport) |
-| Workflow | `.github/workflows/themes.yml`, groupe `accounts` ; lancé par le planificateur à 17:40 (lundi à samedi), à 12:40 à partir du 27 novembre (les deux heures pendant le changement : le run décide seul de ce qui est dû) |
+| Workflow | `.github/workflows/themes.yml`, groupe `accounts` ; lancé par le planificateur à 15:40 chaque jour à partir du 3 décembre (12:40 du 27 novembre au 2 décembre, 17:40 avant ; le run décide seul de ce qui est dû) |
 | État | `themes.json` sur la branche `state` : une entrée par jour, un résultat par plateforme |
 | Alerte | ticket « ⚠️ Vidéo thématique en échec » (`notify --alert themes`), le sien |
 
@@ -119,7 +119,7 @@ quran-reels themes run --dry-run --day 2026-11-24   # essai à blanc d'un jour :
 ```
 
 - Une plateforme déjà faite pour le jour n'est jamais renvoyée ; une qui a échoué avant que rien ne lui parvienne
-  est réessayée au run suivant de la fenêtre (18:00 − 20 min à 21:00 ; 12:40 à 16:00 à partir du 27 novembre).
+  est réessayée au run suivant de la fenêtre (18:00 − 20 min à 21:00 ; 12:40 à 16:00 du 27 novembre au 2 décembre ; 15:40 à 19:00 à partir du 3 décembre).
 - L'essai à blanc ne publie rien, n'enregistre rien et n'envoie aucun brouillon TikTok (il arriverait dans la boîte).
 - `themes check` sert à la revue du dimanche : un jour sans vidéo (« à faire »), une ligne non reliée ou un fichier
   absent de `page-<doc>` y apparaissent avant le jour.
@@ -188,20 +188,21 @@ compris, contre l'avis de la session (sur YouTube, le reel du matin fait 907 vue
 276 ; sur Instagram 6 contre 128) ; les matins du **lundi 7 au jeudi 10, du samedi 12 et du dimanche 13**, Al-Kahf
 garde son vendredi 11 ; le dimanche 13 au soir, pas de reel non plus. Les six shorts du pilote des accroches de
 quran-themes-demo (`docs/scripts/accroches.md` : le défi, la croyance, l'aveu, chacun en bonhomme puis dans un autre
-style) sortent à **07:30**, à l'heure du reel ; la vidéo thématique de 13:00 continue (son calendrier n'en prend qu'une par
+style) sortent à **10:00**, à l'heure du reel (07:30 jusqu'à son choix du même soir : « changer les heures pour 10h et 16h ») ;
+la vidéo thématique de 16:00 continue (son calendrier n'en prend qu'une par
 plateforme et par jour : le matin a le sien).
 
 | Pièce | Où |
 |---|---|
 | Pas de reel | `days` des créneaux de `config/schedule.yaml` : le 7 au 10, le 12 et le 13 hors des périodes ; les files attendent |
-| Réglages | `config/themes-matin.yaml` : 07:30, Facebook, Instagram et YouTube, la vérification de Meta avant tout, comme à 13:00 |
+| Réglages | `config/themes-matin.yaml` : 10:00, Facebook, Instagram et YouTube, la vérification de Meta avant tout, comme à 16:00 |
 | Calendrier et textes | `docs/retention/calendar-matin.md` de quran-themes-demo ; `publication-accroches.md` et `publication-nabi.md` (validés par lui le 2026-12-02) |
 | Fichiers | pré-releases `page-accroches` et `page-nabi` |
-| Workflow | `themes.yml` avec `page: matin` : l'étape de la Page ; lancé par le planificateur à 07:12 Paris ces jours-là, après `daily.yml` |
+| Workflow | `themes.yml` avec `page: matin` : l'étape de la Page ; lancé par le planificateur à 09:43 Paris ces jours-là, après `daily.yml` |
 | État | `themes-matin.json` sur la branche `state` |
 | Alerte | ticket « ⚠️ Vidéo thématique du matin en échec » (`notify --alert matin`) |
 
-Sa propre entrée sur la page « À publier » (`key_suffix: matin`), sinon le run de 13:00 la remplacerait. Le
+Sa propre entrée sur la page « À publier » (`key_suffix: matin`), sinon le run de 16:00 la remplacerait. Le
 lundi 14, les reels reviennent ; `calendar-matin.md` n'a plus de ligne, le run du matin n'a rien à faire.
 
 ```bash
