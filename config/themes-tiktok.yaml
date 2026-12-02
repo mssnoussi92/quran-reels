@@ -26,3 +26,6 @@ time: "11:00"              # Paris, every day that has a video (owner, 2026-11-2
 early_minutes: 20
 window_hours: 3
 platforms: [tiktok]
+# Its own entry on the page « À publier » (theme/<day>-tiktok/reel.json): sharing the Page's theme/<day>, its caption
+# was replaced every day by the Page's run two hours later (2026-12-02, themepub/run.py: item_key).
+key_suffix: tiktok

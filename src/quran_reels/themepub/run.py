@@ -521,7 +521,7 @@ def _item(s: dict[str, Any], row: cal.Row, entry: dict,
                  + (f" · titre : `{title}`" if title else "")
                  + " · description : la page « À publier »."]
     tiktok = row.videos.get("tiktok")
-    return {"key": item_key(row), "day": row.day.isoformat(),
+    return {"key": item_key(row, s), "day": row.day.isoformat(),
             "time": time_for(s, row.day), "passage": row.label,
             "label": v.title if v else "", "results": results,
             "caption": tiktok.captions.get("tiktok", "") if tiktok else "",
@@ -529,10 +529,15 @@ def _item(s: dict[str, Any], row: cal.Row, entry: dict,
             "notes": notes, "youtube": texts, "match": match_keys(row)}
 
 
-def item_key(row: cal.Row) -> str:
+def item_key(row: cal.Row, s: dict[str, Any] | None = None) -> str:
     """The day's video in the captions issue and on the page publier.html: « theme:<day> »; the
-    second video of a day « theme:<day>-2 »."""
-    return f"theme:{row.day.isoformat()}" + (f"-{row.n}" if row.n > 1 else "")
+    second video of a day « theme:<day>-2 »; another channel's, with its `key_suffix`
+    (« theme:<day>-tiktok »: the TikTok channel's draft and the Page's video of the same day
+    were one page entry, theme/<day>/reel.json, and the Page's run, two hours later, replaced
+    the TikTok caption the owner needs, 2026-12-02)."""
+    suffix = str((s or {}).get("key_suffix") or "")
+    return (f"theme:{row.day.isoformat()}" + (f"-{row.n}" if row.n > 1 else "")
+            + (f"-{suffix}" if suffix else ""))
 
 
 def youtube_texts(s: dict[str, Any], yt: texts_mod.Video | None) -> dict[str, str] | None:
