@@ -1215,6 +1215,13 @@
      "url": "https://www.instagram.com/reel/Dgb49Vthatp/",
      "error": null,
      "at": "2026-12-02T06:19:28+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "zQZNIoVI_vU",
+     "url": "https://youtube.com/shorts/zQZNIoVI_vU",
+     "error": null,
+     "at": "2026-12-02T16:56:31+00:00"
     }
    },
    "reciter": "minshawi",
@@ -1222,8 +1229,8 @@
    "seconds": 43.1,
    "hook": "أَنقَضَ",
    "youtube": {
-    "reciter": null,
-    "error": "94:6,7,8 pas encore vérifiées"
+    "reciter": "sayegh",
+    "video": "youtube/094_001-008.mp4"
    }
   }
  },
