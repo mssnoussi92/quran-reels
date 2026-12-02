@@ -1,7 +1,8 @@
 """The morning theme videos (owner's decision, 2026-12-02: « pauser pendant une semaine les reels de récitation la
 semaine prochaine et tester ces vidéos thématiques à partir du lundi »; his choices the same day: on every platform,
-Al-Kahf keeps its Friday 11): the six shorts of the hook pilot of quran-themes-demo at 07:30 Paris on 7-10, 12 and
-13 December, with the workflow `themes` and `page: matin`; no reel on those days (config/schedule.yaml)."""
+Al-Kahf keeps its Friday 11): the six shorts of the hook pilot of quran-themes-demo at 10:00 Paris (his choice of the same
+evening: « changer les heures pour 10h et 16h ») on 7-10, 12 and 13 December, with the workflow `themes` and
+`page: matin`; no reel on those days (config/schedule.yaml)."""
 from datetime import date, datetime
 
 import yaml
@@ -111,21 +112,21 @@ def sources():
     return R.Sources(videos, rows)
 
 
-def test_the_settings_say_07_30_on_the_pages_platforms_from_the_7th():
+def test_the_settings_say_10_00_on_the_pages_platforms_from_the_7th():
     s = settings()
-    assert s["time"] == "07:30" and s["platforms"] == ["facebook", "instagram", "youtube"]
+    assert s["time"] == "10:00" and s["platforms"] == ["facebook", "instagram", "youtube"]
     assert str(s["from"]) == "2026-12-07" and s["calendar"] == "docs/retention/calendar-matin.md"
-    assert not s.get("rights_check") and not s.get("times")     # Meta's check of Facebook and Instagram, as at 13:00
+    assert not s.get("rights_check") and not s.get("times")     # Meta's check of Facebook and Instagram, as at 16:00
 
 
-def test_the_days_row_is_due_at_07_30_paris_on_its_own_page_entry():
+def test_the_days_row_is_due_at_10_00_paris_on_its_own_page_entry():
     s, src = settings(), sources()
-    assert R.due(s, {"posts": {}}, src, paris("2026-12-08", "07:09")) is None
-    row = R.due(s, {"posts": {}}, src, paris("2026-12-08", "07:12"))
+    assert R.due(s, {"posts": {}}, src, paris("2026-12-08", "09:39")) is None
+    row = R.due(s, {"posts": {}}, src, paris("2026-12-08", "09:43"))
     assert row.day == date(2026, 12, 8) and set(row.videos) == {"facebook", "instagram", "youtube"}
-    assert R.item_key(row, s) == "theme:2026-12-08-matin"     # never the 13:00 video's entry
-    assert R.due(s, {"posts": {}}, src, paris("2026-12-08", "10:31")) is None
-    assert R.due(s, {"posts": {}}, src, paris("2026-12-09", "07:30")) is None
+    assert R.item_key(row, s) == "theme:2026-12-08-matin"     # never the 16:00 video's entry
+    assert R.due(s, {"posts": {}}, src, paris("2026-12-08", "13:01")) is None
+    assert R.due(s, {"posts": {}}, src, paris("2026-12-09", "10:00")) is None
 
 
 def test_no_reel_on_the_six_days_al_kahf_on_friday_and_the_reels_back_on_the_14th():
@@ -145,3 +146,14 @@ def test_the_morning_has_its_own_failure_issue_state_and_settings():
     env = wf["jobs"]["post"]["env"]
     assert "themes-matin.json" in env["STATE_FILE"] and "config/themes-matin.yaml" in env["SETTINGS"]
     assert "matin" in wf[True]["workflow_dispatch"]["inputs"]["page"]["options"]
+
+
+def test_from_the_3rd_the_morning_reel_is_at_10_00_and_the_theme_video_at_16_00():
+    """Owner's choice, 2026-12-02 (« changer les heures pour 10h et 16h », from the 3rd)."""
+    sched = load_schedule(load())
+    morning = next(s for s in sched.slots if s.name == "morning")
+    assert f"{morning.at:%H:%M}" == "10:00"
+    page = R.settings(load(), load().root / "config" / "themes.yaml")
+    assert R.time_for(page, date(2026, 12, 2)) == "13:00"
+    assert R.time_for(page, date(2026, 12, 3)) == "16:00"
+    assert R.time_for(page, date(2026, 12, 6)) == "16:00"         # Sundays too: the stickman shorts

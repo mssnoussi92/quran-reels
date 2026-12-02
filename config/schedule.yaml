@@ -16,7 +16,11 @@ pause:                     # days without a reel: nothing published, no slot cou
 # optional; none: every day). Outside them a slot is not due, not shown, never a missed slot.
 slots:
   morning:
-    time: "07:30"          # before work and school; 09:30 in Mecca, 06:30 in Casablanca
+    time: "10:00"          # owner's choice, 2026-12-02 (« changer les heures pour 10h et 16h », from the 3rd):
+                           # his YouTube reels went out at 9-12 by hand before 2026-11-21 (median at 48 h
+                           # ≈ 950-1100 views) and at ≈ 07:30 by the run since (443, 4 reels; language and
+                           # captions changed the same day); 12:00 in Mecca, 09:00 in Casablanca. Before:
+                           # 07:30, before work and school (2026-11-05 to 2026-12-02)
     queue: reading
     days:
       - from: 2026-11-14   # its 2026-11-13 slot was still paused (back with that evening's)
@@ -24,7 +28,7 @@ slots:
       # No reel on 7-10, 12 and 13 December (owner's decision, 2026-12-02: « pauser pendant une semaine
       # les reels de récitation la semaine prochaine et tester ces vidéos thématiques à partir du
       # lundi »; his choices the same day: on every platform, Al-Kahf keeps its Friday 11): the six
-      # shorts of the hook pilot go out at 07:30 instead (config/themes-matin.yaml). The queues wait.
+      # shorts of the hook pilot go out at 10:00 instead (config/themes-matin.yaml). The queues wait.
       - from: 2026-12-11   # Friday: Al-Kahf
         until: 2026-12-11
       - from: 2026-12-14   # the reels are back

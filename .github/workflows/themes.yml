@@ -7,7 +7,8 @@ name: themes
 # its own version as a draft in the inbox; YouTube by hand (the captions issue gives the file).
 # Nothing before config/themes.yaml `from` (the owner publishes those by hand).
 #
-# Started by the scheduler session at 17:40 Paris, Monday to Saturday, not by GitHub's cron.
+# Started by the scheduler session at 15:40 Paris every day (16:00 from 2026-12-03; 12:40 for 13:00 from 2026-11-27,
+# 17:40 before), not by GitHub's cron.
 # By hand: a dry run of a given day (dry_run + day): upload, Meta's checks, the Facebook copy
 # deleted, nothing public, no TikTok draft, nothing recorded.
 #
@@ -23,15 +24,15 @@ name: themes
 # (calendar-tiktok.md), its state (themes-tiktok.json), its failure issue. The Page's step: the TikTok draft, directly
 # (owner's decision, 2026-11-29: no Meta check for this channel; `rights_check` of its settings would bring it back).
 #
-# `page: matin`: the morning theme videos (owner's decision, 2026-12-02: the hook pilot at 07:30, in the place of the
-# morning reel, 7-10, 12 and 13 December), started by the scheduler session at 07:12 on those days:
+# `page: matin`: the morning theme videos (owner's decision, 2026-12-02: the hook pilot at 10:00, in the place of the
+# morning reel, 7-10, 12 and 13 December), started by the scheduler session at 09:43 on those days:
 # config/themes-matin.yaml, its calendar (calendar-matin.md), its state (themes-matin.json), its failure issue. The
-# Page's step, with Meta's check before anything goes out, as at 13:00.
+# Page's step, with Meta's check before anything goes out, as at 16:00.
 on:
   workflow_dispatch:
     inputs:
       page:
-        description: "main: the Page (calendar.md, 13:00); matin: the Page in the morning (calendar-matin.md, 07:30); ma3ak: the test page (calendar-ma3ak.md, 18:00); tiktok: the TikTok channel (calendar-tiktok.md, 11:00, drafts)"
+        description: "main: the Page (calendar.md, 16:00); matin: the Page in the morning (calendar-matin.md, 10:00); ma3ak: the test page (calendar-ma3ak.md, 18:00); tiktok: the TikTok channel (calendar-tiktok.md, 11:00, drafts)"
         type: choice
         options: [main, matin, ma3ak, tiktok]
         default: main
