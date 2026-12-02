@@ -1,27 +1,45 @@
 {
  "kind": "theme",
  "id": "theme/2026-12-02",
- "created": "2026-12-02T09:44:05+00:00",
+ "created": "2026-12-02T11:46:44+00:00",
  "key": "theme:2026-12-02",
  "day": "2026-12-02",
- "time": "11:00",
- "title": "A word in the Quran that might describe you · Un mot du Coran qui te décrit peut-être",
- "passage": "« كنود » : « A word in the Quran that might describe you »",
- "label": "A word in the Quran that might describe you · Un mot du Coran qui te décrit peut-être",
+ "time": "13:00",
+ "title": "The sun turned away from them, every day! · الشمس كانت بتميل عنهم!",
+ "passage": "Les gens de la caverne, short 2 : le soleil",
+ "label": "The sun turned away from them, every day! · الشمس كانت بتميل عنهم!",
  "results": [
   {
-   "name": "TikTok",
-   "url": null,
-   "label": "brouillon, non publié"
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1201262705794656/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DgceaBWMxzf/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/fzvmjy5rQ5I",
+   "label": "publié"
   }
  ],
- "tiktok": "A word in the Quran that might describe you\nUn mot du Coran qui te décrit peut-être\n\nQuran 100:6-8 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nTafsir Ibn Kathir · Al-Tafsir al-Muyassar · Tafsir as-Sa'di\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Gratitude #Quran #Islam #Muslim #QuranRecitation\n",
+ "tiktok": "",
  "video": {
-  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-3-kanud-en-tiktok.mp4"
+  "tiktok": null
  },
- "youtube": null,
+ "youtube": {
+  "title": "الشمس كانت بتميل عنهم! · The sun turned away from them, every day!",
+  "description": "كل يوم الشمس تطلع وتميل عن الكهف اللي الشباب نايمين فيه، وتغرب من غير ما تلمسهم، وهما في مكان واسع والهوا واصلهم. طلبوا رحمة… والإجابة جت حتى في زاوية الشمس.\n\nEvery day the sun rose and turned away from the cave where the young men slept, and set without touching them, while they lay in a wide space where the air kept reaching them. They had asked for mercy, and the answer came even in the angle of the sun.\n\nأصحاب الكهف · الجزء ٢ من ٣ · The People of the Cave · part 2/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Meaning after Al-Tafsir al-Muyassar (18:17) · https://quran.com/18:17/tafsirs/ar-tafsir-muyassar\n• Surah Al-Kahf (18:17) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/17\n• Meaning after Tafsir as-Sa'di (18:17) · https://quran.com/18:17/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (TeeFarm) · Ambience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الدعاء #القرآن_الكريم #أصحاب_الكهف #Quran #قصص_القرآن",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-2-sunpath.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-2-sunpath-cover.jpg",
+  "url": "https://youtube.com/shorts/fzvmjy5rQ5I"
+ },
  "match": [
-  "theme:tiktok/short-3"
+  "theme:kahf/short-2"
  ],
  "notes": []
 }
