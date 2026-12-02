@@ -50,6 +50,10 @@ MAX_PAUSE = 2.0          # weight of a pause: its length, or its depth / 10 dB, 
 MIN_MATCH = 0.75         # a segment's recognised text must match its ayah this well
                          # (no neighbour's word either: recognition.heard_matches)
 PUBLISHED_WINDOW = (0.6, 0.4)   # around a published start: cut close to it
+# …and when no quiet moment there passes, further: mp3quran's starts can drift late through a surah (Tawfiq
+# As-Sayegh's 94:7 starts 0.85 s and 94:8 1.46 s before their published starts, his 92:5-6 too: no YouTube version of
+# 94:1-8 on 2026-12-02); every cut is still checked on both sides (check_cut).
+LATE_WINDOW = (1.6, 0.8)
 TRIES = 5                # quiet moments tried for one cut before giving up
 CUT_WINDOW = 3.0         # seconds on each side of a cut, recognised together (check_cut)
 CUT_TOLERANCE = 0.2      # a word may start this much on the wrong side (timestamp precision)
@@ -457,7 +461,12 @@ def find_split(audio: Path, labels: list[str], texts: list[str], expected: list[
                 options = [stop, *[o for o in options if o is not stop]]
         p = options[0]
         if wanted(k) or wanted(k + 1):
-            for option in options[:TRIES]:
+            tries = options[:TRIES]
+            if published:                       # further when none near the published start passes
+                tried = {round(o.middle, 3) for o in tries}
+                tries += [o for o in ranked(e, candidates, after, LATE_WINDOW, 0.4)
+                          if round(o.middle, 3) not in tried][:TRIES]
+            for option in tries:
                 begin = begins(k, option, seg_start)
                 if enough(labels[k], score(k, begin, min(option.start + PAD, option.middle))) \
                         and not cut_problem(k, option, begin):
