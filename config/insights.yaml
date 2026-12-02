@@ -155,6 +155,17 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       (l'écran du mot et les hashtags arabes partent le 24 : avant / après sur Instagram, avec prudence)"
     platforms: [instagram]
     kinds: [Reels]
+  - what: "Une semaine sans reel : les six shorts des accroches à 07:30"
+    since: 2026-12-07
+    days: 7
+    where: "le matin du 7 au 10, du 12 et du 13 décembre, partout (choix du propriétaire, 2026-12-02 ; Al-Kahf garde
+      le vendredi 11) : config/themes-matin.yaml"
+    judge: "les vues à 48 h des six shorts contre les reels du matin d'avant (médianes du 2026-12-02 : YouTube 907 contre
+      276 pour un short thématique, Instagram 6 contre 128, Facebook 252 contre 207) ; entre eux, l'accroche (le défi,
+      la croyance, l'aveu, chacune deux fois) à 3 s sur Instagram, au début de la courbe sur Facebook, au premier quart
+      sur YouTube : deux vidéos par accroche donnent une piste, pas une preuve ; et les abonnés de la semaine"
+    platforms: [youtube, facebook, instagram]
+    kinds: [Reels, Shorts thématiques]
 
 missing:                   # « Données manquantes »: what the page lacks and how it comes; `look`
                            # finds the last manual entry that brought it (none: not done yet)

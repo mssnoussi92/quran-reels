@@ -1,0 +1,37 @@
+# The morning theme videos (owner's decision, 2026-12-02: « pauser pendant une semaine les reels de récitation la
+# semaine prochaine et tester ces vidéos thématiques à partir du lundi »): the six shorts of the hook pilot of
+# quran-themes-demo (docs/scripts/accroches.md: three hooks, the challenge, the belief, the confession, each once as a
+# stickman and once in another style) at 07:30 Paris, in the place of the morning reel, on Monday 7 to Thursday 10,
+# Saturday 12 and Sunday 13 December (his choices the same day: every platform, Al-Kahf keeps its Friday 11; the reels
+# are off those days in config/schedule.yaml). The Page's theme video of 13:00 goes on as written in calendar.md: its
+# own calendar, one video a day per platform, so the morning has its calendar too.
+#
+# Started by the scheduler session at 07:12 Paris on those days, after daily.yml (which has nothing due), with the
+# workflow's input `page: matin`. The Page's own secrets and Meta's rights check before anything goes out (rule 6),
+# then YouTube on the clear check, as at 13:00.
+#
+# What and when: docs/retention/calendar-matin.md of quran-themes-demo, as written; the texts: its
+# publication-accroches.md and publication-nabi.md; the files: its public pre-releases page-accroches and page-nabi.
+# State: themes-matin.json on the branch `state`.
+
+enabled: true
+from: 2026-12-07
+repo: mssnoussi92/quran-themes-demo
+ref: main
+calendar: docs/retention/calendar-matin.md
+texts: docs/retention
+release_prefix: page-
+time: "07:30"              # Paris, the morning reel's hour (config/schedule.yaml, slots.morning)
+early_minutes: 20
+window_hours: 3
+platforms: [facebook, instagram, youtube]   # as the theme videos of 13:00 (TikTok: a channel apart)
+youtube:                   # as config/themes.yaml
+  privacy: public
+  made_for_kids: false
+  synthetic_media: false
+  language: ar
+reels_max_seconds: 900
+instagram_processing_seconds: 1200
+# Its own entry on the page « À publier » (theme/<day>-matin/reel.json): the Page's run of 13:00 would otherwise
+# replace it (themepub/run.py, item_key).
+key_suffix: matin

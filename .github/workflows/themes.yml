@@ -22,13 +22,18 @@ name: themes
 # day at 11:00 Paris, started by the scheduler session at 10:42): config/themes-tiktok.yaml, its calendar
 # (calendar-tiktok.md), its state (themes-tiktok.json), its failure issue. The Page's step: the TikTok draft, directly
 # (owner's decision, 2026-11-29: no Meta check for this channel; `rights_check` of its settings would bring it back).
+#
+# `page: matin`: the morning theme videos (owner's decision, 2026-12-02: the hook pilot at 07:30, in the place of the
+# morning reel, 7-10, 12 and 13 December), started by the scheduler session at 07:12 on those days:
+# config/themes-matin.yaml, its calendar (calendar-matin.md), its state (themes-matin.json), its failure issue. The
+# Page's step, with Meta's check before anything goes out, as at 13:00.
 on:
   workflow_dispatch:
     inputs:
       page:
-        description: "main: the Page (calendar.md, 13:00); ma3ak: the test page (calendar-ma3ak.md, 18:00); tiktok: the TikTok channel (calendar-tiktok.md, 11:00, drafts)"
+        description: "main: the Page (calendar.md, 13:00); matin: the Page in the morning (calendar-matin.md, 07:30); ma3ak: the test page (calendar-ma3ak.md, 18:00); tiktok: the TikTok channel (calendar-tiktok.md, 11:00, drafts)"
         type: choice
-        options: [main, ma3ak, tiktok]
+        options: [main, matin, ma3ak, tiktok]
         default: main
       dry_run:
         description: "Dry run (nothing public, state unchanged)"
@@ -58,8 +63,8 @@ jobs:
     timeout-minutes: 75    # a 9:16 film is sent twice to Facebook (unpublished, then published);
                            # then the 16:9 one to YouTube, waited for while YouTube processes it
     env:
-      STATE_FILE: ${{ inputs.page == 'ma3ak' && 'themes-ma3ak.json' || inputs.page == 'tiktok' && 'themes-tiktok.json' || 'themes.json' }}
-      SETTINGS: ${{ inputs.page == 'ma3ak' && 'config/themes-ma3ak.yaml' || inputs.page == 'tiktok' && 'config/themes-tiktok.yaml' || 'config/themes.yaml' }}
+      STATE_FILE: ${{ inputs.page == 'ma3ak' && 'themes-ma3ak.json' || inputs.page == 'tiktok' && 'themes-tiktok.json' || inputs.page == 'matin' && 'themes-matin.json' || 'themes.json' }}
+      SETTINGS: ${{ inputs.page == 'ma3ak' && 'config/themes-ma3ak.yaml' || inputs.page == 'tiktok' && 'config/themes-tiktok.yaml' || inputs.page == 'matin' && 'config/themes-matin.yaml' || 'config/themes.yaml' }}
       GITHUB_TOKEN: ${{ github.token }}      # only to list quran-themes-demo's texts (public)
     steps:
       - uses: actions/checkout@v7
@@ -159,5 +164,5 @@ jobs:
           OUTCOME: ${{ job.status }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           OWNER: ${{ github.repository_owner }}
-          ALERT: ${{ inputs.page == 'ma3ak' && 'ma3ak' || inputs.page == 'tiktok' && 'tiktok' || 'themes' }}
+          ALERT: ${{ inputs.page == 'ma3ak' && 'ma3ak' || inputs.page == 'tiktok' && 'tiktok' || inputs.page == 'matin' && 'matin' || 'themes' }}
         run: quran-reels notify --alert "$ALERT" --outcome "$OUTCOME" --run-url "$RUN_URL" --owner "$OWNER" --report out/themes-report.json

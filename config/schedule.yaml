@@ -20,6 +20,14 @@ slots:
     queue: reading
     days:
       - from: 2026-11-14   # its 2026-11-13 slot was still paused (back with that evening's)
+        until: 2026-12-06
+      # No reel on 7-10, 12 and 13 December (owner's decision, 2026-12-02: « pauser pendant une semaine
+      # les reels de récitation la semaine prochaine et tester ces vidéos thématiques à partir du
+      # lundi »; his choices the same day: on every platform, Al-Kahf keeps its Friday 11): the six
+      # shorts of the hook pilot go out at 07:30 instead (config/themes-matin.yaml). The queues wait.
+      - from: 2026-12-11   # Friday: Al-Kahf
+        until: 2026-12-11
+      - from: 2026-12-14   # the reels are back
   evening:
     time: "18:00"          # owner's request, 2026-11-19 (with the theme videos, like the test page);
                            # before: 19:30, after work, the busiest hours on Reels; 20:00 in Mecca
@@ -27,7 +35,10 @@ slots:
     days:
       - until: 2026-11-13  # every evening until then (that Friday: Al-Kahf 18:15-16)
       - from: 2026-11-16   # then Sunday evenings only: the theme series go on (from 2026-11-14;
-        weekdays: [sunday] # 2026-11-15 evening called off by the owner on the 14th: first 22nd)
+        until: 2026-12-06  # 2026-11-15 evening called off by the owner on the 14th: first 22nd)
+        weekdays: [sunday]
+      - from: 2026-12-14   # not on Sunday 13 December: the week without reels (owner, 2026-12-02)
+        weekdays: [sunday]
 
 fridays:                   # on Fridays the slots read Surah Al-Kahf (owner's choice, 2026-11-05)
   morning: kahf            # from 2026-11-20 the morning goes on with the surah, one passage a

@@ -180,6 +180,35 @@ quran-reels themes check --settings config/themes-tiktok.yaml --days 14
 quran-reels themes run --settings config/themes-tiktok.yaml --dry-run --day 2026-11-30
 ```
 
+## Le matin, à la place du reel (7 au 13 décembre)
+
+Décision du propriétaire, 2026-12-02 : « pauser pendant une semaine les reels de récitation la semaine prochaine et
+tester ces vidéos thématiques à partir du lundi ». Ses choix du même jour (questions à choix) : **partout**, YouTube
+compris, contre l'avis de la session (sur YouTube, le reel du matin fait 907 vues à 48 h en médiane, un short thématique
+276 ; sur Instagram 6 contre 128) ; les matins du **lundi 7 au jeudi 10, du samedi 12 et du dimanche 13**, Al-Kahf
+garde son vendredi 11 ; le dimanche 13 au soir, pas de reel non plus. Les six shorts du pilote des accroches de
+quran-themes-demo (`docs/scripts/accroches.md` : le défi, la croyance, l'aveu, chacun en bonhomme puis dans un autre
+style) sortent à **07:30**, à l'heure du reel ; la vidéo thématique de 13:00 continue (son calendrier n'en prend qu'une par
+plateforme et par jour : le matin a le sien).
+
+| Pièce | Où |
+|---|---|
+| Pas de reel | `days` des créneaux de `config/schedule.yaml` : le 7 au 10, le 12 et le 13 hors des périodes ; les files attendent |
+| Réglages | `config/themes-matin.yaml` : 07:30, Facebook, Instagram et YouTube, la vérification de Meta avant tout, comme à 13:00 |
+| Calendrier et textes | `docs/retention/calendar-matin.md` de quran-themes-demo ; `publication-accroches.md` et `publication-nabi.md` (validés par lui le 2026-12-02) |
+| Fichiers | pré-releases `page-accroches` et `page-nabi` |
+| Workflow | `themes.yml` avec `page: matin` : l'étape de la Page ; lancé par le planificateur à 07:12 Paris ces jours-là, après `daily.yml` |
+| État | `themes-matin.json` sur la branche `state` |
+| Alerte | ticket « ⚠️ Vidéo thématique du matin en échec » (`notify --alert matin`) |
+
+Sa propre entrée sur la page « À publier » (`key_suffix: matin`), sinon le run de 13:00 la remplacerait. Le
+lundi 14, les reels reviennent ; `calendar-matin.md` n'a plus de ligne, le run du matin n'a rien à faire.
+
+```bash
+quran-reels themes check --settings config/themes-matin.yaml --days 14
+quran-reels themes run --settings config/themes-matin.yaml --dry-run --day 2026-12-07
+```
+
 ## À savoir
 
 - **Légendes courtes** (choix du propriétaire, 2026-11-15 : « un petit texte attirant, 3 à 5 hashtags ») : Facebook,

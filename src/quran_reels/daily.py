@@ -50,6 +50,7 @@ import time
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import UTC, date, datetime, timedelta
+from datetime import time as clock
 from pathlib import Path
 
 from quran_reels import passage as passage_mod
@@ -186,7 +187,7 @@ def named_again(entries: list, tz) -> dict[str, datetime | None]:
     for entry in entries:
         key, _, at = str(entry).partition("@")
         out[key] = datetime.combine(date.fromisoformat(key.split("/")[0]),
-                                    datetime.strptime(at, "%H:%M").time(), tz) if at else None
+                                    clock.fromisoformat(at), tz) if at else None
     return out
 
 
