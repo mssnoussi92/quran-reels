@@ -766,6 +766,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-02": {
+   "label": "Les gens de la caverne, short 2 : le soleil",
+   "videos": {
+    "facebook": "kahf/short-2",
+    "instagram": "kahf/short-2",
+    "youtube": "kahf/short-2"
+   },
+   "at": "2026-12-02T11:41:27+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1201262705794656",
+     "url": "https://www.facebook.com/reel/1201262705794656/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.12571055500001194,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18151276084592149",
+     "url": "https://www.instagram.com/reel/DgceaBWMxzf/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.215260910999973,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "fzvmjy5rQ5I",
+     "url": "https://youtube.com/shorts/fzvmjy5rQ5I",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
