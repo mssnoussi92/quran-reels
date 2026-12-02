@@ -112,3 +112,31 @@ def test_a_short_held_back_by_instagram_alone_goes_up_again(monkeypatch):
     got = daily.youtube_catch_up(sched, {}, state, now, set())
     assert [(p.day, p.platforms, p.retry) for p in got] == [(date(2026, 11, 25), ["youtube"], True)]
     assert daily.youtube_catch_up(sched, {}, state, now, {(date(2026, 11, 25), "morning")}) == []
+
+
+def test_a_slot_the_owner_names_gets_its_youtube_version_once_its_reciter_is_ready(monkeypatch):
+    """Owner's exception, 2026-12-02: 94:1-8 had no YouTube version (Tawfiq As-Sayegh's split of 94:6-8 was not
+    checked); the split fixed the same day, « essaie de le publier à 18h aujourd'hui exceptionnellement ». Only a slot
+    he names (platforms.youtube.upload.again), within the 2 days, with nothing on YouTube yet."""
+    not_ready = {"reciter": None, "error": "sayegh: 94:6 is not checked"}
+
+    def slot(youtube=None, result=None, **more):
+        return {"queue": "reading", "item": "juz-amma/94:1-8", "passage": "94:1-8", "youtube": youtube or not_ready,
+                "results": {"facebook": {"status": "published"}, **({"youtube": result} if result else {})}, **more}
+
+    state = State({"slots": {"2026-12-02/morning": slot(),
+                             "2026-12-01/morning": slot(),                                       # not named
+                             "2026-11-29/morning": slot(),                                       # too old
+                             "2026-12-02/evening": slot(result={"status": "published", "id": "x"})}})
+    sched = SimpleNamespace(tz=ZoneInfo("Europe/Paris"),
+                            slots=[SimpleNamespace(name="morning"), SimpleNamespace(name="evening")])
+    monkeypatch.setattr(daily, "item_by_id", lambda sched, series, queue, item: item)
+    now = datetime(2026, 12, 2, 17, 45, tzinfo=ZoneInfo("Europe/Paris"))
+    again = {"2026-12-02/morning", "2026-11-29/morning", "2026-12-02/evening"}
+    assert daily.youtube_settled(state.data["slots"]["2026-12-02/morning"])          # the rule stays: not by itself
+    assert daily.youtube_catch_up(sched, {}, state, now, set()) == []
+    got = daily.youtube_catch_up(sched, {}, state, now, set(), again)
+    assert [(p.day, p.slot.name, p.platforms, p.retry) for p in got] == [
+        (date(2026, 12, 2), "morning", ["youtube"], True)]
+    state.data["slots"]["2026-12-02/morning"]["results"]["youtube"] = {"status": "published", "id": "y"}
+    assert daily.youtube_catch_up(sched, {}, state, now, set(), again) == []          # once only

@@ -298,6 +298,10 @@ platforms:
       synthetic_media: false         # a real reciter, filmed or drawn nature: nothing realistic made up
       language: ar                   # the recitation and the texts, Arabic first (owner, 2026-11-21)
       captions: [ar, en]             # exact subtitles: the mushaf's text, Sahih International (captions.py)
+      # Slots named one by one by the owner whose YouTube reciter was not ready that day: their version is made and
+      # uploaded by the next run, within 2 days, once he is (daily.youtube_catch_up). Owner's exception, 2026-12-02:
+      # 94:1-8, Tawfiq As-Sayegh's split fixed the same day (« essaie de le publier à 18h aujourd'hui exceptionnellement »).
+      again: ["2026-12-02/morning"]
       # category: "27"               # unset: YouTube's default, as for the uploads by hand
     # YouTube has its own claims (Content ID), not Meta's: Salah Budair's Al-Kahf (al-Haram,
     # 1426-1427 H) is registered there; the Short 18:1-10 (1:28) was blocked worldwide
