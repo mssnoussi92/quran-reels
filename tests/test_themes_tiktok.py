@@ -175,6 +175,27 @@ def test_the_channel_sends_the_draft_directly_without_meta(run):
     assert state["results"]["tiktok"]["status"] == "draft" and not state["results"]["tiktok"].get("rights")
 
 
+def test_the_draft_has_its_own_entry_on_the_page_a_publier_with_its_caption(run, tmp_path):
+    """The owner, 2026-12-02: no caption to copy for the TikTok draft on « À publier ». The channel's run and the
+    Page's wrote the same theme/<day>/reel.json, and the Page's, two hours later, replaced it."""
+    out, _, _ = run(pubs(), check=False)
+    item = out["items"][0]
+    assert item["key"] == "theme:2026-11-30-tiktok" and item["caption"].startswith("One sentence could")
+    assert R.item_key(sources().rows[0]) == "theme:2026-11-30"          # the Page's own key is unchanged
+
+    class Hosting:
+        def publish(self, files, message, derived=None):
+            self.files = files
+    report = tmp_path / "report.json"
+    hosting = Hosting()
+    R.page_files(report, hosting=hosting)
+    assert list(hosting.files) == ["theme/2026-11-30-tiktok/reel.json"]
+    meta = json.loads(hosting.files["theme/2026-11-30-tiktok/reel.json"])
+    assert meta["tiktok"].startswith("One sentence could have proved the Quran wrong")
+    from quran_reels import feed
+    assert feed.entry(meta)["tiktok"] == meta["tiktok"]
+
+
 def test_with_the_setting_the_draft_goes_after_metas_check_and_nothing_is_published_on_meta(run):
     p = pubs()
     out, state, asked = run(p)
