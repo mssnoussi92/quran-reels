@@ -24,7 +24,8 @@
     "juz-amma/97:1-5",
     "juz-amma/96:1-5",
     "juz-amma/96:6-19",
-    "juz-amma/95:1-8"
+    "juz-amma/95:1-8",
+    "juz-amma/94:1-8"
    ]
   },
   "themes": {
@@ -1194,6 +1195,35 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/095_001-008.mp4"
+   }
+  },
+  "2026-12-02/morning": {
+   "queue": "reading",
+   "item": "juz-amma/94:1-8",
+   "passage": "94:1-8",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1884514272968450",
+     "url": "https://www.facebook.com/reel/1884514272968450/",
+     "error": null,
+     "at": "2026-12-02T06:19:28+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "17912508564334302",
+     "url": "https://www.instagram.com/reel/Dgb49Vthatp/",
+     "error": null,
+     "at": "2026-12-02T06:19:28+00:00"
+    }
+   },
+   "reciter": "minshawi",
+   "background": "dawn",
+   "seconds": 43.1,
+   "hook": "أَنقَضَ",
+   "youtube": {
+    "reciter": null,
+    "error": "94:6,7,8 pas encore vérifiées"
    }
   }
  },
