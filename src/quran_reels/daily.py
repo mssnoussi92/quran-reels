@@ -88,8 +88,9 @@ class Pending:
 
 
 def pending(sched: Schedule, series: dict[str, Series], state: State, now: datetime,
-            platforms: list[str]) -> list[Pending]:
-    """What this run has to do. Picks next passages on a copy: the state is not changed."""
+            platforms: list[str], again: set[str] | None = None) -> list[Pending]:
+    """What this run has to do. Picks next passages on a copy: the state is not changed.
+    again: the slots the owner names for YouTube (youtube_catch_up)."""
     sim = state.copy()
     out = []
     for day, slot in sched.due(now):
@@ -120,7 +121,8 @@ def pending(sched: Schedule, series: dict[str, Series], state: State, now: datet
         mark_done(sim, queue, item)
         out.append(Pending(day, slot, queue, item, list(platforms), retry=False))
     if "youtube" in platforms:
-        out += youtube_catch_up(sched, series, state, now, {(p.day, p.slot.name) for p in out})
+        out += youtube_catch_up(sched, series, state, now, {(p.day, p.slot.name) for p in out},
+                                again)
     return out
 
 
@@ -137,10 +139,15 @@ def youtube_held_by_instagram(y: dict) -> bool:
 
 
 def youtube_catch_up(sched: Schedule, series: dict[str, Series], state: State, now: datetime,
-                     due: set) -> list[Pending]:
+                     due: set, again: set[str] | None = None) -> list[Pending]:
     """The slots of the last CATCH_UP_DAYS days, out of their window, whose YouTube version was
     held back by Instagram alone (youtube_held_by_instagram): YouTube again, alone (owner's
-    choice, 2026-11-26: « remettre 98:1-5 »). Never a slot claimed or published by hand."""
+    choice, 2026-11-26: « remettre 98:1-5 »). Never a slot claimed or published by hand.
+    again: slots the owner names one by one (platforms.youtube.upload.again) whose YouTube
+    reciter was not ready that day and that have nothing on YouTube: their version is made now,
+    when he is (owner's exception, 2026-12-02: 94:1-8, Tawfiq As-Sayegh's split fixed the same
+    day; « prépare le rendu et essaie de le publier à 18h aujourd'hui exceptionnellement »).
+    Otherwise a slot without its YouTube reciter stays without YouTube (youtube_settled)."""
     today = now.astimezone(sched.tz).date()
     slots = {s.name: s for s in sched.slots}
     out = []
@@ -157,6 +164,13 @@ def youtube_catch_up(sched: Schedule, series: dict[str, Series], state: State, n
             item = item_by_id(sched, series, record["queue"], record["item"])
             print(f"{key}: its YouTube version was held back by Instagram alone, Facebook clean: "
                   "YouTube again", file=sys.stderr)
+            out.append(Pending(day, slots[name], record["queue"], item, ["youtube"], retry=True))
+        elif key in (again or set()) and "youtube" in record \
+                and not (record.get("youtube") or {}).get("reciter") \
+                and not (record.get("results") or {}).get("youtube"):
+            item = item_by_id(sched, series, record["queue"], record["item"])
+            print(f"{key}: named by the owner (platforms.youtube.upload.again): its YouTube "
+                  "version, now that its reciter is ready", file=sys.stderr)
             out.append(Pending(day, slots[name], record["queue"], item, ["youtube"], retry=True))
     return out
 
@@ -240,7 +254,8 @@ def run(cfg: Config, state_path: Path, now: datetime | None = None, dry_run: boo
             print("YouTube: the run would upload the Short (platforms.youtube.upload), but the "
                   f"owner has not signed in for it ({youtube_mod.UPLOAD_SECRET}): by hand, as "
                   "before", file=sys.stderr)
-    todo = pending(sched, series, state, now, platforms)
+    again = {str(k) for k in (youtube_mod.settings(cfg) or {}).get("again") or []}
+    todo = pending(sched, series, state, now, platforms, again)
     local = now.astimezone(sched.tz)
     if not force:       # a day of the pause: its slots wait, their passages stay first in line
         for p in todo:
