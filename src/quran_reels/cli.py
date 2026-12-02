@@ -258,7 +258,7 @@ def main(argv: list[str] | None = None) -> int:
     note.add_argument("--report", help="default: out/daily-report.json")
     note.add_argument("--missed", default="",
                       help="slots no run took (output `missed` of `quran-reels daily --check`)")
-    note.add_argument("--alert", choices=("daily", "images", "themes", "ma3ak", "tiktok"), default="daily",
+    note.add_argument("--alert", choices=("daily", "images", "themes", "ma3ak", "tiktok", "matin"), default="daily",
                       help="which failure issue this workflow opens and closes")
 
     args = parser.parse_args(argv)

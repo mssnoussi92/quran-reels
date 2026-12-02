@@ -34,8 +34,10 @@ IMAGES_FAILURE_TITLE = "⚠️ Image du jour en échec"
 THEMES_FAILURE_TITLE = "⚠️ Vidéo thématique en échec"
 MA3AK_FAILURE_TITLE = "⚠️ Page test « معاك 5 ثواني » en échec"     # its own issue (2026-11-19)
 TIKTOK_FAILURE_TITLE = "⚠️ Brouillon TikTok en échec"                # the TikTok channel (2026-11-29)
+MATIN_FAILURE_TITLE = "⚠️ Vidéo thématique du matin en échec"       # the morning calendar (2026-12-02)
 ALERTS = {"daily": FAILURE_TITLE, "images": IMAGES_FAILURE_TITLE, "themes": THEMES_FAILURE_TITLE,
-          "ma3ak": MA3AK_FAILURE_TITLE, "tiktok": TIKTOK_FAILURE_TITLE}
+          "ma3ak": MA3AK_FAILURE_TITLE, "tiktok": TIKTOK_FAILURE_TITLE,
+          "matin": MATIN_FAILURE_TITLE}
 KEEP_CAPTIONS = 4               # the last two days
 
 _DAYS = ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
