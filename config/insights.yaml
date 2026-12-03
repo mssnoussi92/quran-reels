@@ -178,6 +178,14 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       sur YouTube : deux vidéos par accroche donnent une piste, pas une preuve ; et les abonnés de la semaine"
     platforms: [youtube, facebook, instagram]
     kinds: [Reels, Shorts thématiques]
+  - what: "« تخيّل لو… » : des sketches très animés, un film et ses trois shorts"
+    since: 2026-12-14
+    where: "le film le lundi 14 décembre (YouTube en 16:9, Facebook en vertical), ses trois shorts du 15 au 17 (Facebook,
+      Instagram, YouTube) ; un bonhomme anonyme très expressif, des bruitages enregistrés, des décors dessinés (demande
+      du propriétaire, 2026-12-02 ; quran-themes-demo, PR #117)"
+    judge: "l'audit par série, à la revue du 20 décembre : le film contre les films du lundi d'avant (vues à 48 h, durée
+      regardée et premier quart sur YouTube, début de la courbe sur Facebook), les trois shorts contre les shorts
+      thématiques d'avant sur chaque plateforme ; un film et trois shorts donnent une piste, pas une preuve"
 
 missing:                   # « Données manquantes »: what the page lacks and how it comes; `look`
                            # finds the last manual entry that brought it (none: not done yet)
