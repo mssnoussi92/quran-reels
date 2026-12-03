@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-03T08:53:45+00:00",
+ "updated": "2026-12-03T09:44:32+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-03-tiktok",
+   "kind": "theme",
+   "key": "theme:2026-12-03-tiktok",
+   "day": "2026-12-03",
+   "time": "11:00",
+   "created": "2026-12-03T09:44:30+00:00",
+   "title": "Have you ever wished you could just disappear? · T'as déjà voulu juste disparaître ?",
+   "passage": "Maryam : « Have you ever wished you could just disappear? »",
+   "label": "Have you ever wished you could just disappear? · T'as déjà voulu juste disparaître ?",
+   "reciter": "",
+   "results": [
+    {
+     "name": "TikTok",
+     "url": null,
+     "label": "brouillon, non publié"
+    }
+   ],
+   "tiktok": "Have you ever wished you could just disappear?\nT'as déjà voulu juste disparaître ?\n\nQuran 19:23, 19:26 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nTafsir as-Sa'di\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Maryam #Quran #Islam #Muslim #QuranRecitation\n",
+   "video": {
+    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-4-maryam-tiktok.mp4"
+   },
+   "youtube": null,
+   "notes": [],
+   "match": [
+    "theme:tiktok/short-4"
+   ]
+  },
   {
    "id": "daily/2026-12-03-morning",
    "kind": "daily",
