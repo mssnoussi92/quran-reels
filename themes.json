@@ -822,6 +822,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-03": {
+   "label": "Les gens de la caverne, short 3 : le réveil",
+   "videos": {
+    "facebook": "kahf/short-3",
+    "instagram": "kahf/short-3",
+    "youtube": "kahf/short-3"
+   },
+   "at": "2026-12-03T14:41:41+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1986883038961406",
+     "url": "https://www.facebook.com/reel/1986883038961406/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.11182458999996925,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18122085820782464",
+     "url": "https://www.instagram.com/reel/DgfX2QDJOVA/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.530880034999996,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "CBlvvWw_Ur8",
+     "url": "https://youtube.com/shorts/CBlvvWw_Ur8",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
