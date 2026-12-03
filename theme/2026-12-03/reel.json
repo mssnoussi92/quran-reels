@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-03",
+ "created": "2026-12-03T14:47:47+00:00",
+ "key": "theme:2026-12-03",
+ "day": "2026-12-03",
+ "time": "16:00",
+ "title": "309 years… and they thought it was a day! · ٣٠٩ سنين… وفاكرينها يوم!",
+ "passage": "Les gens de la caverne, short 3 : le réveil",
+ "label": "309 years… and they thought it was a day! · ٣٠٩ سنين… وفاكرينها يوم!",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1986883038961406/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DgfX2QDJOVA/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/CBlvvWw_Ur8",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "309 سنين… وفاكرينها يوم! · 309 years… and they thought it was a day!",
+  "description": "أصحاب الكهف ناموا تلتمية وتسع سنين، وصحيوا فاكرينها يوم. وإنت كمان كل يوم الصبح بتصحى من نومة: اللي كان النبي صلى الله عليه وسلم بيقوله أول ما يصحى.\n\nThe People of the Cave slept three hundred and nine years and woke up thinking it had been a day. Every morning, you too wake from a sleep: what the Prophet ﷺ said as soon as he woke.\n\nأصحاب الكهف · الجزء ٣ من ٣ · The People of the Cave · part 3/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Meaning after Al-Tafsir al-Muyassar (18:25) · https://quran.com/18:25/tafsirs/ar-tafsir-muyassar\n• Surah Al-Kahf (18:19) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/19\n• Surah Al-Kahf (18:25) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/25\n• Sahih al-Bukhari 6324 (told in the narration's own words) · https://sunnah.com/bukhari:6324\n• Sahih al-Bukhari 6324 · Reading: Abu Malik Ibn Abd'Azeez as-Salafi al-Asqalane · https://sunnah.com/bukhari:6324\n\nFootage: Pixabay (adege) · Ambience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#أذكار_الصباح #القرآن_الكريم #أصحاب_الكهف #Quran #قصص_القرآن",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-3-awake.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-3-awake-cover.jpg",
+  "url": "https://youtube.com/shorts/CBlvvWw_Ur8"
+ },
+ "match": [
+  "theme:kahf/short-3"
+ ],
+ "notes": []
+}
