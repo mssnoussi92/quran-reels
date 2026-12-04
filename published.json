@@ -53,7 +53,8 @@
    "done": [
     "al-kahf/18:11-14",
     "al-kahf/18:15-16",
-    "al-kahf/18:17-18"
+    "al-kahf/18:17-18",
+    "al-kahf/18:19-20"
    ]
   }
  },
@@ -1268,6 +1269,42 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/092_001-011.mp4"
+   }
+  },
+  "2026-12-04/morning": {
+   "queue": "kahf",
+   "item": "al-kahf/18:19-20",
+   "passage": "18:19-20",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1788519582222416",
+     "url": "https://www.facebook.com/reel/1788519582222416/",
+     "error": null,
+     "at": "2026-12-04T08:49:04+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18030559838875761",
+     "url": "https://www.instagram.com/reel/DghTzHAz2mU/",
+     "error": null,
+     "at": "2026-12-04T08:49:04+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "WDn5zZceQqU",
+     "url": "https://youtube.com/shorts/WDn5zZceQqU",
+     "error": null,
+     "at": "2026-12-04T08:53:47+00:00"
+    }
+   },
+   "reciter": "budair",
+   "background": "dawn",
+   "seconds": 53.6,
+   "hook": "يَظْهَرُوا۟",
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/018_019-020.mp4"
    }
   }
  },
