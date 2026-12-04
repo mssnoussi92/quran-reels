@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-04",
+ "created": "2026-12-04T14:46:05+00:00",
+ "key": "theme:2026-12-04",
+ "day": "2026-12-04",
+ "time": "16:00",
+ "title": "They had committed grave sins… and came to ask · عملوا ذنوب كبيرة… وجم يسألوا!",
+ "passage": "« آية وحكايتها » 3 : l'espoir",
+ "label": "They had committed grave sins… and came to ask · عملوا ذنوب كبيرة… وجم يسألوا!",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1029132703580021/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/Dgh8iKLhB9R/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/bNgWygLTrGQ",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "عملوا ذنوب كبيرة… وجم يسألوا! · They had committed grave sins… and came to ask",
+  "description": "ناس عملوا ذنوب كبيرة… وجم للنبي ﷺ يسألوا: اللي عملناه ليه كفّارة؟ والآية اللي نزلت لكل واحد شايف إن ذنبه أكبر من إنه يتغفر. ومش معناها اعمل اللي إنت عايزه… معناها: ارجع.\n\nPeople who had committed grave sins came to the Prophet ﷺ and asked: is there any expiation for what we have done? The verse that came down is for everyone who thinks his sin is too great to be forgiven. It does not mean: do as you please. It means: come back.\n\nآية وحكايتها · ٣ · A Verse and Its Story · 3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih al-Bukhari 4810 (told in the narration's own words) · https://sunnah.com/bukhari:4810\n• Surah Az-Zumar (39:53) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/39/53\n• Meaning after Al-Tafsir al-Muyassar (39:53) · https://quran.com/39:53/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (39:53) · https://quran.com/39:53/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (max_bbb) · Ambience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#رحمة_الله #القرآن_الكريم #آية_وحكايتها #Quran #التوبة",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-ayah/ayah-short-3-hope.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-ayah/ayah-short-3-hope-cover.jpg",
+  "url": "https://youtube.com/shorts/bNgWygLTrGQ"
+ },
+ "match": [
+  "theme:ayah/short-3"
+ ],
+ "notes": []
+}
