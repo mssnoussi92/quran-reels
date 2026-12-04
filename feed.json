@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-04T08:53:53+00:00",
+ "updated": "2026-12-04T09:44:12+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-04-tiktok",
+   "kind": "theme",
+   "key": "theme:2026-12-04-tiktok",
+   "day": "2026-12-04",
+   "time": "11:00",
+   "created": "2026-12-04T09:44:11+00:00",
+   "title": "\"The heart\" in the Quran: how many times? · « Le cœur » dans le Coran : combien de fois ?",
+   "passage": "« The heart » : « \"The heart\" in the Quran: how many times? » (« خريطة كلمة » en anglais)",
+   "label": "\"The heart\" in the Quran: how many times? · « Le cœur » dans le Coran : combien de fois ?",
+   "reciter": "",
+   "results": [
+    {
+     "name": "TikTok",
+     "url": null,
+     "label": "brouillon, non publié"
+    }
+   ],
+   "tiktok": "\"The heart\" in the Quran: how many times?\n« Le cœur » dans le Coran : combien de fois ?\n\nQuran 2:7, 83:14, 13:28 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nWord counts: Quranic Arabic Corpus · Al-Tafsir al-Muyassar\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Heart #Quran #Islam #Muslim #QuranRecitation\n",
+   "video": {
+    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-5-qalb-en-tiktok.mp4"
+   },
+   "youtube": null,
+   "notes": [],
+   "match": [
+    "theme:tiktok/short-5"
+   ]
+  },
   {
    "id": "daily/2026-12-04-morning",
    "kind": "daily",
