@@ -186,6 +186,25 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
     judge: "l'audit par série, à la revue du 20 décembre : le film contre les films du lundi d'avant (vues à 48 h, durée
       regardée et premier quart sur YouTube, début de la courbe sur Facebook), les trois shorts contre les shorts
       thématiques d'avant sur chaque plateforme ; un film et trois shorts donnent une piste, pas une preuve"
+  - what: "« تلات قمصان » : Yusuf en trois chemises, un film et ses trois shorts"
+    since: 2027-01-11
+    where: "le film le lundi 11 janvier (YouTube en 16:9, Facebook en vertical), ses trois shorts du 12 au 14 (Facebook,
+      Instagram, YouTube) ; personne n'est dessiné, la chemise seule sur des décors peints ; « من قصة يوسف عليه السلام »
+      écrit sur la première image des shorts et « قصة يوسف: » en tête de leurs titres YouTube (choix du propriétaire,
+      2026-12-04 ; quran-themes-demo, PR #120)"
+    judge: "l'audit par série, à la revue du 17 janvier : le film contre les films du lundi d'avant (vues à 48 h, durée
+      regardée et premier quart sur YouTube, début de la courbe sur Facebook) ; les trois shorts contre les shorts
+      thématiques d'avant, et sur YouTube leur part de recherche contre les shorts sans nom d'histoire dans le titre ;
+      un film et trois shorts donnent une piste, pas une preuve"
+  - what: "« واضرب لهم مثلًا » : les paraboles jouées, un film et ses trois shorts"
+    since: 2027-01-18
+    where: "le film le lundi 18 janvier (YouTube en 16:9, Facebook en vertical), ses trois shorts du 19 au 21 (Facebook,
+      Instagram, YouTube) ; le hadith lu par une vraie voix et joué par des bonshommes sobres, la morale en sketch ;
+      « مثل ضربه النبي ﷺ » écrit sur la première image des shorts, le film ouvre sur « تلات أمثال ضربها النبي ﷺ… »
+      (choix du propriétaire, 2026-12-04 ; quran-themes-demo, PR #120)"
+    judge: "l'audit par série, à la revue du 24 janvier : les trois shorts contre ceux de « تخيّل لو… » (même moteur, sans
+      la ligne de première image : l'accroche à 3 s sur Instagram, le début de la courbe sur Facebook, le premier quart
+      sur YouTube ; le sujet change aussi : une piste, pas une preuve) ; le film contre les films du lundi d'avant"
 
 missing:                   # « Données manquantes »: what the page lacks and how it comes; `look`
                            # finds the last manual entry that brought it (none: not done yet)
