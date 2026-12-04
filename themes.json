@@ -878,6 +878,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-04": {
+   "label": "« آية وحكايتها » 3 : l'espoir",
+   "videos": {
+    "facebook": "ayah/short-3",
+    "instagram": "ayah/short-3",
+    "youtube": "ayah/short-3"
+   },
+   "at": "2026-12-04T14:41:01+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1029132703580021",
+     "url": "https://www.facebook.com/reel/1029132703580021/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.1872018500000081,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18105132671652941",
+     "url": "https://www.instagram.com/reel/Dgh8iKLhB9R/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.817797714999983,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "bNgWygLTrGQ",
+     "url": "https://youtube.com/shorts/bNgWygLTrGQ",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
