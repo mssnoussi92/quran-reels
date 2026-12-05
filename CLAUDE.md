@@ -6,8 +6,10 @@ et le publie sur Facebook, Instagram, TikTok et YouTube Shorts.
 Comptes : Facebook `quranwordsdaily` · Instagram / YouTube `quran_words_daily` · TikTok
 `quran.words.daily` (renommé le 2026-11-09, avant `quran_words_daily6` ; `@quran_words_daily` y
 est le compte vide de quelqu'un d'autre, à signaler, docs/profils.md) ·
-e-mail du projet `quranwordsdaily@gmail.com`. Le propriétaire travaille depuis son téléphone
-(pas de PC) : tout doit tourner dans le cloud (session Claude, GitHub Actions).
+e-mail du projet `quranwordsdaily@gmail.com`. Le propriétaire travaille depuis son téléphone et,
+depuis le 2026-12-05, depuis un ordinateur portable (Linux) : **tout ce qui publie tourne dans le
+cloud** (GitHub Actions, tâches planifiées Claude), parce qu'un portable dort ; une session peut
+aussi tourner chez lui, pour le code et la préparation (docs/ordinateur.md).
 
 **Le contredire, toujours** (demande du propriétaire, 2026-11-08) : quand une de ses idées ou de ses
 décisions, ou une des tiennes, est fausse ou plus faible qu'une autre (source, récitateur, fond, série,
@@ -244,7 +246,9 @@ docs/              site GitHub Pages (CGU, confidentialité, tiktok-login.html, 
                    publie à la main, TikTok et YouTube, lien fixe),
                    déployé par catalog.yml avec le catalogue (/quran-reels/catalog/) ;
                    notes : sources.md, calendrier.md, rendu.md, images.md, plateformes.md,
-                   catalog.md, on-demand.md, profils.md (bio, images, playlists des 4 comptes)
+                   catalog.md, on-demand.md, profils.md (bio, images, playlists des 4 comptes),
+                   ordinateur.md (une session sur son ordinateur : installer, vérifier, ce qui
+                   ne s'y fait jamais)
 assets/brand/      photo de profil, couverture Facebook, bannière et filigrane YouTube, refaits
                    par src/render.py (src/brand.html) ; icon-1024.jpg : icône de l'app Meta
 .claude/skills/    procédures pour les sessions Claude (voir « Skills »)
