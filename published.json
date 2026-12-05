@@ -26,7 +26,8 @@
     "juz-amma/96:6-19",
     "juz-amma/95:1-8",
     "juz-amma/94:1-8",
-    "juz-amma/92:1-11"
+    "juz-amma/92:1-11",
+    "juz-amma/92:12-21"
    ]
   },
   "themes": {
@@ -1305,6 +1306,42 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/018_019-020.mp4"
+   }
+  },
+  "2026-12-05/morning": {
+   "queue": "reading",
+   "item": "juz-amma/92:12-21",
+   "passage": "92:12-21",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "29567703719559009",
+     "url": "https://www.facebook.com/reel/29567703719559009/",
+     "error": null,
+     "at": "2026-12-05T08:50:18+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18038294978908041",
+     "url": "https://www.instagram.com/reel/Dgj4oAJIs1g/",
+     "error": null,
+     "at": "2026-12-05T08:50:18+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "Xdfl2CTR3JM",
+     "url": "https://youtube.com/shorts/Xdfl2CTR3JM",
+     "error": null,
+     "at": "2026-12-05T08:54:53+00:00"
+    }
+   },
+   "reciter": "minshawi",
+   "background": "dawn",
+   "seconds": 67.6,
+   "hook": "لَلْـَٔاخِرَةَ",
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/092_012-021.mp4"
    }
   }
  },
