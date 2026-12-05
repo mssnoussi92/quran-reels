@@ -1,0 +1,27 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-05-tiktok",
+ "created": "2026-12-05T09:43:58+00:00",
+ "key": "theme:2026-12-05-tiktok",
+ "day": "2026-12-05",
+ "time": "11:00",
+ "title": "Who said this in the Quran? · Qui a dit cela dans le Coran ?",
+ "passage": "Le quiz « Who said it? » : « Who said this in the Quran? » (« معاك 5 ثواني » en anglais)",
+ "label": "Who said this in the Quran? · Qui a dit cela dans le Coran ?",
+ "results": [
+  {
+   "name": "TikTok",
+   "url": null,
+   "label": "brouillon, non publié"
+  }
+ ],
+ "tiktok": "Who said this in the Quran?\nQui a dit cela dans le Coran ?\n\nQuran 5:28, 59:16 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nAl-Tafsir al-Muyassar · Tafsir Ibn Kathir · Tafsir as-Sa'di\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#QuranQuiz #Quran #Islam #Muslim #QuranRecitation\n",
+ "video": {
+  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-6-qalaha-en-tiktok.mp4"
+ },
+ "youtube": null,
+ "match": [
+  "theme:tiktok/short-6"
+ ],
+ "notes": []
+}
