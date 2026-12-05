@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-05T09:43:59+00:00",
+ "updated": "2026-12-05T14:47:46+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-05",
+   "kind": "theme",
+   "key": "theme:2026-12-05",
+   "day": "2026-12-05",
+   "time": "16:00",
+   "created": "2026-12-05T14:47:46+00:00",
+   "title": "What happens 8 km up… the Quran described it · اللي بيحصل فوق ٨ كيلو… القرآن وصفه",
+   "passage": "« سنريهم آياتنا » 3 : le ciel",
+   "label": "What happens 8 km up… the Quran described it · اللي بيحصل فوق ٨ كيلو… القرآن وصفه",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1509821254359095/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DgkhbBKs_8L/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/XXN71vjzmgQ",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "اللي بيحصل فوق 8 كيلو… القرآن وصفه · What happens 8 km up… the Quran described it",
+    "description": "سنة ١٨٧٥ تلات رجالة طلعوا في السما ببالون، وبعد تمانية كيلو اتنين منهم ما رجعوش: الهوا ما بقاش يكفي. وقبل ما إنسان يطير بأكتر من ألف سنة، آية وصفت صدر بيضيق كل ما يطلع في السما.\n\nIn 1875 three men rose into the sky in a balloon; past eight kilometres, two of them never came back: the air was no longer enough. More than a thousand years before anyone flew, a verse spoke of a chest that tightens as one climbs into the sky.\n\nسنريهم آياتنا · ٣ · We Will Show Them Our Signs · 3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Gaston Tissandier, Joseph Crocé-Spinelli, Théodore Sivel, L'ascension du ballon Zénith, 15 avril 1875, 1875 · https://en.wikipedia.org/wiki/Th%C3%A9odore_Sivel\n• Florin Périer, Blaise Pascal, Récit de la grande expérience de l'équilibre des liqueurs, Puy de Dôme, 19 septembre 1648, 1648 · https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/meteorology/barometers\n• Jean-François Pilâtre de Rozier, François Laurent d'Arlandes, Premier vol libre habité, en montgolfière, Paris, 21 novembre 1783, 1783 · https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Pil%C3%A2tre_de_Rozier\n• Surah Al-An'am (6:125) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/6/125\n• Meaning after Al-Tafsir al-Muyassar (6:125) · https://quran.com/6:125/tafsirs/ar-tafsir-muyassar\n• Surah Fussilat (41:53) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/41/53\n• Meaning after Tafsir as-Sa'di (6:125) · https://quran.com/6:125/tafsirs/ar-tafseer-al-saddi\n\nImages: NASA, ESA, S. Beckwith (STScI), HUDF Team (CC BY 4.0) · Ambience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#ضيق_الصدر #القرآن_الكريم #سنريهم_آياتنا #Quran #سورة_الأنعام",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-3-sky.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-3-sky-cover.jpg",
+    "url": "https://youtube.com/shorts/XXN71vjzmgQ"
+   },
+   "notes": [],
+   "match": [
+    "theme:signs/short-3"
+   ]
+  },
   {
    "id": "theme/2026-12-05-tiktok",
    "kind": "theme",
