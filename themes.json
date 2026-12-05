@@ -934,6 +934,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-05": {
+   "label": "« سنريهم آياتنا » 3 : le ciel",
+   "videos": {
+    "facebook": "signs/short-3",
+    "instagram": "signs/short-3",
+    "youtube": "signs/short-3"
+   },
+   "at": "2026-12-05T14:41:12+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1509821254359095",
+     "url": "https://www.facebook.com/reel/1509821254359095/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.0943640270000401,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "17881030734573339",
+     "url": "https://www.instagram.com/reel/DgkhbBKs_8L/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.64858396200003,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "XXN71vjzmgQ",
+     "url": "https://youtube.com/shorts/XXN71vjzmgQ",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
