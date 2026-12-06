@@ -178,6 +178,17 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       sur YouTube : deux vidéos par accroche donnent une piste, pas une preuve ; et les abonnés de la semaine"
     platforms: [youtube, facebook, instagram]
     kinds: [Reels, Shorts thématiques]
+  - what: "Une deuxième semaine sans reel : les cinq sketches de « فيه ناس كده » à 10:00"
+    since: 2026-12-14
+    days: 7
+    where: "le matin du 14 au 17 et du 19 décembre, partout (choix du propriétaire, 2026-12-06 ; Al-Kahf garde le vendredi
+      18) : config/themes-matin.yaml, calendar-matin.md de quran-themes-demo ; des sketches dialogués, des voix de
+      personnages, 40 à 55 s de sketch avant la partie sourcée"
+    judge: "les vues à 48 h des cinq sketches contre les accroches de la semaine d'avant et contre les reels du matin
+      (YouTube surtout : 907 contre 276 au 2 décembre) ; l'accroche à 3 s sur Instagram, le début de la courbe sur
+      Facebook, le premier quart sur YouTube ; cinq vidéos donnent une piste, pas une preuve"
+    platforms: [youtube, facebook, instagram]
+    kinds: [Reels, Shorts thématiques]
   - what: "Un reel du du'a chaque soir à 18:00, TikTok compris"
     since: 2026-12-07
     where: "le créneau du soir tous les jours (le dimanche seulement avant), la série du du'a où le dimanche l'avait
