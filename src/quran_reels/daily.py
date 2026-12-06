@@ -89,13 +89,16 @@ class Pending:
 
 
 def pending(sched: Schedule, series: dict[str, Series], state: State, now: datetime,
-            platforms: list[str], again: set[str] | dict[str, datetime | None] | None = None
-            ) -> list[Pending]:
+            platforms: list[str], again: set[str] | dict[str, datetime | None] | None = None,
+            also: dict[str, list[str]] | None = None) -> list[Pending]:
     """What this run has to do. Picks next passages on a copy: the state is not changed.
-    again: the slots the owner names for YouTube (youtube_catch_up)."""
+    again: the slots the owner names for YouTube (youtube_catch_up). also: the platforms a slot
+    adds to `platforms` (its `also` in schedule.yaml, less those this run leaves out)."""
     sim = state.copy()
     out = []
+    base = platforms
     for day, slot in sched.due(now):
+        platforms = [*base, *(x for x in (also or {}).get(slot.name, ()) if x not in base)]
         record = sim.slot(day, slot.name)
         if record and (record.get("claimed") or any(
                 r.get("status") == PublishStatus.BLOCKED.value
@@ -122,7 +125,7 @@ def pending(sched: Schedule, series: dict[str, Series], state: State, now: datet
         queue, item = got
         mark_done(sim, queue, item)
         out.append(Pending(day, slot, queue, item, list(platforms), retry=False))
-    if "youtube" in platforms:
+    if "youtube" in base:
         out += youtube_catch_up(sched, series, state, now, {(p.day, p.slot.name) for p in out},
                                 again)
     return out
@@ -271,7 +274,9 @@ def run(cfg: Config, state_path: Path, now: datetime | None = None, dry_run: boo
                   f"owner has not signed in for it ({youtube_mod.UPLOAD_SECRET}): by hand, as "
                   "before", file=sys.stderr)
     again = named_again((youtube_mod.settings(cfg) or {}).get("again") or [], sched.tz)
-    todo = pending(sched, series, state, now, platforms, again)
+    also = {s.name: [x for x in s.also if x not in without and not (dry_run and x == "tiktok")]
+            for s in sched.slots}
+    todo = pending(sched, series, state, now, platforms, again, also)
     local = now.astimezone(sched.tz)
     if not force:       # a day of the pause: its slots wait, their passages stay first in line
         for p in todo:
@@ -290,7 +295,8 @@ def run(cfg: Config, state_path: Path, now: datetime | None = None, dry_run: boo
 
     log: dict = {"dry_run": dry_run, "items": [], "errors": []}
     try:
-        return _publish(cfg, sched, series, state, state_path, todo, platforms, dry_run, log,
+        every = list(dict.fromkeys([*platforms, *(x for p in todo for x in p.platforms)]))
+        return _publish(cfg, sched, series, state, state_path, todo, every, dry_run, log,
                         now, sleep)
     except BaseException as e:      # SystemExit from the Meta token check included
         log["errors"].append(f"{type(e).__name__}: {e}" if not isinstance(e, SystemExit)

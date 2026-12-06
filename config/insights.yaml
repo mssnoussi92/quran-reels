@@ -178,6 +178,18 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       sur YouTube : deux vidéos par accroche donnent une piste, pas une preuve ; et les abonnés de la semaine"
     platforms: [youtube, facebook, instagram]
     kinds: [Reels, Shorts thématiques]
+  - what: "Un reel du du'a chaque soir à 18:00, TikTok compris"
+    since: 2026-12-07
+    where: "le créneau du soir tous les jours (le dimanche seulement avant), la série du du'a où le dimanche l'avait
+      laissée (choix du propriétaire, 2026-12-06 : « Dès demain, lundi 7 », « Avec TikTok aussi », le du'a le vendredi
+      aussi) ; Facebook, Instagram, YouTube et un brouillon TikTok (ce créneau seul) ; config/schedule.yaml ; trois
+      publications par jour sur la Page (10:00, 16:00, 18:00)"
+    judge: "les vues à 48 h des reels du soir contre ceux du dimanche soir d'avant ; et ce que la troisième publication
+      coûte aux autres : les vidéos thématiques de 16:00 et les shorts de 10:00, avant / après, par plateforme ; sur
+      TikTok, les récitations à part des vidéos en anglais de la chaîne (leur pilote ne se juge que sur elles) ; sous
+      3 vidéos ou 12 points d'écart, pas de différence"
+    platforms: [youtube, facebook, instagram]
+    kinds: [Reels, Shorts thématiques]
   - what: "« تخيّل لو… » : des sketches très animés, un film et ses trois shorts"
     since: 2026-12-14
     where: "le film le lundi 14 décembre (YouTube en 16:9, Facebook en vertical), ses trois shorts du 15 au 17 (Facebook,

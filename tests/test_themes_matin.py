@@ -136,8 +136,13 @@ def test_no_reel_on_the_six_days_al_kahf_on_friday_and_the_reels_back_on_the_14t
     off = [date(2026, 12, d) for d in (7, 8, 9, 10, 12, 13)]
     assert not any(morning.on(d) for d in off)
     assert morning.on(date(2026, 12, 6)) and morning.on(date(2026, 12, 11)) and morning.on(date(2026, 12, 14))
-    assert evening.on(date(2026, 12, 6)) and not evening.on(date(2026, 12, 13)) and evening.on(date(2026, 12, 20))
-    assert not evening.on(date(2026, 12, 14))                   # still Sunday evenings only
+    assert evening.on(date(2026, 12, 6)) and not evening.on(date(2026, 12, 5))   # Sundays only until the 6th
+    # Owner's choices, 2026-12-06: the du'a every evening from the 7th, Fridays and the 13th included,
+    # with a TikTok draft for this slot alone.
+    assert all(evening.on(date(2026, 12, d)) for d in range(7, 21))
+    assert evening.also == ("tiktok",) and morning.also == ()
+    assert sched.queue_for(evening, date(2026, 12, 11)) == "themes"
+    assert sched.queue_for(morning, date(2026, 12, 11)) == "kahf"
 
 
 def test_the_morning_has_its_own_failure_issue_state_and_settings():
