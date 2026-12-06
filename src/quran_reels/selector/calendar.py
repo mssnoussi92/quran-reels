@@ -378,6 +378,8 @@ class State:
 
     @classmethod
     def load(cls, path: Path) -> State:
+        if path.is_dir():   # a checkout of the branch read as no state at all: every queue from its start
+            raise ValueError(f"{path} is a folder: give its published.json")
         if path.is_file() and path.read_text(encoding="utf-8").strip():
             return cls(json.loads(path.read_text(encoding="utf-8")))
         return cls()
