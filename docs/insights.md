@@ -499,9 +499,10 @@ Ce qu'il faut pour décider :
 - **Une fois datée** : les lignes du calendrier dans quran-themes-demo (PR, sa validation) et une entrée `trials` dans
   `config/insights.yaml` ; les fichiers de « فيه ناس كده » sont publics (`page-nas`, 2026-12-06) et ses cinq textes
   se lisent « ready ».
-- **Sa page « Films et shorts à publier »** est à la limite d'un artefact (251,8 Mio sur 256 le 6 décembre). Les quiz
-  4 à 6, publiés sur la page test en novembre (Facebook et Instagram seulement), y sont toujours (6,45 Mio) : les en
-  retirer, ou les garder pour YouTube ? Sur Meta, jamais la même vidéo sur deux pages (règle ci-dessous).
+- **Sa page « Films et shorts à publier »** est près de la limite d'un artefact (249,7 Mio sur 256 le 6 décembre, les
+  cinq sketches compris). Les quiz 4 à 6, publiés sur la page test en novembre, en sont sortis le même jour, à sa
+  demande (« u can delete the quiz from the page ») : la question n'est plus à poser. Une série de plus n'y entre
+  qu'à mesure que les vidéos publiées en sortent (≈ 3 à 4 Mio par short).
 
 ## Les heures 10:00 et 16:00 (depuis le 3 décembre)
 
