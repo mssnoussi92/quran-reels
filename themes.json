@@ -990,6 +990,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-06": {
+   "label": "« بس ربنا قال » 1 : حسّيت إن الفرصة راحت منك؟ (57:23)",
+   "videos": {
+    "facebook": "bonhomme/short-1",
+    "instagram": "bonhomme/short-1",
+    "youtube": "bonhomme/short-1"
+   },
+   "at": "2026-12-06T14:41:25+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1154496064162575",
+     "url": "https://www.facebook.com/reel/1154496064162575/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.2802199320000227,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18197095534401117",
+     "url": "https://www.instagram.com/reel/DgnGHs5BJki/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 33.650716238,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "zQQ5YQgQmdU",
+     "url": "https://youtube.com/shorts/zQQ5YQgQmdU",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
