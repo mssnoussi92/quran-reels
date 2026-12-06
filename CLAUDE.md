@@ -455,8 +455,9 @@ minutage. Le cache se remplit à la demande : `render` télécharge ce qui manqu
 
 ## Rendu (détails : docs/rendu.md)
 
-- **La question du mot** (essai choisi par le propriétaire le 2026-11-23, à partir du 24 ; **jusqu'au 19 décembre** : à la revue du
-  2026-12-06, aucun gain mesuré, il la retire au retour des reels le 20, `video.hook.until` ; docs/insights.md) : les reels
+- **La question du mot** (essai choisi par le propriétaire le 2026-11-23, à partir du 24 ; **jusqu'au 6 décembre** : à la revue du
+  2026-12-06, aucun gain mesuré, il la retire tout de suite, Al-Kahf du 11 et du 18 compris, `video.hook.until` ;
+  docs/insights.md) : les reels
   du matin s'ouvrent, comme la bande-annonce, sur un écran à part d'environ 3 s : le mot en grand, « تعرف معناها؟ » et
   « Do you know what this word means? », la voix du narrateur qui pose la question **sans jamais dire le mot** (trois
   phrases validées par lui, une requête, `assets/hook/`, qui tournent avec le jour), puis le premier verset (le premier

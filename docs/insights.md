@@ -374,9 +374,9 @@ décider.
 **Jugée à la revue du 6 décembre : aucun gain** (médianes à 48 h, page « Statistiques ») : Facebook 248 vues (n = 11)
 contre 269 avant (n = 14), temps regardé 5,9 s des deux côtés ; Instagram 0 partage avant comme après (n = 13 et 10) ;
 YouTube, sans la question, ne dit rien d'elle (sa baisse vient des envois par le run, le 22 novembre) ; TikTok n'a plus de
-reels depuis le 29. **Choix du propriétaire** (question à choix : « La retirer le 20 ») : plus de question à partir du
-retour des reels du matin, le dimanche 20 décembre (`video.hook.until` : 2026-12-19, project.yaml) ; Al-Kahf des
-vendredis 11 et 18 la garde encore (son mot : « le 20 »).
+reels depuis le 29. **Choix du propriétaire** (question à choix : « La retirer le 20 », puis, le même soir, « Enlève la
+question ») : le reel du 6 décembre est le dernier avec elle (`video.hook.until` : 2026-12-06, project.yaml) ; Al-Kahf des
+vendredis 11 et 18 part sans elle, comme le retour des reels du matin le 20.
 
 **La légende TikTok tout en arabe (24 au 30 novembre), revue du 2026-11-29** : les pays ne changent pas. Aucun pays arabe
 dans les dix premiers des trois reels de la semaine : 99:1-8 Royaume-Uni 26,3 %, Pays-Bas 14,1 %, Allemagne 10,3 % ; 98:6-8
@@ -462,13 +462,15 @@ caractères : 198,5 vues contre 222,5 (n = 4 et 10), pas de différence (l'heure
 
 **Décidé le 6 décembre** (revue faite avec le propriétaire, ticket « 📊 Revue de la semaine du 6 décembre ») :
 
-- **La question du mot** : retirée au retour des reels le 20 décembre (ci-dessus, « La question du mot »).
+- **La question du mot** : retirée tout de suite, Al-Kahf du 11 et du 18 compris (ci-dessus, « La question du mot »).
 - **Instagram** : la release `reels` (`video_url`) a réglé les échecs d'envoi (le reel du matin publié chaque jour depuis le
   27 novembre), pas la diffusion : 5 reels du matin sur 9 depuis le 27 sous 10 vues (13 sur 29 sur le mois, d'après le
   relevé du dimanche), contre 1 sur 10 l'après-midi et le soir. C'est tout ou rien (≈ 125 vues ou ≈ 5) ; ni le récitateur,
   ni le fond, ni la durée ne l'expliquent dans les données. **Son choix** : il regarde l'appli Instagram (Paramètres →
   Statut du compte, puis les statistiques de 94:1-8 du 2 décembre et de 92:12-21 du 5) ; ce qu'il y voit se lit à la revue
-  du 20.
+  du 20. **Vu le même soir** : le compte est « Recommandable ». Et ce n'est pas la question du mot : les reels du matin à
+  moins de 10 vues commencent le 11 novembre (109:1-6, 8 vues), 7 sur 12 du 11 au 23 novembre, avant elle ; ces quelques
+  vues regardent le plus souvent plus longtemps (15 à 48 s contre 3 à 10 s) : des abonnés, sans diffusion au-delà.
 - **YouTube** : les reels mis en ligne par le run, 622 vues (n = 11) contre 953 à la main (n = 17) ; heure, langue et
   sous-titres ont changé le même jour. 10:00 depuis le 3 : trop tôt. Les reels du du'a de 18:00 (à partir du 7) le
   diront à la revue du 20.
@@ -640,11 +642,14 @@ Puis les colonnes que le propriétaire ajoute à l'extraction : `viewed_pct` (Yo
   chaîne, à âge égal (`tools/compare_snapshots.py`) : temps regardé, part encore là à 3 s, abonnés. Une forme nouvelle
   double-t-elle le temps regardé ? Puis la question (choix) : reprendre la production en anglais (laquelle, combien par
   semaine) ou laisser la chaîne au du'a de 18:00.
-- **Instagram** : ce que le propriétaire a vu dans l'appli (statut du compte, les deux reels à moins de 10 vues), et le
-  compte des reels sous 10 vues de la semaine (les du'a de 18:00).
+- **Instagram** : le compte est « Recommandable » (vu le 6 décembre) ; ce qu'il a vu dans les statistiques des deux reels
+  à moins de 10 vues, et le compte des reels sous 10 vues de la semaine (les du'a de 18:00, Al-Kahf du 11).
 - **YouTube** : les reels du du'a à 18:00 (à partir du 7) contre ceux du matin à 07:30 par le run (622 vues) et à la main
   (953) : l'heure compte-t-elle ?
-- **Le retour des reels du matin, sans la question du mot** (le 20) : `trials`, à juger à la revue du 3 janvier.
+- **Les reels du matin sans la question du mot** (Al-Kahf les 11 et 18, puis le retour du 20) : `trials`, à juger à la
+  revue du 3 janvier.
+- La ligne YouTube « non rattachée » du 27 novembre (18:19-20) est une vidéo **privée** sur YouTube (le propriétaire,
+  6 décembre ; republiée le 4 décembre) : l'import la laisse de côté chaque semaine, ce n'est pas une erreur.
 
 ## Les heures 10:00 et 16:00 (depuis le 3 décembre)
 

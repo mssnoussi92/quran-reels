@@ -113,11 +113,14 @@ def test_no_question_after_its_last_day():
     assert not hook_slot(cfg, "morning", date(2027, 1, 4))
 
 
-def test_the_project_ends_the_question_on_the_19th():
+def test_the_project_ends_the_question_on_the_6th():
+    """« Enlève la question » (the owner, 2026-12-06): the reel of the 6th was the last one; Al-Kahf of Friday 11
+    is the first morning reel without it."""
     from quran_reels import config
 
     cfg = config.load()
-    assert hook_slot(cfg, "morning", date(2026, 12, 18))
+    assert hook_slot(cfg, "morning", date(2026, 12, 6))
+    assert not hook_slot(cfg, "morning", date(2026, 12, 11))
     assert not hook_slot(cfg, "morning", date(2026, 12, 20))
 
 
