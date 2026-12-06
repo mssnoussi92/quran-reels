@@ -107,6 +107,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-06": {
+   "label": "« Did you notice? » : « Two words swapped places… why? » (« لاحظت الفرق؟ » en anglais)",
+   "videos": {
+    "tiktok": "tiktok/short-7"
+   },
+   "at": "2026-12-06T09:42:58+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7716124125546285078",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
