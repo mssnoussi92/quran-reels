@@ -517,6 +517,25 @@ n'est pas proposée : sur Instagram et TikTok un short thématique fait autant q
 **Pour Meta, la réponse est venue avant cette revue** : la page test « معاك 5 ثواني » (ci-dessous) fait les mêmes chiffres que
 la Page, et le propriétaire a choisi une seule Page le 2026-11-29. Le 6 décembre, il reste la règle YouTube ci-dessus.
 
+## À la revue du dimanche 6 décembre : la chaîne TikTok, son pilote et la suite
+
+La chaîne TikTok à part (quran-themes-demo, `docs/tiktok.md`) envoie un brouillon chaque jour à 11:00 depuis le
+30 novembre (`config/themes-tiktok.yaml`, `themes-tiktok.json` sur `state`) ; le propriétaire publie depuis l'application.
+
+- **Le critère du pilote**, écrit d'avance (`docs/tiktok.md`, « Le pilote ») : **le temps regardé au moins doublé**, contre
+  1,9 à 3,8 s pour les vidéos de la Page passées sur TikTok ; sinon, la langue n'était pas le problème.
+- **Le relevé du 5 décembre** (dépôt stats), lu par la session le 6 : les 6 vidéos de la chaîne (30 novembre au 5 décembre,
+  âgées de 1 à 6 jours) font 618 vues en médiane, 4,0 s regardées, 0,55 % vues en entier, pour 77 s ; les 48 vidéos de la
+  Page passées sur TikTok en novembre, 672 vues, 3,1 s, 1,4 %, pour 51 s. **+30 % de temps regardé, pas le double** ; des
+  totaux au jour du relevé, à reprendre à âge égal (`tools/compare_snapshots.py`). « The heart » (Short 5, « خريطة كلمة »
+  en anglais) fait 2 168 vues et 26 abonnés, les autres 0 ou 1 : une seule vidéo, une piste au mieux.
+- **Le stock** : `docs/retention/calendar-tiktok.md` finit avec le Short 15, le lundi 14 décembre ; à partir du 15, rien ne
+  part. La voix gratuite permet 3 à 5 vidéos de la chaîne par semaine au plus.
+- **Choix du propriétaire, 2026-12-06** (question à choix : « La revue de ce soir ») : la suite à partir du 15 se décide à
+  cette revue.
+- **La question à lui poser** (choix), avec les chiffres à âge égal : continuer (quelles vidéos en anglais, combien par
+  semaine), changer la forme au vu du critère, ou rien après le 14 jusqu'à ce que les chiffres tranchent.
+
 ## À la revue du dimanche 13 décembre : placer les séries sans date
 
 Trois séries de quran-themes-demo sont validées et sans date ; son calendrier (`docs/retention/calendar.md`) est plein

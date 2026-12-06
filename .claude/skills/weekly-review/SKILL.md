@@ -1,6 +1,6 @@
 ---
 name: weekly-review
-description: The review of the Page for the owner of Quran Words Daily (his « revue », weekly, on Sunday at 20:23) - read the statistics (insights.json on the state branch, the catalogue's « Statistiques » page) and the Sunday reading of the private stats repository mssnoussi92/quran-words-daily-stats (TikTok, YouTube Studio, Business Suite), import that reading into the page (quran-reels insights import-stats), read both calendars (reels of quran-reels, theme videos of quran-themes-demo), the theme stock and every point left for this review in docs/insights.md (a trial to judge, a question to ask), and propose one to three changes for the next two weeks, each with its evidence and how sure it is. Use when the weekly scheduled task fires, and whenever the owner says, in any session and in any words, « on commence la revue », « la revue (du dimanche, de la semaine) », « on fait le point », « fais le point sur les chiffres », « qu'est-ce que disent les stats », or asks what the numbers say; screenshots sent on their own go to the skill record-stats.
+description: The review of the Page for the owner of Quran Words Daily (his « revue », weekly, on Sunday at 20:23) - read the statistics (insights.json on the state branch, the catalogue's « Statistiques » page) and the Sunday reading of the private stats repository mssnoussi92/quran-words-daily-stats (TikTok, YouTube Studio, Business Suite), import that reading into the page (quran-reels insights import-stats), read the calendars (reels of quran-reels, theme videos of quran-themes-demo, the TikTok channel's drafts), the stocks and every point left for this review in docs/insights.md (a trial to judge, a question to ask), and propose one to three changes for the next two weeks, each with its evidence and how sure it is. Use when the weekly scheduled task fires, and whenever the owner says, in any session and in any words, « on commence la revue », « la revue (du dimanche, de la semaine) », « on fait le point », « fais le point sur les chiffres », « qu'est-ce que disent les stats », or asks what the numbers say; screenshots sent on their own go to the skill record-stats.
 ---
 
 # Weekly review (Sunday)
@@ -43,9 +43,14 @@ first (« Le relevé du dimanche »).
    whose window has passed, and add the ones that shipped since. Check `updated` (less
    than 36 h old), the last run (`stopped`, `errors`): a relevé that did not run is said first,
    with the run link (workflow `insights`). For Facebook, Instagram and YouTube, these API numbers are the reference.
-2. **Read both calendars.** `quran-reels calendar --days 21 --state <state checkout>` (reels; `pip install -e .`
+2. **Read the calendars.** `quran-reels calendar --days 21 --state <state checkout>` (reels; `pip install -e .`
    first if the command is missing), `docs/retention/calendar.md` of quran-themes-demo (themes: what is published,
    struck; what is « à faire »). Note the **stock**: the first day without a theme video, three weeks ahead.
+   Then the TikTok channel (drafts at 11:00, not the Page): `docs/retention/calendar-tiktok.md` of quran-themes-demo
+   against `themes-tiktok.json` on the state branch (each draft sent), and its **stock**, the first day without a line
+   (a day without a line sends nothing; the free voice allows 3 to 5 of its videos a week, so a stock under three
+   weeks is said). Judge its videos against the pilot's own criterion, `docs/tiktok.md` of quran-themes-demo
+   (« Le pilote »), with the Sunday reading (step 3).
 3. **The Sunday reading (stats repository).** The owner's decision, 2026-12-06: it replaces the TikTok screenshots and
    the YouTube Studio export; screenshots are no longer asked for.
    - Attach it: `add_repo` (owner `mssnoussi92`, repo `quran-words-daily-stats`, read; it is private), clone it
