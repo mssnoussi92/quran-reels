@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-06T08:56:46+00:00",
+ "updated": "2026-12-06T09:43:48+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-06-tiktok",
+   "kind": "theme",
+   "key": "theme:2026-12-06-tiktok",
+   "day": "2026-12-06",
+   "time": "11:00",
+   "created": "2026-12-06T09:43:48+00:00",
+   "title": "Two words swapped places… why? · Deux mots ont changé de place… pourquoi ?",
+   "passage": "« Did you notice? » : « Two words swapped places… why? » (« لاحظت الفرق؟ » en anglais)",
+   "label": "Two words swapped places… why? · Deux mots ont changé de place… pourquoi ?",
+   "reciter": "",
+   "results": [
+    {
+     "name": "TikTok",
+     "url": null,
+     "label": "brouillon, non publié"
+    }
+   ],
+   "tiktok": "Two words swapped places… why?\nDeux mots ont changé de place… pourquoi ?\n\nQuran 6:151, 17:31 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nTafsir Ibn Kathir\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Rizq #Quran #Islam #Muslim #QuranRecitation\n",
+   "video": {
+    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-7-rizq-en-tiktok.mp4"
+   },
+   "youtube": null,
+   "notes": [],
+   "match": [
+    "theme:tiktok/short-7"
+   ]
+  },
   {
    "id": "daily/2026-12-06-morning",
    "kind": "daily",
