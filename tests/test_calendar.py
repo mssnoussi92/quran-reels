@@ -1178,3 +1178,10 @@ def test_the_subtitles_of_what_went_up_wait_for_the_night(world, on_channel, mon
     assert waiting["key"] == "2026-11-05/morning" and set(waiting["tracks"]) == {"ar", "en"}
     assert "قُلْ أَعُوذُ" in waiting["tracks"]["ar"] and waiting["done"] == {}
     assert [v.parent.name for v in sent] == ["youtube"]          # the file that went up
+
+
+def test_state_refuses_a_folder(tmp_path):
+    # A checkout of the state branch given for its published.json read as no state at all: the
+    # calendar then showed every queue from its start (114:1-6 again, 2026-12-06).
+    with pytest.raises(ValueError, match="published.json"):
+        State.load(tmp_path)

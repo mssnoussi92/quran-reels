@@ -308,7 +308,10 @@ def main(argv: list[str] | None = None) -> int:
         # with the day it is due: on the basmala's days off, a reciter's basmala does not have
         # to be checked for it (passage.for_day).
         days: dict[str, date] = {}
-        for day, _, _, item in preview(sched, series, State.load(Path(args.state)), today,
+        state = Path(args.state)
+        if state.is_dir():                  # a checkout of the state branch
+            state = state / "published.json"
+        for day, _, _, item in preview(sched, series, State.load(state), today,
                                        args.upcoming, skip_paused=False):
             if item:
                 days.setdefault(item.key, day)
@@ -600,7 +603,10 @@ def main(argv: list[str] | None = None) -> int:
 
         series = load_series(cfg)
         sched = load_schedule(cfg, series)
-        state = State.load(Path(args.state))
+        path = Path(args.state)
+        if path.is_dir():                   # a checkout of the state branch
+            path = path / "published.json"
+        state = State.load(path)
         start = (date.fromisoformat(args.start) if args.start
                  else datetime.now(UTC).astimezone(sched.tz).date())
         if not sched.enabled:

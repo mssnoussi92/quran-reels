@@ -43,7 +43,7 @@ first (« Le relevé du dimanche »).
    whose window has passed, and add the ones that shipped since. Check `updated` (less
    than 36 h old), the last run (`stopped`, `errors`): a relevé that did not run is said first,
    with the run link (workflow `insights`). For Facebook, Instagram and YouTube, these API numbers are the reference.
-2. **Read the calendars.** `quran-reels calendar --days 21 --state <state checkout>` (reels; `pip install -e .`
+2. **Read the calendars.** `quran-reels calendar --days 21 --state <state checkout>/published.json` (reels; `pip install -e .`
    first if the command is missing), `docs/retention/calendar.md` of quran-themes-demo (themes: what is published,
    struck; what is « à faire »). Note the **stock**: the first day without a theme video, three weeks ahead.
    Then the TikTok channel (drafts at 11:00, not the Page): `docs/retention/calendar-tiktok.md` of quran-themes-demo
