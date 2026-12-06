@@ -1,16 +1,22 @@
 ---
 name: record-stats
-description: Record the statistics screenshots the owner of Quran Words Daily sends (TikTok Studio above all; a YouTube Studio page for what the API does not give) on the Page's « Statistiques » page, from any session - identify each video (a reel by its passage, a theme video by its id or title), read every number on the image and only those, show them to the owner and ask before saving, then dispatch the insights workflow of quran-reels with the input `manual` and check the page. Use whenever the owner sends a screenshot of statistics or numbers of a video, in any session (quran-reels, quran-themes-demo, the planner), and for the TikTok part of the Sunday review.
+description: Record the statistics screenshots the owner of Quran Words Daily still sends (a fallback since 2026-12-06 - the Sunday reading of the stats repository replaces them; TikTok Studio above all, a YouTube Studio page for what the API does not give) on the Page's « Statistiques » page, from any session - identify each video (a reel by its passage, a theme video by its id or title), read every number on the image and only those, show them to the owner and ask before saving, then dispatch the insights workflow of quran-reels with the input `manual` and check the page. Use whenever the owner sends a screenshot of statistics or numbers of a video, in any session (quran-reels, quran-themes-demo, the planner), and on a Sunday without a reading.
 ---
 
-# Record statistics screenshots
+# Record statistics screenshots (fallback)
+
+**Since 2026-12-06 (owner's decision), the Sunday reading of the private repository mssnoussi92/quran-words-daily-stats
+replaces the screenshots and the YouTube Studio export**: the weekly review imports it into the page (skill
+`weekly-review`, step 3; docs/insights.md, « Le relevé du dimanche »). Never ask for screenshots any more. When the
+owner sends one anyway (a Sunday without a reading, a video that matters), record it as below.
 
 Owner's request, 2026-11-15: « que je puisse envoyer les captures TikTok dans n'importe quelle
 session ». Facebook, Instagram and YouTube are read every night by the workflow `insights`
 (docs/insights.md); **TikTok has no API for us: its numbers exist only through these
-screenshots**. They all go to one place, `insights.json` on the branch `state` of quran-reels,
+screenshots** and, since 2026-12-06, through the Sunday reading. They all go to one place, `insights.json` on the branch `state` of quran-reels,
 shown on https://mssnoussi92.github.io/quran-reels/catalog/stats.html beside the same video on
-the other platforms. Never a second copy elsewhere (a sheet, a doc).
+the other platforms. Never a second copy elsewhere (a sheet, a doc); the stats repository is the source of the
+Sunday reading, imported here by the review, not a copy.
 
 Rules that never bend:
 - **Only what is on the image.** A number not shown is not written, never estimated (not from a
@@ -70,9 +76,9 @@ it for reels); the rest is read every night. Instagram: nothing to record; say s
 The list « Contenu » of TikTok Studio (all videos at once) usually shows views, likes and
 comments; a video's own page adds the average, the full views, the followers. Both are fine.
 
-## 2b. The YouTube Studio export (a zip, weekly)
+## 2b. The YouTube Studio export (a zip; a fallback too)
 
-The owner may send the zip YouTube Studio exports (Analytics → Advanced mode → export; French
+The owner may still send the zip YouTube Studio exports (Analytics → Advanced mode → export; French
 names: « Totaux.csv », « Données de graphique.csv », « Informations relatives aux tableaux.csv »).
 Instead of reading images:
 
@@ -97,8 +103,10 @@ table and the question in the report, record nothing.
 ## 4. Save
 
 Dispatch the workflow `insights.yml` of **mssnoussi92/quran-reels** on `main`, input `manual` = the
-JSON list on one line (GitHub tools: `actions_run_trigger`, `run_workflow`; from a quran-themes-demo
-session too). If the session's GitHub tools cannot reach quran-reels, attach it
+JSON list on one line, with `gh api` (GitHub's built-in MCP tools were retired on 2026-11-30; from a quran-themes-demo
+session too): the line in a file `line.json`, then
+`python3 -c 'import json,sys; print(json.dumps({"ref": "main", "inputs": {"manual": open(sys.argv[1]).read().strip()}}))' line.json > body.json`
+and `gh api -X POST repos/mssnoussi92/quran-reels/actions/workflows/insights.yml/dispatches --input body.json`. If the session's GitHub tools cannot reach quran-reels, attach it
 (`add_repo`, owner `mssnoussi92`, repo `quran-reels`, access `push`); if that is refused, tell the
 owner to send the screenshots in a quran-reels session, with the table you read.
 
@@ -118,8 +126,8 @@ owner to send the screenshots in a quran-reels session, with the table you read.
 
 The run must end in success and its log say « insights: N manual entries saved »; the workflow
 `catalog` rebuilds the page after it (a few minutes). Then on the statistics page each capture
-must sit under its video (« TikTok · capture du … »), **not** under « Captures sans vidéo
-reconnue »: an entry there has a wrong `video`; send it again with the right one, and take the
+must sit under its video (« TikTok · relevé du … »), **not** under « Relevés sans vidéo
+de la Page »: an entry there has a wrong `video`; send it again with the right one, and take the
 wrong one back in the same list: `{"platform": "tiktok", "video": "<the wrong one>", "seen":
 "<its day>", "remove": true}`. Answer in two or three lines: what is recorded, the link to the page,
 and what the numbers say only if there are enough (CLAUDE.md, « Statistiques »: below 3 videos or 12

@@ -12,7 +12,8 @@ thématiques (quran-themes-demo, la même Page). **Lecture seule** : rien n'est 
 | Données | `insights.json` sur la branche `state` | écrit par le workflow, jamais à la main |
 | Page | `catalog/stats.html` (« Statistiques »), construite par `catalog.yml` | après chaque relevé |
 | Calendrier commun | section « Calendrier » du catalogue : les reels, et les vidéos thématiques lues dans `docs/retention/calendar.md` de quran-themes-demo | à chaque construction |
-| Captures YouTube et TikTok | `quran-reels insights add`, workflow `insights.yml` avec `manual` | le dimanche, à la revue de la semaine |
+| Relevé du dimanche : TikTok, impressions YouTube, portée des reels Facebook | dépôt privé `mssnoussi92/quran-words-daily-stats` (relevé dans le Chrome du propriétaire), importé par `quran-reels insights import-stats`, workflow `insights.yml` avec `manual` | le dimanche, relevé l'après-midi, importé par la revue de 20:23 |
+| Captures (en secours) | `quran-reels insights add`, workflow `insights.yml` avec `manual` | un dimanche sans relevé |
 
 **Public** (choix du propriétaire, 2026-11-15) : le dépôt, la branche `state` et le catalogue le sont. On y voit la
 portée, l'accroche et la durée regardée de chaque vidéo de la Page ; aucune donnée personnelle (ni pays, ni âge, ni
@@ -171,11 +172,54 @@ relevé de nuit (étape « Read YouTube ») lance aussi `quran-reels insights yo
 résultat dans `youtube-detail.json` sur la branche `state` (compact, sans indentation) ; s'il échoue, un avertissement,
 le fichier d'avant reste et rien d'autre n'est perdu. Le mode à la demande (artefact) ne change pas.
 
-## Captures TikTok (et ce que l'API YouTube ne donne pas)
+## Le relevé du dimanche (dépôt stats)
 
-TikTok n'a pas d'API pour nous : ses chiffres n'existent que par les captures du propriétaire, envoyées **dans
-n'importe quelle session** (sa demande, 2026-11-15), quran-reels, quran-themes-demo ou le planificateur, le dimanche
-à la revue ou un autre jour : de préférence la liste « Contenu » de TikTok Studio (toutes les vidéos d'un coup), et
+**Décision du propriétaire, 2026-12-06** (questions à choix) : le dépôt privé `mssnoussi92/quran-words-daily-stats`
+**remplace les captures TikTok et l'export de YouTube Studio**, et **complète ce que l'API ne donne pas** ; la revue de la
+semaine le lit avec `insights.json`. Chaque dimanche, une session de ce dépôt relit TikTok Studio, YouTube Studio et Meta
+Business Suite dans le Chrome du propriétaire (skill `weekly-stats` de ce dépôt), écrit `<plateforme>/snapshots/<jour>/`
+(un CSV par plateforme, `summary.json`, ses propres tableaux de bord) et un rapport de faits, `reports/<jour>.md`.
+
+- **Ce qui fait foi** : pour Facebook, Instagram et YouTube, ce que l'API lit chaque nuit (`insights.json`, relevés à
+  48 h / 7 j / 28 j, comparables à âge égal) ; le dépôt stats pour **TikTok** (tout : il n'y a pas d'API pour nous) et
+  pour ce que l'API n'a pas : impressions et taux de clics YouTube (et « Ont choisi de regarder » quand l'extraction
+  l'aura), « Spectateurs » des reels Facebook, pris pour leur **portée** (son choix, 2026-12-06 : Meta a renommé ainsi
+  la portée, l'API la refuse pour les reels), sources de trafic et pays TikTok, audience de la chaîne.
+- **Dans la page « Statistiques »** (son choix : un seul jeu de données pour la page, `dataset.json` et les essais) :
+  la revue lance `quran-reels insights import-stats --stats <dépôt stats> --state <branche state>` (le relevé le plus
+  récent de chaque plateforme, `--date` pour un autre ; les vidéos publiées dans les 35 jours, `--days`), qui imprime
+  **une ligne de JSON** pour `insights.yml` (`manual`), sans demander : le chiffre vient d'un fichier, pas d'une lecture à
+  l'œil. Rattachement : une vidéo thématique par son titre anglais (`publication-*.md`, comme sur Facebook ; celles de la
+  chaîne TikTok à part sont `tiktok/short-N`, rangées sous « Relevés sans vidéo de la Page »), un reel par le passage de
+  son titre et son jour (le dernier créneau de ce passage publié avant), une vidéo YouTube par son identifiant, un reel
+  Facebook par son heure de publication (Paris, 3 minutes de part et d'autre, un seul post). Ce qui ne se rattache pas
+  est listé sur stderr et laissé de côté, jamais deviné ; au-delà de 60 000 caractères (une entrée de workflow en tient
+  65 535), la commande s'arrête et demande un `--days` plus petit. Essai du 2026-12-06 : 172 entrées (53 TikTok,
+  63 YouTube, 56 Facebook), 36 444 caractères ; laissées de côté : la bande-annonce TikTok (titre réécrit par la session
+  du relevé), Al-Kahf 4/36 sur YouTube (privée), 91:1-15 (publiée après le relevé de la nuit), le film du du'a (mis en
+  ligne à la main).
+- **Ce que la revue y lit en plus**, sans l'importer : le rapport de la semaine (faits et chiffres), les pays et les
+  sources de trafic, et les colonnes que l'extraction ajoute (avis « Qualité du contenu » des reels Meta, seconde où l'on
+  décroche sur TikTok).
+- **À ajouter à l'extraction** (constaté le 2026-12-06 ; le propriétaire les ajoute lui-même dans sa session du dépôt
+  stats, son choix) : `viewed_pct` par Short YouTube (« Ont choisi de regarder »), `hook_3s_pct` par vidéo TikTok (% encore
+  là à 0:03) et `drop_at_s`, `quality` des reels Facebook et Instagram (« Qualité du contenu » du « Récapitulatif »), et
+  la **première ligne exacte de la légende** TikTok comme titre (une remarque de la session, « (pinned) », à part, dans
+  `note`). L'import lit `viewed_pct` et `hook_3s_pct` dès qu'ils sont là.
+- **Les pistes de contenu sont dans la revue seulement** (son choix, 2026-12-06) : le rapport du dépôt stats donne les
+  faits ; la revue, qui connaît ses décisions, les essais et les deux calendriers, propose. Son rapport du 2026-12-06
+  proposait le nom arabe d'abord dans les titres YouTube (fait depuis le 2026-11-21), des récitations de moins de 30 s
+  (contre son format d'environ 1 minute) et Instagram l'après-midi sur « 73 vues le matin contre 239 » (le matin des
+  récitations, l'après-midi surtout des vidéos thématiques et la bande-annonce ; à type égal, récitations : médiane 115
+  le matin, n = 29, contre 194, n = 10).
+- **L'heure** : la revue automatique passe au **dimanche 20:23** (son choix, 2026-12-06 ; avant 09:23, elle aurait lu le
+  relevé de la semaine d'avant). Sans relevé du jour ou de la veille, elle le dit en premier et travaille avec l'API.
+
+## Captures (en secours) et ce que l'API YouTube ne donne pas
+
+Depuis le 2026-12-06, **le relevé du dimanche les remplace** (ci-dessus) : on ne les demande plus. Une capture envoyée
+quand même (un dimanche sans relevé, une vidéo qui compte) s'enregistre comme avant, **dans n'importe quelle
+session** (sa demande, 2026-11-15), quran-reels, quran-themes-demo ou le planificateur : de préférence la liste « Contenu » de TikTok Studio (toutes les vidéos d'un coup), et
 pour une vidéo qui compte, sa page de statistiques. La marche à suivre est le skill **`record-stats`**
 (`.claude/skills/record-stats/`, et son renvoi dans quran-themes-demo) : la session reconnaît chaque vidéo, lit les
 chiffres sur l'image, les montre au propriétaire et demande, puis lance `insights.yml` sur `main` avec `manual` :
@@ -186,14 +230,14 @@ chiffres sur l'image, les montre au propriétaire et demande, puis lance `insigh
 ```
 
 - `video` : l'identifiant d'une vidéo thématique (`<publication>/<short-N|film>`, voir la page), le passage d'un
-  reel (`106:1-4`) ou un titre ; une entrée non reconnue est listée à part (« Captures sans vidéo reconnue »).
+  reel (`106:1-4`) ou un titre ; une entrée non reconnue est listée à part (« Relevés sans vidéo de la Page »).
 - `metrics` : `views`, `hook` (% qui passent 3 s ; TikTok : 100 − « taux de saut » s'il est affiché ; YouTube :
   « Ont choisi de regarder » va dans `viewed_pct` depuis le 2026-11-21, une entrée plus ancienne garde `hook`), `avg_watch` (s), `watch_pct`, `kept_30s`, `finished` (% qui ont regardé jusqu'au bout ; TikTok :
   « A regardé la vidéo en entier »), `shares`, `saves`, `comments`, `likes`, `follows`, `reach` (Facebook : une
   exportation de Meta Business Suite, l'API ne le donne pas pour les reels), et trois chiffres des exportations de
   YouTube Studio, que l'API n'a pas : `impressions` (impressions de miniatures), `ctr` (taux de clics sur la miniature,
   en %), `viewed_pct` (Shorts : « Ont choisi de regarder » / « Viewed (vs. swiped away) », en %).
-- **Exportation « Contenu » de YouTube Studio** (Analytics → Mode avancé → exporter, un zip de CSV) : le propriétaire
+- **Exportation « Contenu » de YouTube Studio** (en secours, comme les captures ; Analytics → Mode avancé → exporter, un zip de CSV) : le propriétaire
   envoie le zip, `quran-reels insights import-youtube --zip FICHIER.zip --state <branche state> --seen AAAA-MM-JJ`
   (ou `--csv` pour le seul tableau « Informations relatives aux tableaux ») lit une ligne par vidéo, ne garde que
   `impressions`, `ctr` et, si la colonne existe, `viewed_pct`, et imprime **une ligne de JSON** : la liste à donner à
@@ -209,7 +253,9 @@ chiffres sur l'image, les montre au propriétaire et demande, puis lance `insigh
 - **L'heure et le jour** : à une centaine de vues, presque toutes d'inconnus, et avec un type par jour, aucun
   relevé ne départage deux heures. Instagram ne donne la répartition des abonnés (pays, heures) qu'à partir de
   100 abonnés.
-- **TikTok** : seulement les captures (choix du propriétaire, 2026-11-15) ; YouTube est lu chaque nuit depuis le
+- **TikTok** : une fois par semaine, le relevé du dimanche (dépôt stats, depuis le 2026-12-06 ; avant, les captures du
+  propriétaire) : des vidéos de 1 à 7 jours, jamais à 48 h ; elles se comparent à âge égal (`published`, `seen`) ou par ce
+  qu'elles gagnent dans la semaine (`tools/compare_snapshots.py` du dépôt stats). YouTube est lu chaque nuit depuis le
   2026-11-15 (ci-dessus).
 
 ## À regarder à la prochaine revue (2026-11-15)
@@ -503,6 +549,14 @@ Ce qu'il faut pour décider :
   cinq sketches compris). Les quiz 4 à 6, publiés sur la page test en novembre, en sont sortis le même jour, à sa
   demande (« u can delete the quiz from the page ») : la question n'est plus à poser. Une série de plus n'y entre
   qu'à mesure que les vidéos publiées en sortent (≈ 3 à 4 Mio par short).
+
+## À la revue du dimanche 13 décembre : le premier relevé du dimanche importé
+
+La première revue de 20:23 avec le dépôt stats (ci-dessus, « Le relevé du dimanche ») : le relevé du jour est-il là
+(TikTok, YouTube, Meta), combien d'entrées l'import a rangées par plateforme et lesquelles il a laissées de côté ; sur la
+page, TikTok sous chaque vidéo (« relevé du … ») et la ligne « Portée des reels Facebook » des données manquantes remplie.
+Puis les colonnes que le propriétaire ajoute à l'extraction : `viewed_pct` (YouTube), `hook_3s_pct` et `drop_at_s`
+(TikTok), `quality` (Meta), la légende exacte des vidéos TikTok ; celles qui manquent encore, le dire dans le ticket.
 
 ## Les heures 10:00 et 16:00 (depuis le 3 décembre)
 

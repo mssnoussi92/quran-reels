@@ -181,7 +181,8 @@ src/quran_reels/
   insights/        statistiques de la Page (docs/insights.md) : collect.py (`quran-reels insights
                    collect` : abonnés, publications des 35 jours, relevés à 48 h / 7 j / 28 j,
                    arrêt à 75 % du budget Meta → `insights.json` sur `state` ; `insights add` :
-                   chiffres des captures YouTube/TikTok), classify.py (créneau, Word of the day,
+                   chiffres des captures YouTube/TikTok), stats_import.py (`insights import-stats` :
+                   le relevé du dimanche du dépôt stats → `manual`), classify.py (créneau, Word of the day,
                    vidéo thématique reconnue par son titre), metrics.py (chiffres Meta → vues,
                    accroche à 3 s, durée regardée, partages…), themes.py (publication-*.md et
                    calendar.md de quran-themes-demo, lus en ligne), youtube.py (`quran-reels insights
@@ -498,9 +499,10 @@ proposer un fond), `propose-series` (proposer une série, validée en PR), `week
 (la revue, le dimanche : statistiques, deux calendriers, stock des thèmes, les points notés pour elle dans
 docs/insights.md, 1 à 3 propositions ; ne change rien seule ; **quand le propriétaire dit « on commence la
 revue », « on fait le point » ou autre chose de ce genre, dans n'importe quelle session** : maintenant avec lui,
-ou dimanche par la revue automatique de 09:23, demandé par une question à choix si ce n'est pas clair ; sa demande
-du 2026-11-17), `record-stats` (les captures de statistiques, TikTok surtout, envoyées dans n'importe quelle
-session : reconnaître la vidéo, lire, montrer, demander, enregistrer, vérifier).
+ou dimanche par la revue automatique de **20:23** (09:23 jusqu'au 2026-12-06), demandé par une question à choix si ce
+n'est pas clair ; sa demande du 2026-11-17), `record-stats` (**en secours** depuis le 2026-12-06 : une capture de
+statistiques envoyée quand même, dans n'importe quelle session : reconnaître la vidéo, lire, montrer, demander,
+enregistrer, vérifier).
 
 ## Secrets (jamais dans le code ni dans la conversation)
 
@@ -537,8 +539,14 @@ suivre) à moins de 14 jours de l'échéance, soit à partir du 2027-01-30.
   par vidéo comme sur Facebook et Instagram (relevés 48 h / 7 j / 28 j **comptés sur les jours de
   YouTube Analytics**, donc aussi pour les vidéos plus anciennes ; rangée avec son reel ou sa vidéo
   thématique ; 93:1-11, publiée à la main, est `hand:93:1-11`), abonnés de la chaîne ; mise en place : docs/plateformes.md, « Statistiques YouTube ») ;
-  TikTok : captures envoyées par le propriétaire **dans n'importe quelle session**, enregistrées
-  après son accord par le skill `record-stats` (`insights.yml`, entrée `manual`).
+  **TikTok et ce que l'API ne donne pas : le relevé du dimanche du dépôt privé `mssnoussi92/quran-words-daily-stats`**
+  (décision du propriétaire, 2026-12-06 : il remplace les captures TikTok et l'export de YouTube Studio, et la revue le
+  lit avec `insights.json`) : relevé l'après-midi dans le Chrome du propriétaire (TikTok Studio, YouTube Studio, Meta
+  Business Suite ; skill `weekly-stats` de ce dépôt, qu'il fait évoluer lui-même), **importé par la revue de 20:23** dans
+  la page (`quran-reels insights import-stats` → `insights.yml`, entrée `manual`, sans demander) : chaque vidéo TikTok,
+  impressions et taux de clics YouTube, « Spectateurs » des reels Facebook comme portée (son choix). L'API fait foi pour
+  Facebook, Instagram et YouTube ; **les pistes de contenu sont dans la revue seulement**, le rapport du dépôt stats
+  donne les faits (son choix). Une capture envoyée quand même s'enregistre par le skill `record-stats` (en secours).
   **Vues engagées et part de la recherche YouTube** lues chaque nuit (choix du propriétaire, 2026-11-21 :
   `engaged`, `search_pct` ; les vues d'un Short comptent ses boucles) : montrées, la comparaison reste sur les vues.
 - **Tableau de bord** en tête de la page « Statistiques » (choix du propriétaire, 2026-11-21, maquette validée) :
@@ -546,7 +554,8 @@ suivre) à moins de 14 jours de l'échéance, soit à partir du 2027-01-30.
   courte), avant / après chaque essai (`trials` de `config/insights.yaml`), YouTube en détail (`youtube-detail.json`
   chaque nuit), rétention Facebook, TikTok, données manquantes (`missing`) ; `catalog/dataset.json`, une ligne par
   vidéo et par plateforme, pour les audits de toute session (docs/insights.md, « Le tableau de bord »). Une session
-  qui fait partir un changement l'ajoute à `trials` ; les exports de YouTube Studio s'importent par
+  qui fait partir un changement l'ajoute à `trials` ; le relevé du dimanche s'importe par
+  `quran-reels insights import-stats` (skill `weekly-review`), un export de YouTube Studio envoyé quand même par
   `quran-reels insights import-youtube` (skill `record-stats`).
 - Le calendrier du catalogue montre aussi les vidéos thématiques (calendar.md de
   quran-themes-demo, tel qu'écrit) : un seul calendrier pour la Page ; à partir du 2026-11-19
