@@ -371,6 +371,12 @@ pages de 99:1-8, 98:6-8 et 97:1-5) : 3,5, 2,7 et 3,0 s regardées en moyenne con
 1,9 % comme avant : pas de différence (n = 3).
 **Son choix** : garder la question jusqu'à la revue du 6 décembre (la semaine entière, avec les captures TikTok), puis
 décider.
+**Jugée à la revue du 6 décembre : aucun gain** (médianes à 48 h, page « Statistiques ») : Facebook 248 vues (n = 11)
+contre 269 avant (n = 14), temps regardé 5,9 s des deux côtés ; Instagram 0 partage avant comme après (n = 13 et 10) ;
+YouTube, sans la question, ne dit rien d'elle (sa baisse vient des envois par le run, le 22 novembre) ; TikTok n'a plus de
+reels depuis le 29. **Choix du propriétaire** (question à choix : « La retirer le 20 ») : plus de question à partir du
+retour des reels du matin, le dimanche 20 décembre (`video.hook.until` : 2026-12-19, project.yaml) ; Al-Kahf des
+vendredis 11 et 18 la garde encore (son mot : « le 20 »).
 
 **La légende TikTok tout en arabe (24 au 30 novembre), revue du 2026-11-29** : les pays ne changent pas. Aucun pays arabe
 dans les dix premiers des trois reels de la semaine : 99:1-8 Royaume-Uni 26,3 %, Pays-Bas 14,1 %, Allemagne 10,3 % ; 98:6-8
@@ -452,7 +458,24 @@ caractères : 198,5 vues contre 222,5 (n = 4 et 10), pas de différence (l'heure
 - **Vidéos thématiques à 13:00** (depuis le 27) : sur YouTube, 381 vues en 38 h et 512 en 14 h, contre 371 à 48 h en médiane
   avant (n = 9) ; trop tôt (n = 2).
 
-## À la revue du dimanche 6 décembre : la question du mot, Instagram, l'ouverture
+## Revue du dimanche 6 décembre (faite) : la question du mot, Instagram, l'ouverture
+
+**Décidé le 6 décembre** (revue faite avec le propriétaire, ticket « 📊 Revue de la semaine du 6 décembre ») :
+
+- **La question du mot** : retirée au retour des reels le 20 décembre (ci-dessus, « La question du mot »).
+- **Instagram** : la release `reels` (`video_url`) a réglé les échecs d'envoi (le reel du matin publié chaque jour depuis le
+  27 novembre), pas la diffusion : 5 reels du matin sur 9 depuis le 27 sous 10 vues (13 sur 29 sur le mois, d'après le
+  relevé du dimanche), contre 1 sur 10 l'après-midi et le soir. C'est tout ou rien (≈ 125 vues ou ≈ 5) ; ni le récitateur,
+  ni le fond, ni la durée ne l'expliquent dans les données. **Son choix** : il regarde l'appli Instagram (Paramètres →
+  Statut du compte, puis les statistiques de 94:1-8 du 2 décembre et de 92:12-21 du 5) ; ce qu'il y voit se lit à la revue
+  du 20.
+- **YouTube** : les reels mis en ligne par le run, 622 vues (n = 11) contre 953 à la main (n = 17) ; heure, langue et
+  sous-titres ont changé le même jour. 10:00 depuis le 3 : trop tôt. Les reels du du'a de 18:00 (à partir du 7) le
+  diront à la revue du 20.
+- **L'ouverture des 3 shorts** : au calendrier (`trials`, « Écran du mot avant 3 shorts thématiques », à partir du
+  12 décembre) ; un autre contexte que les reels (les vidéos thématiques perdent 60 % à 3 s sur Facebook), il reste.
+
+Ce qui était à regarder :
 
 - **La question du mot** : la semaine entière (Facebook, Instagram, YouTube témoin) et les captures TikTok de la semaine
   de la légende tout en arabe (« Contenu », « Spectateurs → Emplacements » de 2 ou 3 reels) ; décider avec le propriétaire
@@ -461,7 +484,14 @@ caractères : 198,5 vues contre 222,5 (n = 4 et 10), pas de différence (l'heure
 - **YouTube** : les Shorts mis en ligne par le run, avant / après, avec une semaine de plus.
 - **L'essai d'ouverture** : où en est la proposition des 3 shorts (quran-themes-demo).
 
-## À la revue du dimanche 6 décembre : les bordures
+## Revue du dimanche 6 décembre (faite) : les bordures
+
+**Jugé le 6 décembre** : Facebook 218 vues à 48 h pour les trois shorts de la caverne (n = 3) contre 211 pour les shorts
+thématiques d'avant (n = 10) : pas de différence ; l'avis « Qualité du contenu » ne s'affiche que dans les applis (relevé du
+dimanche), pas sur le web. **Choix du propriétaire** (question à choix : « En rester là ») : pas de refonte du stock ; les
+séries nouvelles (bonshommes, sketches) sont dessinées plein cadre.
+
+Ce qui était à regarder :
 
 Facebook a noté « Qualité du contenu : vidéo avec bordures » sur deux vidéos (captures du propriétaire à la revue du
 2026-11-22) et « légendes de qualité » sur une autre (la bande-annonce, 408 caractères). Mesuré par la session le même soir :
@@ -479,7 +509,15 @@ bande-annonce est une carte au milieu d'un fond uni. Les trois derniers reels r�
   l'heure changée le 27 novembre (13:00) : un écart net est une piste, pas une règle.
 - **La question à poser au propriétaire** (choix) : refaire le reste du stock sans la bande, ou en rester là.
 
-## À la revue du dimanche 6 décembre : une Page ou deux
+## Revue du dimanche 6 décembre (faite) : une Page ou deux
+
+**Close le 6 décembre, par sa règle** : aucune des trois conditions n'est vraie. (1) Sur YouTube, les shorts thématiques
+font 530 vues à 48 h (n = 3, depuis le 27 novembre) contre 622 pour un reel (n = 11) : pas sous le tiers. (2) La baisse des
+reels sur YouTube part du 22 novembre, le jour des envois par le run, pas du 12 (les reels du 14 au 21 : 999 vues en
+médiane). (3) Le public de la chaîne est arabe (Algérie 19,6 %, Irak 14,5 %, Égypte 11,8 %, Syrie 11,8 %). **Une seule
+Page** ; la question ne revient que si les chiffres changent.
+
+Ce qui était à regarder :
 
 Question du propriétaire (2026-11-18) : créer de nouveaux comptes pour les vidéos thématiques et ne garder que les reels
 récités sur Quran Words Daily ? **Sa décision, le même jour (question à choix) : une seule Page pour l'instant, la
@@ -517,7 +555,17 @@ n'est pas proposée : sur Instagram et TikTok un short thématique fait autant q
 **Pour Meta, la réponse est venue avant cette revue** : la page test « معاك 5 ثواني » (ci-dessous) fait les mêmes chiffres que
 la Page, et le propriétaire a choisi une seule Page le 2026-11-29. Le 6 décembre, il reste la règle YouTube ci-dessus.
 
-## À la revue du dimanche 6 décembre : la chaîne TikTok, son pilote et la suite
+## Revue du dimanche 6 décembre (faite) : la chaîne TikTok, son pilote et la suite
+
+**Jugé le 6 décembre, relevé du jour** : les 7 vidéos de la chaîne (30 novembre au 6 décembre) font 4,2 s regardées en
+médiane contre 3,1 s pour celles de la Page passées sur TikTok : **+37 %, pas le double** du critère ; 18 % encore là à 3 s
+contre 12 % (récitations) et 14 % (histoires) ; 633 vues en médiane, comme la Page ; 28 abonnés, dont 26 sur « The heart ».
+D'après la règle écrite d'avance, la langue n'était pas le problème principal : c'est la première seconde (43 % encore là à
+0:01, tous formats). **Choix du propriétaire** (question à choix : « Rien de neuf, juger le 20 ») : plus de vidéo en
+anglais produite après le 14 ; les six accroches en anglais (9 au 14 décembre, une autre forme : le bonhomme) se jugent à la
+revue du 20 ; le du'a de 18:00 continue en brouillon.
+
+Ce qui était à regarder :
 
 La chaîne TikTok à part (quran-themes-demo, `docs/tiktok.md`) envoie un brouillon chaque jour à 11:00 depuis le
 30 novembre (`config/themes-tiktok.yaml`, `themes-tiktok.json` sur `state`) ; le propriétaire publie depuis l'application.
@@ -585,6 +633,18 @@ La première revue de 20:23 avec le dépôt stats (ci-dessus, « Le relevé du d
 page, TikTok sous chaque vidéo (« relevé du … ») et la ligne « Portée des reels Facebook » des données manquantes remplie.
 Puis les colonnes que le propriétaire ajoute à l'extraction : `viewed_pct` (YouTube), `hook_3s_pct` et `drop_at_s`
 (TikTok), `quality` (Meta), la légende exacte des vidéos TikTok ; celles qui manquent encore, le dire dans le ticket.
+
+## À la revue du dimanche 20 décembre : TikTok, Instagram, YouTube
+
+- **TikTok** : les six accroches en anglais (« Short 10 » à « 15 », 9 au 14 décembre) contre les sept premières vidéos de la
+  chaîne, à âge égal (`tools/compare_snapshots.py`) : temps regardé, part encore là à 3 s, abonnés. Une forme nouvelle
+  double-t-elle le temps regardé ? Puis la question (choix) : reprendre la production en anglais (laquelle, combien par
+  semaine) ou laisser la chaîne au du'a de 18:00.
+- **Instagram** : ce que le propriétaire a vu dans l'appli (statut du compte, les deux reels à moins de 10 vues), et le
+  compte des reels sous 10 vues de la semaine (les du'a de 18:00).
+- **YouTube** : les reels du du'a à 18:00 (à partir du 7) contre ceux du matin à 07:30 par le run (622 vues) et à la main
+  (953) : l'heure compte-t-elle ?
+- **Le retour des reels du matin, sans la question du mot** (le 20) : `trials`, à juger à la revue du 3 janvier.
 
 ## Les heures 10:00 et 16:00 (depuis le 3 décembre)
 

@@ -178,6 +178,14 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       sur YouTube : deux vidéos par accroche donnent une piste, pas une preuve ; et les abonnés de la semaine"
     platforms: [youtube, facebook, instagram]
     kinds: [Reels, Shorts thématiques]
+  - what: "Reels du matin sans la question du mot"
+    since: 2026-12-20
+    where: "les reels du matin à leur retour, le 20 décembre : Facebook, Instagram (choix du propriétaire à la revue du
+      2026-12-06, « La retirer le 20 » : aucun gain mesuré avec elle)"
+    judge: "les vues à 48 h et le début de la courbe, avant / après, à la revue du 3 janvier ; deux semaines sans reel du
+      matin entre les deux (7 au 19 décembre)"
+    platforms: [facebook, instagram]
+    kinds: [Reels]
   - what: "Une deuxième semaine sans reel : les cinq sketches de « فيه ناس كده » à 10:00"
     since: 2026-12-14
     days: 7

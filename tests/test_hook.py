@@ -105,6 +105,22 @@ def test_no_question_before_its_first_day():
     assert not hook_slot(cfg, "morning", date(2026, 11, 23))
 
 
+def test_no_question_after_its_last_day():
+    # The owner's choice at the review of 2026-12-06: no gain measured, none from the 20th.
+    cfg = cfg_with({"hook": {**HOOK, "from": "2026-11-24", "until": "2026-12-19"}})
+    assert hook_slot(cfg, "morning", date(2026, 12, 18)) and hook_slot(cfg, "morning", date(2026, 12, 19))
+    assert not hook_slot(cfg, "morning", date(2026, 12, 20))
+    assert not hook_slot(cfg, "morning", date(2027, 1, 4))
+
+
+def test_the_project_ends_the_question_on_the_19th():
+    from quran_reels import config
+
+    cfg = config.load()
+    assert hook_slot(cfg, "morning", date(2026, 12, 18))
+    assert not hook_slot(cfg, "morning", date(2026, 12, 20))
+
+
 def test_the_voice_files_are_in_the_repository():
     from quran_reels import config
 
