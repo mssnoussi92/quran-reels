@@ -142,12 +142,15 @@ def _hook_conf(cfg: Config | None) -> dict:
 
 def hook_slot(cfg: Config | None, slot: str, day: date | None = None) -> bool:
     """Does a reel of this slot of the daily run, on `day`, open on the question of video.hook?
-    Not before its `from` day (the owner's « dès mardi »: 2026-11-24)."""
+    Not before its `from` day (the owner's « dès mardi »: 2026-11-24), nor after its `until` day
+    (the last one with it; the owner's choice at the review of 2026-12-06: none from the 20th)."""
     conf = _hook_conf(cfg)
     if not conf or slot not in (conf.get("slots") or []):
         return False
-    start = _day(conf.get("from"))
-    return start is None or day is None or day >= start
+    start, end = _day(conf.get("from")), _day(conf.get("until"))
+    if day is None:
+        return True
+    return (start is None or day >= start) and (end is None or day <= end)
 
 
 def hook_for(cfg: Config, passage: Passage, day: date) -> dict | None:
