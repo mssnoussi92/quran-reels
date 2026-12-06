@@ -211,9 +211,9 @@ video:
   # the theme videos. Absent: no question. `until`: the last day with it.
   hook:
     from: "2026-11-24"                # the first reel with it (the owner's « dès mardi », 2026-11-23)
-    until: "2026-12-19"               # the last day with it: the owner's choice at the review of 2026-12-06
-                                      # (« La retirer le 20 » : Facebook 248 views at 48 h against 269 before,
-                                      # the same watch time, 0 share on Instagram before and after)
+    until: "2026-12-06"               # the last day with it: the owner's choice after the review of 2026-12-06
+                                      # (« Enlève la question », Al-Kahf of the 11th and 18th too: Facebook 248
+                                      # views at 48 h against 269 before, the same watch time, 0 share on Instagram)
     slots: [morning]
     max_words: 2
     question: "تعرف معناها؟"
