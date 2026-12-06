@@ -533,6 +533,9 @@ La chaîne TikTok à part (quran-themes-demo, `docs/tiktok.md`) envoie un brouil
   part. La voix gratuite permet 3 à 5 vidéos de la chaîne par semaine au plus.
 - **Choix du propriétaire, 2026-12-06** (question à choix : « La revue de ce soir ») : la suite à partir du 15 se décide à
   cette revue.
+- **Le même compte reçoit aussi, à partir du lundi 7, le reel du du'a de 18:00 en brouillon** (son choix du même soir,
+  « Avec TikTok aussi », contre l'avis de la session : TikTok avait quitté les récitations le 29 novembre) : le pilote se
+  juge sur les vidéos en anglais seules, les récitations à part (`trials`, « Un reel du du'a chaque soir à 18:00 »).
 - **La question à lui poser** (choix), avec les chiffres à âge égal : continuer (quelles vidéos en anglais, combien par
   semaine), changer la forme au vu du critère, ou rien après le 14 jusqu'à ce que les chiffres tranchent.
 

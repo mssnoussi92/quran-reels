@@ -196,6 +196,9 @@ class Slot:
     # Owner's choices, 2026-11-13: one reel a day from the 14th, the morning one, and the theme
     # series on Sunday evenings only. Empty: every day.
     days: tuple[Period, ...] = ()
+    # Platforms this slot publishes to on top of project.yaml's (`also` of the slot): the evening
+    # du'a goes to TikTok as a draft, the mornings do not (owner's choice, 2026-12-06).
+    also: tuple[str, ...] = ()
 
     def on(self, day: date) -> bool:
         """Does this slot publish on that day? Outside its days it is not due, not shown,
@@ -307,6 +310,21 @@ def _periods(raw: Any, where: str) -> tuple[Period, ...]:
     return tuple(out)
 
 
+ALSO = ("facebook", "instagram", "tiktok")     # YouTube has its own settings (upload)
+
+
+def _also(raw: Any, here: str) -> tuple[str, ...]:
+    """A slot's `also: [tiktok]`: platforms it publishes to even when project.yaml leaves them
+    out (`platforms.<name>.enabled: false`)."""
+    if not raw:
+        return ()
+    names = [raw] if isinstance(raw, str) else list(raw)
+    wrong = [str(n) for n in names if n not in ALSO]
+    if wrong:
+        raise SystemExit(f"{here}: {', '.join(wrong)}? ({', '.join(ALSO)})")
+    return tuple(dict.fromkeys(str(n) for n in names))
+
+
 def _pause(raw: Any) -> Pause | None:
     """schedule.yaml `pause: {from: 2026-11-13, until: …}`; until empty: no end yet."""
     if not raw:
@@ -330,7 +348,8 @@ def load_schedule(cfg: Config, series: dict[str, Series] | None = None) -> Sched
     queues = {str(q): [str(s) for s in v] for q, v in (raw.get("queues") or {}).items()}
     slots = [Slot(str(name), _time(s.get("time"), f"schedule.yaml, slot {name}"),
                   str(s.get("queue")),
-                  _periods(s.get("days"), f"config/schedule.yaml, slot {name}, days"))
+                  _periods(s.get("days"), f"config/schedule.yaml, slot {name}, days"),
+                  _also(s.get("also"), f"config/schedule.yaml, slot {name}, also"))
              for name, s in (raw.get("slots") or {}).items()]
     fridays = dict(raw.get("fridays") or {})       # {queue: q} for every slot, {slot: q} each
     friday_queue = fridays.pop("queue", None)

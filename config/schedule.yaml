@@ -41,15 +41,23 @@ slots:
       - from: 2026-11-16   # then Sunday evenings only: the theme series go on (from 2026-11-14;
         until: 2026-12-06  # 2026-11-15 evening called off by the owner on the 14th: first 22nd)
         weekdays: [sunday]
-      - from: 2026-12-14   # not on Sunday 13 December: the week without reels (owner, 2026-12-02)
-        weekdays: [sunday]
+      # Every evening from Monday 7 December (owner's choices, 2026-12-06: « ajouter un créneau à
+      # 18h partout en publiant des récitations du du'a, même pour TikTok », then « Dès demain,
+      # lundi 7 », « Avec TikTok aussi », « Le du'a » on Friday too): the du'a series where Sunday
+      # left it (2:186 was 1/38), then the queue goes on (rizq, sabr, tawba). The week without
+      # reels of 2 December now holds for the mornings only. Before: Sunday 13 December left out.
+      - from: 2026-12-07
+    # A TikTok draft too, this slot only (project.yaml keeps TikTok off for the mornings): against
+    # the session's advice, TikTok left the reels on 2026-11-29 (shown to Europe, 2-4 s watched)
+    # and the account is the English channel's (quran-themes-demo, docs/tiktok.md).
+    also: [tiktok]
 
 fridays:                   # on Fridays the slots read Surah Al-Kahf (owner's choice, 2026-11-05)
   morning: kahf            # from 2026-11-20 the morning goes on with the surah, one passage a
                            # Friday, where the evening left it (owner, 2026-11-13; before: 18:1-10
                            # every Friday morning, queue kahf-first-ten, no longer used)
-  evening: kahf            # the surah from 18:11, one passage a Friday (no Friday evening reel
-                           # after 2026-11-13: the evening slot is on Sundays only)
+  # The evening read the surah from 18:11 too, until 2026-11-13. Since 2026-12-07 it reads the du'a
+  # on Fridays like every evening (owner's choice, 2026-12-06): Al-Kahf keeps the morning.
 
 queues:                    # the series of each queue, played one after the other
   reading: [juz-amma, mushaf]

@@ -1185,3 +1185,29 @@ def test_state_refuses_a_folder(tmp_path):
     # calendar then showed every queue from its start (114:1-6 again, 2026-12-06).
     with pytest.raises(ValueError, match="published.json"):
         State.load(tmp_path)
+
+
+def test_a_slot_adds_its_own_platforms(world, monkeypatch):
+    # Owner's choice, 2026-12-06: the evening du'a also goes to TikTok as a draft, the mornings not.
+    calls, _, path = world
+    s = schedule()
+    s.slots = [s.slots[0], Slot("evening", time(19, 30), "themes", also=("tiktok",))]
+    monkeypatch.setattr(daily, "load_schedule", lambda cfg, series: s)
+    daily.run(None, path, now=paris(2026, 11, 5, 7, 20))
+    daily.run(None, path, now=paris(2026, 11, 5, 19, 20))
+    assert calls["publish"] == [("114:1-6", ("facebook", "instagram")),
+                                ("2:255-255", ("facebook", "instagram", "tiktok"))]
+    record = State.load(path).slot(date(2026, 11, 5), "evening")
+    assert set(record["results"]) == {"facebook", "instagram", "tiktok"}
+    daily.run(None, path, now=paris(2026, 11, 6, 19, 20), dry_run=True)   # no real draft
+    daily.run(None, path, now=paris(2026, 11, 7, 19, 20), without=("tiktok",))
+    assert [c[1] for c in calls["publish"][2:]] == [("facebook", "instagram")] * 2
+
+
+def test_a_slot_names_known_platforms_only(tmp_path):
+    from quran_reels.selector.calendar import _also
+
+    assert _also(["tiktok", "tiktok"], "here") == ("tiktok",)
+    assert _also(None, "here") == ()
+    with pytest.raises(SystemExit, match="youtube"):
+        _also(["youtube"], "here")
