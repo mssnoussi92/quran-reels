@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-06",
+ "created": "2026-12-06T14:45:54+00:00",
+ "key": "theme:2026-12-06",
+ "day": "2026-12-06",
+ "time": "16:00",
+ "title": "Felt the chance slipped away? · حسّيت إن الفرصة راحت منك؟",
+ "passage": "« بس ربنا قال » 1 : حسّيت إن الفرصة راحت منك؟ (57:23)",
+ "label": "Felt the chance slipped away? · حسّيت إن الفرصة راحت منك؟",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1154496064162575/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DgnGHs5BJki/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/zQQ5YQgQmdU",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "حسّيت إن الفرصة راحت منك؟ · Felt the chance slipped away?",
+  "description": "استنى الرد أسبوعين… وفي الآخر: نعتذر. وربنا قال في سورة الحديد (57:23): اللي فاتك كان مكتوب… ومكانش في إيدك تمنعه.\n\nTwo weeks waiting for an answer, and in the end: we're sorry. In Surah Al-Hadid (57:23), as-Sa'di explains that what escaped you was written, and was never in your hands to stop.\n\nبس ربنا قال · 1 · But Allah Said · 1\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Surah Al-Hadid (57:23) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/57/23\n• Meaning after Tafsir as-Sa'di (57:23) · https://quran.com/57:23/tafsirs/ar-tafseer-al-saddi\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#لكيلا_تأسوا_على_ما_فاتكم #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_الحديد",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-bonhomme/bonhomme-short-1-fursa.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-bonhomme/bonhomme-short-1-fursa-cover.jpg",
+  "url": "https://youtube.com/shorts/zQQ5YQgQmdU"
+ },
+ "match": [
+  "theme:bonhomme/short-1"
+ ],
+ "notes": []
+}
