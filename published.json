@@ -41,7 +41,8 @@
     "munjiyat/11:56-56",
     "munjiyat/29:60-60",
     "munjiyat/35:2-2",
-    "munjiyat/29:61-61"
+    "munjiyat/29:61-61",
+    "dua/2:186-186"
    ]
   },
   "kahf-first-ten": {
@@ -1379,6 +1380,41 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/091_001-015.mp4"
+   }
+  },
+  "2026-12-06/evening": {
+   "queue": "themes",
+   "item": "dua/2:186-186",
+   "passage": "2:186-186",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1545748780730020",
+     "url": "https://www.facebook.com/reel/1545748780730020/",
+     "error": null,
+     "at": "2026-12-06T16:52:21+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18031457096877846",
+     "url": "https://www.instagram.com/reel/DgnUtIshyf3/",
+     "error": null,
+     "at": "2026-12-06T16:52:21+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "8sv9iqfsJlU",
+     "url": "https://youtube.com/shorts/8sv9iqfsJlU",
+     "error": null,
+     "at": "2026-12-06T16:55:22+00:00"
+    }
+   },
+   "reciter": "budair",
+   "background": "sea",
+   "seconds": 32.0,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/002_186-186.mp4"
    }
   }
  },
