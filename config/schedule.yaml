@@ -31,7 +31,14 @@ slots:
       # shorts of the hook pilot go out at 10:00 instead (config/themes-matin.yaml). The queues wait.
       - from: 2026-12-11   # Friday: Al-Kahf
         until: 2026-12-11
-      - from: 2026-12-14   # the reels are back
+      # The week of the 14th the same (owner's choices, 2026-12-06: « on continue comme ça la semaine du 14
+      # aussi sans récitation du matin et on publie les sketch validés », « Les 5 sketch pour le moment et on
+      # crée 2 autres avant samedi », « Partout, revu le 13 »): the five sketches of « فيه ناس كده » at 10:00
+      # on 14-17 and 19 December (config/themes-matin.yaml); Al-Kahf keeps Friday 18. Sunday 20: the reel,
+      # unless a new episode is validated in time (then its line in calendar-matin.md, and the 20th off here).
+      - from: 2026-12-18   # Friday: Al-Kahf
+        until: 2026-12-18
+      - from: 2026-12-20   # the reels are back
   evening:
     time: "18:00"          # owner's request, 2026-11-19 (with the theme videos, like the test page);
                            # before: 19:30, after work, the busiest hours on Reels; 20:00 in Mecca

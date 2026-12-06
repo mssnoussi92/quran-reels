@@ -4,7 +4,9 @@
 # stickman and once in another style) at 10:00 Paris (07:30 until his choice of the same evening: « changer les heures
 # pour 10h et 16h »), in the place of the morning reel, on Monday 7 to Thursday 10,
 # Saturday 12 and Sunday 13 December (his choices the same day: every platform, Al-Kahf keeps its Friday 11; the reels
-# are off those days in config/schedule.yaml). The Page's theme video (16:00 from 2026-12-03) goes on as written in calendar.md: its
+# are off those days in config/schedule.yaml). Then the week of the 14th the same (his choices of 2026-12-06): the
+# five sketches of « فيه ناس كده » (publication-nas.md, page-nas) on Monday 14 to Thursday 17 and Saturday 19,
+# Al-Kahf on Friday 18. The Page's theme video (16:00 from 2026-12-03) goes on as written in calendar.md: its
 # own calendar, one video a day per platform, so the morning has its calendar too.
 #
 # Started by the scheduler session at 09:43 Paris on those days, after daily.yml (which has nothing due), with the
@@ -12,7 +14,8 @@
 # then YouTube on the clear check, as the Page's theme video.
 #
 # What and when: docs/retention/calendar-matin.md of quran-themes-demo, as written; the texts: its
-# publication-accroches.md and publication-nabi.md; the files: its public pre-releases page-accroches and page-nabi.
+# publication-accroches.md, publication-nabi.md and publication-nas.md; the files: its public pre-releases
+# page-accroches, page-nabi and page-nas.
 # State: themes-matin.json on the branch `state`.
 
 enabled: true
