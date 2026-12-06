@@ -221,6 +221,15 @@ def main(argv: list[str] | None = None) -> int:
     ii.add_argument("--csv", help="the per-video table alone")
     ii.add_argument("--state", default="state", help="checkout of the state branch")
     ii.add_argument("--seen", help="YYYY-MM-DD, the day of the export (default: today)")
+    ist = ins_sub.add_parser("import-stats",
+                             help="the Sunday reading of the stats repository (TikTok, YouTube "
+                                  "Studio, Business Suite) → the JSON line for insights.yml's "
+                                  "`manual` (docs/insights.md)")
+    ist.add_argument("--stats", required=True, help="checkout of quran-words-daily-stats")
+    ist.add_argument("--state", default="state", help="checkout of the state branch")
+    ist.add_argument("--days", type=int, default=35,
+                     help="only the videos published in the last N days of each reading")
+    ist.add_argument("--date", help="YYYY-MM-DD, that day's reading (default: the newest)")
     ia = ins_sub.add_parser("add", help="numbers read on a screenshot (YouTube, TikTok)")
     ia.add_argument("--state", default="state", help="checkout of the state branch")
     ia.add_argument("--json", required=True,
@@ -753,6 +762,22 @@ def main(argv: list[str] | None = None) -> int:
             return youtube_import.main(Path(args.zip) if args.zip else None,
                                        Path(args.csv) if args.csv else None,
                                        Path(args.state), args.seen)
+        if args.insights_command == "import-stats":
+            import os
+            from datetime import datetime
+
+            from quran_reels.insights import stats_import
+            from quran_reels.insights import themes as themes_mod
+
+            try:      # the theme videos, known by their title; without them, nothing is sent
+                index, _ = themes_mod.load_github(insights.settings(cfg)["themes"],
+                                                  datetime.now(insights.PARIS).date(),
+                                                  os.environ.get("GITHUB_TOKEN"))
+            except Exception as e:     # noqa: BLE001
+                raise SystemExit(f"insights import-stats: quran-themes-demo not read "
+                                 f"({type(e).__name__}): run it again") from None
+            return stats_import.main(Path(args.stats), Path(args.state), index, args.days,
+                                     args.date)
         state = Path(args.state)
         if args.insights_command == "collect":
             if not state.is_dir():

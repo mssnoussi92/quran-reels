@@ -207,21 +207,27 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       sur YouTube ; le sujet change aussi : une piste, pas une preuve) ; le film contre les films du lundi d'avant"
 
 missing:                   # « Données manquantes »: what the page lacks and how it comes; `look`
-                           # finds the last manual entry that brought it (none: not done yet)
+                           # finds the last manual entry that brought it (none: not done yet).
+                           # Since 2026-12-06 (owner's decision): the Sunday reading of the stats
+                           # repository, imported by the weekly review (`insights import-stats`)
   - what: Impressions et taux de clics des miniatures (YouTube)
-    how: export « Contenu » de YouTube Studio (le zip), envoyé dans n'importe quelle session
+    how: relevé du dimanche (dépôt stats, YouTube Studio), importé par la revue
     often: une fois par semaine
     look: {platform: youtube, metric: ctr}
   - what: « Ont choisi de regarder » contre « balayées » (Shorts YouTube)
-    how: le même export, avec cette colonne ajoutée dans le mode avancé de Studio
+    how: relevé du dimanche, colonne viewed_pct (à ajouter à l'extraction du dépôt stats)
     often: une fois par semaine
     look: {platform: youtube, metric: viewed_pct}
-  - what: TikTok (vues, durée moyenne, vues complètes, abonnés)
-    how: captures de TikTok Studio, la liste « Contenu » et deux ou trois vidéos
+  - what: TikTok (vues, durée moyenne, vues complètes, abonnés, spectateurs)
+    how: relevé du dimanche (dépôt stats, TikTok Studio) ; une capture du propriétaire en secours
     often: une fois par semaine
     look: {platform: tiktok}
-  - what: Portée des reels Facebook
-    how: export « Contenu » de Meta Business Suite (l'API la refuse pour les reels)
+  - what: Accroche TikTok par vidéo (% encore là à 0:03)
+    how: relevé du dimanche, colonne hook_3s_pct (à ajouter à l'extraction du dépôt stats)
+    often: une fois par semaine
+    look: {platform: tiktok, metric: hook}
+  - what: Portée des reels Facebook (« Spectateurs » de Business Suite)
+    how: relevé du dimanche (dépôt stats) ; l'API la refuse pour les reels
     often: une fois par semaine
     look: {platform: facebook, metric: reach}
   - what: Âge, sexe et pays des abonnés Facebook et Instagram

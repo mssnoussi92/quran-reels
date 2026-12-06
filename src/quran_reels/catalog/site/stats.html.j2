@@ -18,7 +18,7 @@
 
   <h1>Statistiques</h1>
   <p class="lead">Facebook, Instagram et YouTube, lus chaque nuit par le workflow <code>insights</code> (lecture seule) ;
-    TikTok, recopié des captures du dimanche. Les reels, le Word of the day et les vidéos thématiques de la même Page.</p>
+    TikTok, et ce que l'API ne donne pas (impressions YouTube, portée des reels Facebook), du relevé du dimanche (TikTok Studio, YouTube Studio, Business Suite). Les reels, le Word of the day et les vidéos thématiques de la même Page.</p>
 
   {% if s.empty %}
   <p class="notice">Pas encore de statistiques : le premier relevé se fait la nuit qui suit la mise en service
@@ -31,7 +31,7 @@
   {% if s.errors %}<p class="notice">{{ s.errors }} lecture{{ 's' if s.errors > 1 }} en erreur au dernier relevé (journal du workflow).</p>{% endif %}
 
   <nav class="tabs" aria-label="Sections">
-    <a href="#overview">Vue d'ensemble</a><a href="#works">Ce qui marche</a><a href="#audits">Audits</a><a href="#youtube">YouTube</a><a href="#facebook">Facebook</a><a href="#tiktok">TikTok</a><a href="#trials">Essais</a><a href="#missing">Manquant</a><a href="#sessions">Pour les sessions</a><a href="#videos">Chaque vidéo</a>{% if s.manual %}<a href="#captures">Captures</a>{% endif %}
+    <a href="#overview">Vue d'ensemble</a><a href="#works">Ce qui marche</a><a href="#audits">Audits</a><a href="#youtube">YouTube</a><a href="#facebook">Facebook</a><a href="#tiktok">TikTok</a><a href="#trials">Essais</a><a href="#missing">Manquant</a><a href="#sessions">Pour les sessions</a><a href="#videos">Chaque vidéo</a>{% if s.manual %}<a href="#captures">Hors Page</a>{% endif %}
   </nav>
   {% set dash = s.dash %}
 
@@ -50,7 +50,7 @@
     </div>
     <h3>Abonnés, jour par jour</h3>
     <div class="card figure">{{ g.followers }}</div>
-    <p class="muted small">TikTok n'a pas de courbe : ses abonnés viennent des captures du propriétaire.</p>
+    <p class="muted small">TikTok n'a pas de courbe : ses abonnés viennent du relevé du dimanche.</p>
   </section>
 
   <section id="works">
@@ -183,13 +183,13 @@
   <section id="tiktok">
     <h2>TikTok</h2>
     {% if dash.tiktok %}
-    <p class="muted small">Recopié des captures du propriétaire (la dernière de chaque vidéo, à l'âge qu'elle avait ce jour-là).</p>
+    <p class="muted small">Du relevé du dimanche de TikTok Studio (une capture du propriétaire en secours) : le dernier de chaque vidéo, à l'âge qu'elle avait ce jour-là.</p>
     <div class="scroll"><table class="stats-table">
-      <thead><tr><th>Vidéo</th><th>vues</th><th>durée moy.</th><th>en entier</th><th>capture</th></tr></thead>
+      <thead><tr><th>Vidéo</th><th>vues</th><th>durée moy.</th><th>en entier</th><th>relevé</th></tr></thead>
       <tbody>{% for t in dash.tiktok %}<tr><td><bdi>{{ t.label }}</bdi><span class="sub">{{ t.kind }}</span></td><td>{{ t.m.views|number }}</td><td>{{ t.m.avg_watch|number(' s') }}</td><td>{{ t.m.finished|number(' %') }}</td><td>{{ t.seen }}</td></tr>{% endfor %}</tbody>
     </table></div>
     {% else %}
-    <p class="muted">Pas encore de capture TikTok : envoyez-les dans n'importe quelle session (une fois par semaine suffit).</p>
+    <p class="muted">Pas encore de relevé TikTok : il vient du relevé du dimanche, importé par la revue de la semaine.</p>
     {% endif %}
   </section>
 
@@ -257,7 +257,7 @@
       {% endfor %}
       {% for m in v.manual %}
       <div class="measure">
-        <p class="pf">{{ m.platform }} <span class="muted">· capture du {{ m.seen }}</span></p>
+        <p class="pf">{{ m.platform }} <span class="muted">· relevé du {{ m.seen }}</span></p>
         <p class="nums"><span><b>{{ m.m.views|number }}</b> vues</span>
           {% if m.m.hook is not none %}<span><b>{{ m.m.hook|number(' %') }}</b> passent 3 s</span>{% endif %}
           {% if m.m.avg_watch is not none %}<span><b>{{ m.m.avg_watch|number(' s') }}</b> regardées{% if m.m.watch_pct is not none %} ({{ m.m.watch_pct|number(' %') }}){% endif %}</span>{% endif %}
@@ -278,11 +278,11 @@
 
   {% if s.manual %}
   <section id="captures">
-    <h2>Captures sans vidéo reconnue</h2>
+    <h2>Relevés sans vidéo de la Page</h2>
     {% for m in s.manual %}
     <article class="card post">
       <div class="head"><h4><bdi>{{ m.video }}</bdi></h4><span class="badge out">{{ m.platform }}</span></div>
-      <p class="nums"><span><b>{{ m.m.views|number }}</b> vues</span>{% if m.m.avg_watch is not none %}<span><b>{{ m.m.avg_watch|number(' s') }}</b> regardées</span>{% endif %}<span class="muted">capture du {{ m.seen }}</span></p>
+      <p class="nums"><span><b>{{ m.m.views|number }}</b> vues</span>{% if m.m.avg_watch is not none %}<span><b>{{ m.m.avg_watch|number(' s') }}</b> regardées</span>{% endif %}<span class="muted">relevé du {{ m.seen }}</span></p>
     </article>
     {% endfor %}
   </section>
