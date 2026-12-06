@@ -471,6 +471,38 @@ n'est pas proposée : sur Instagram et TikTok un short thématique fait autant q
 **Pour Meta, la réponse est venue avant cette revue** : la page test « معاك 5 ثواني » (ci-dessous) fait les mêmes chiffres que
 la Page, et le propriétaire a choisi une seule Page le 2026-11-29. Le 6 décembre, il reste la règle YouTube ci-dessus.
 
+## À la revue du dimanche 13 décembre : placer les séries sans date
+
+Trois séries de quran-themes-demo sont validées et sans date ; son calendrier (`docs/retention/calendar.md`) est plein
+jusqu'au mardi 26 janvier, une vidéo par jour, les dimanches de janvier libres.
+
+- **« فيه ناس كده » · Some People** : cinq sketches dialogués (1:59, 1:16, 1:16, 1:16, 1:31), validés les 5 et
+  6 décembre. **Choix du propriétaire, 2026-12-06** (question à choix : « Decide at the review of 13 December ») : sa
+  date se choisit à cette revue. La session recommandait les dimanches libres à partir du 3 janvier, un sketch par
+  semaine : une série d'un genre nouveau (des voix de personnages, 40 à 55 s de sketch avant la partie sourcée) se
+  mesure mieux seule, le même jour chaque semaine.
+- **« فاهمينها غلط » · Got It Wrong** : quatre shorts, validés le 3 décembre ; date à cette revue (son choix).
+- **« الصاحب ساحب »** : trois shorts sans narration, validés le 19 novembre ; en réserve, placés à la revue (son choix).
+
+Ce qu'il faut pour décider :
+
+- **Les places** : les dimanches 3, 10, 17 et 24 janvier (« بس ربنا قال » finit le 27 décembre) ; puis à partir du
+  mercredi 27 janvier, après le stock. Douze vidéos pour quatre dimanches : tout ne passe pas avant la fin du stock,
+  la question est donc l'ordre.
+- **Ce qu'on regarde** : les premiers chiffres des bonshommes à 48 h (« بس ربنا قال » 1, le 6 décembre, sur Facebook,
+  Instagram et YouTube ; les six shorts du pilote des accroches, le matin du 7 au 13) contre les shorts thématiques
+  d'avant : une vidéo jouée par un bonhomme passe-t-elle mieux les 3 premières secondes ? Sous 3 vidéos ou 12 points
+  d'écart, rien n'est affirmé ; le 13, le pilote n'a pas fini de sortir : une piste au mieux.
+- **La question à poser au propriétaire** (choix) : quelle série prend les dimanches de janvier (recommandation de la
+  session le 6 décembre, avant les chiffres : « فيه ناس كده », la plus différente du reste), et où vont les deux
+  autres (après le 26 janvier, ou à la place d'une série déjà datée).
+- **Une fois datée** : les lignes du calendrier dans quran-themes-demo (PR, sa validation) et une entrée `trials` dans
+  `config/insights.yaml` ; les fichiers de « فيه ناس كده » sont publics (`page-nas`, 2026-12-06) et ses cinq textes
+  se lisent « ready ».
+- **Sa page « Films et shorts à publier »** est à la limite d'un artefact (251,8 Mio sur 256 le 6 décembre). Les quiz
+  4 à 6, publiés sur la page test en novembre (Facebook et Instagram seulement), y sont toujours (6,45 Mio) : les en
+  retirer, ou les garder pour YouTube ? Sur Meta, jamais la même vidéo sur deux pages (règle ci-dessous).
+
 ## Les heures 10:00 et 16:00 (depuis le 3 décembre)
 
 **Choix du propriétaire, 2026-12-02** (question à choix : « changer les heures pour 10h et 16h », dès le lendemain) : les
