@@ -1,0 +1,60 @@
+{
+ "posts": {
+  "2026-12-07": {
+   "label": "« والنبي ﷺ علّمنا » 1 : جرّب: افتكر غلطة وقعت فيها… مرتين. (le défi, bonhomme)",
+   "videos": {
+    "facebook": "nabi/short-1",
+    "instagram": "nabi/short-1",
+    "youtube": "nabi/short-1"
+   },
+   "at": "2026-12-07T08:44:22+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2634112237033167",
+     "url": "https://www.facebook.com/reel/2634112237033167/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.13636059300000625,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18117997115522453",
+     "url": "https://www.instagram.com/reel/DgpB-R0zvh6/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.19310223800002,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "IG_0dc7URq0",
+     "url": "https://youtube.com/shorts/IG_0dc7URq0",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
+  }
+ }
+}
