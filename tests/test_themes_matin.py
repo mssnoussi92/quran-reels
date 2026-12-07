@@ -129,7 +129,7 @@ def test_the_days_row_is_due_at_10_00_paris_on_its_own_page_entry():
     assert R.due(s, {"posts": {}}, src, paris("2026-12-09", "10:00")) is None
 
 
-def test_no_reel_on_the_sketch_and_hook_days_al_kahf_on_fridays_reels_back_on_the_20th():
+def test_no_reel_on_the_sketch_and_hook_days_al_kahf_on_fridays_reels_back_on_the_21st():
     sched = load_schedule(load())
     morning = next(s for s in sched.slots if s.name == "morning")
     evening = next(s for s in sched.slots if s.name == "evening")
@@ -137,9 +137,9 @@ def test_no_reel_on_the_sketch_and_hook_days_al_kahf_on_fridays_reels_back_on_th
     assert not any(morning.on(d) for d in off)
     assert morning.on(date(2026, 12, 6)) and morning.on(date(2026, 12, 11))
     # The week of the 14th the same (owner's choices, 2026-12-06): the sketches of « فيه ناس كده »,
-    # Al-Kahf on Friday 18, the reels back on Sunday 20.
-    assert not any(morning.on(date(2026, 12, d)) for d in (14, 15, 16, 17, 19))
-    assert morning.on(date(2026, 12, 18)) and morning.on(date(2026, 12, 20)) and morning.on(date(2026, 12, 21))
+    # Al-Kahf on Friday 18; Sunday 20 is episode 6's (validated on 2026-12-07), the reels back on Monday 21.
+    assert not any(morning.on(date(2026, 12, d)) for d in (14, 15, 16, 17, 19, 20))
+    assert morning.on(date(2026, 12, 18)) and morning.on(date(2026, 12, 21))
     assert evening.on(date(2026, 12, 6)) and not evening.on(date(2026, 12, 5))   # Sundays only until the 6th
     # Owner's choices, 2026-12-06: the du'a every evening from the 7th, Fridays and the 13th included,
     # with a TikTok draft for this slot alone.

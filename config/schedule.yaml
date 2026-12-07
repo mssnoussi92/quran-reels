@@ -36,9 +36,11 @@ slots:
       # crée 2 autres avant samedi », « Partout, revu le 13 »): the five sketches of « فيه ناس كده » at 10:00
       # on 14-17 and 19 December (config/themes-matin.yaml); Al-Kahf keeps Friday 18. Sunday 20: the reel,
       # unless a new episode is validated in time (then its line in calendar-matin.md, and the 20th off here).
+      # Episode 6, « أبو وشّين!! », validated by the owner on 2026-12-07 and public (page-nas): Sunday 20 is
+      # its morning, the reels come back on Monday 21.
       - from: 2026-12-18   # Friday: Al-Kahf
         until: 2026-12-18
-      - from: 2026-12-20   # the reels are back
+      - from: 2026-12-21   # the reels are back
   evening:
     time: "18:00"          # owner's request, 2026-11-19 (with the theme videos, like the test page);
                            # before: 19:30, after work, the busiest hours on Reels; 20:00 in Mecca
