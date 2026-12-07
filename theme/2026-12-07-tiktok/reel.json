@@ -1,0 +1,27 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-07-tiktok",
+ "created": "2026-12-07T09:44:12+00:00",
+ "key": "theme:2026-12-07-tiktok",
+ "day": "2026-12-07",
+ "time": "11:00",
+ "title": "Far from God… and living in comfort? · Loin de Dieu… et la vie facile ?",
+ "passage": "« Hard question » : « Far from God… and living in comfort? » (« سؤال صعب » en anglais)",
+ "label": "Far from God… and living in comfort? · Loin de Dieu… et la vie facile ?",
+ "results": [
+  {
+   "name": "TikTok",
+   "url": null,
+   "label": "brouillon, non publié"
+  }
+ ],
+ "tiktok": "Far from God… and living in comfort?\nLoin de Dieu… et la vie facile ?\n\nQuran 20:124, 6:44 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nAl-Tafsir al-Muyassar · Tafsir Ibn Kathir\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Faith #Quran #Islam #Muslim #QuranRecitation\n",
+ "video": {
+  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-8-dank-en-tiktok.mp4"
+ },
+ "youtube": null,
+ "match": [
+  "theme:tiktok/short-8"
+ ],
+ "notes": []
+}
