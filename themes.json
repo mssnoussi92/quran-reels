@@ -1046,6 +1046,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-07": {
+   "label": "« مخيّر ولا مسيّر؟ » : le film",
+   "videos": {
+    "facebook": "qadar-9x16/film",
+    "youtube": "qadar/film",
+    "instagram": "quiz/short-3"
+   },
+   "at": "2026-12-07T14:41:15+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2065351134316057",
+     "url": "https://www.facebook.com/reel/2065351134316057/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.14972666799999956,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "URT-fUrzQZY",
+     "url": "https://www.youtube.com/watch?v=URT-fUrzQZY",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "17959721178297281",
+     "url": "https://www.instagram.com/reel/Dgprav7TrIT/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.343056950000005,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    }
+   }
   }
  }
 }
