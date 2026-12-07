@@ -125,6 +125,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-07": {
+   "label": "« Hard question » : « Far from God… and living in comfort? » (« سؤال صعب » en anglais)",
+   "videos": {
+    "tiktok": "tiktok/short-8"
+   },
+   "at": "2026-12-07T09:43:09+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7716495218568644630",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
