@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-07-matin",
+ "created": "2026-12-07T08:47:48+00:00",
+ "key": "theme:2026-12-07-matin",
+ "day": "2026-12-07",
+ "time": "10:00",
+ "title": "Try this: think of a mistake you made… twice. · جرّب: افتكر غلطة وقعت فيها… مرتين.",
+ "passage": "« والنبي ﷺ علّمنا » 1 : جرّب: افتكر غلطة وقعت فيها… مرتين. (le défi, bonhomme)",
+ "label": "Try this: think of a mistake you made… twice. · جرّب: افتكر غلطة وقعت فيها… مرتين.",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/2634112237033167/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DgpB-R0zvh6/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/IG_0dc7URq0",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "جرّب: افتكر غلطة وقعت فيها… مرتين. · Try this: think of a mistake you made… twice.",
+  "description": "وقع في نفس الغلطة مرتين… والتالتة؟ النبي ﷺ علّمنا إن المؤمن بيتعلّم من أول مرة (البخاري 6133).\n\nStung twice by the same mistake… and the third time? The Prophet ﷺ taught that a believer learns the first time (Bukhari 6133).\n\nوالنبي ﷺ علّمنا · 1 · The Prophet ﷺ Taught Us · 1\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih al-Bukhari 6133 · https://sunnah.com/bukhari:6133\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#نفس_الغلطة #القرآن_الكريم #والنبي_علمنا #Quran #صحيح_البخاري",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nabi/nabi-short-1-juhr.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nabi/nabi-short-1-juhr-cover.jpg",
+  "url": "https://youtube.com/shorts/IG_0dc7URq0"
+ },
+ "match": [
+  "theme:nabi/short-1"
+ ],
+ "notes": []
+}
