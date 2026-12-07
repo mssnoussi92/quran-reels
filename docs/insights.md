@@ -601,8 +601,8 @@ jusqu'au mardi 26 janvier, une vidéo par jour, les dimanches de janvier libres.
   mesure mieux seule, le même jour chaque semaine. **Placée le soir même** (son choix, 2026-12-06 : « on continue comme
   ça la semaine du 14 aussi sans récitation du matin et on publie les sketch validés », « Les 5 sketch pour le moment
   et on crée 2 autres avant samedi ») : à 10 h, à la place du reel, du lundi 14 au jeudi 17 et le samedi 19
-  (`calendar-matin.md` de quran-themes-demo) ; Al-Kahf le vendredi 18 ; le dimanche 20, un épisode nouveau s'il est
-  validé à temps, sinon le reel. **À cette revue : YouTube** (son choix, « Partout, revu le 13 ») : si les accroches du
+  (`calendar-matin.md` de quran-themes-demo) ; Al-Kahf le vendredi 18 ; le dimanche 20, l'épisode 6, « أبو وشّين!! » (validé par lui le
+  2026-12-07), le reel de retour le lundi 21. **À cette revue : YouTube** (son choix, « Partout, revu le 13 ») : si les accroches du
   7 au 13 font nettement moins sur YouTube que les reels du matin (907 vues à 48 h en médiane au 2 décembre, contre 276
   pour un short thématique, à d'autres heures), lui proposer (choix) de garder le reel sur YouTube du 14 au 19.
 - **« فاهمينها غلط » · Got It Wrong** : quatre shorts, validés le 3 décembre ; date à cette revue (son choix).
