@@ -1,0 +1,27 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-07-2",
+ "created": "2026-12-07T14:49:42+00:00",
+ "key": "theme:2026-12-07-2",
+ "day": "2026-12-07",
+ "time": "16:00",
+ "title": "Who said this in the Quran? · مين قال الجملة دي في القرآن؟",
+ "passage": "« معاك 5 ثواني » 3 : مين قال الجملة دي في القرآن؟ (5:28, 59:16)",
+ "label": "Who said this in the Quran? · مين قال الجملة دي في القرآن؟",
+ "results": [
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/Dgprav7TrIT/",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": null,
+ "match": [
+  "theme:quiz/short-3"
+ ],
+ "notes": []
+}

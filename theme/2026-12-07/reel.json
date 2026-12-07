@@ -1,0 +1,41 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-07",
+ "created": "2026-12-07T14:49:42+00:00",
+ "key": "theme:2026-12-07",
+ "day": "2026-12-07",
+ "time": "16:00",
+ "title": "Free will or fate? 3 sentences we all say · مخيّر ولا مسيّر؟ تلات جمل بنقولها كلنا",
+ "passage": "« مخيّر ولا مسيّر؟ » : le film",
+ "label": "Free will or fate? 3 sentences we all say · مخيّر ولا مسيّر؟ تلات جمل بنقولها كلنا",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/2065351134316057/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/watch?v=URT-fUrzQZY",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "مخيّر ولا مسيّر؟ تلات جمل بنقولها كلنا · Free will or fate? 3 sentences we all say",
+  "description": "«النتيجة مكتوبة»، «لما ربنا يهديني»، «لو كنت عملت كذا»: تلات جمل بنقولها كلنا، وورا كل واحدة نفس السؤال. مش جدال: السؤال اللي الصحابة سألوه، والإجابة اللي خدوها، والقرآن قال إيه. ليك مشيئة حقيقية وفعل حقيقي، ومشيئتك ماشية تحت مشيئة ربنا.\n\n“The result is written”, “When God guides me”, “If only I had…”: three sentences we all say, and behind each one the same question. Not a debate: the question the Companions asked, the answer they received, and what the Quran says. You have a real will and real deeds, and your will runs under God's will.\n\nChapters:\n0:00 تلات جمل · Three sentences\n0:16 مش جدال · Not a debate\n0:39 «النتيجة مكتوبة» · “The result is written”\n2:03 «لما ربنا يهديني» · “When God guides me”\n4:03 «لو» · “If only”\n5:54 مخيّرين ولا مسيّرين؟ · Do we choose, or are we driven?\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Jami' at-Tirmidhi 2133 (told in the narration's own words) · https://sunnah.com/tirmidhi:2133\n• Surah Al-Qamar (54:49) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/54/49\n• Sahih al-Bukhari 4949 · Reading: Abu Malik Ibn Abd'Azeez as-Salafi al-Asqalane · https://sunnah.com/bukhari:4949\n• Surah Al-Layl (92:5-10) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/92/5-10\n• Surah At-Takwir (81:28-29) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/81/28-29\n• Meaning after Tafsir as-Sa'di (6:148) · https://quran.com/6:148/tafsirs/ar-tafseer-al-saddi\n• Surah Al-An'am (6:148) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/6/148\n• Sahih Muslim 2664 · Reading: Ryadussalihin.org · https://sunnah.com/muslim:2664\n• Surah Al-Hadid (57:22-23) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/57/22-23\n• Meaning after Tafsir as-Sa'di (57:23) · https://quran.com/57:23/tafsirs/ar-tafseer-al-saddi\n• Meaning after Tafsir as-Sa'di (81:29) · https://quran.com/81:29/tafsirs/ar-tafseer-al-saddi\n• Surah Al-Insan (76:3) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/76/3\n• Meaning after Tafsir as-Sa'di (76:3) · https://quran.com/76:3/tafsirs/ar-tafseer-al-saddi\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#القرآن_الكريم #القضاء_والقدر #Quran #مخير_ولا_مسير",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-film-16x9.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-film-thumbnail.jpg",
+  "url": "https://www.youtube.com/watch?v=URT-fUrzQZY"
+ },
+ "match": [
+  "theme:qadar/film",
+  "theme:qadar-9x16/film"
+ ],
+ "notes": []
+}
