@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-07T16:56:36+00:00",
+ "updated": "2026-12-08T08:47:30+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-08-matin",
+   "kind": "theme",
+   "key": "theme:2026-12-08-matin",
+   "day": "2026-12-08",
+   "time": "10:00",
+   "created": "2026-12-08T08:47:29+00:00",
+   "title": "They say money can't buy happiness… really? · بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟",
+   "passage": "« بس ربنا قال » 2 : بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟ (la croyance, bonhomme)",
+   "label": "They say money can't buy happiness… really? · بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1710658420766175/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DgrmvirTLjH/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/oDa0DE7n_ak",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟ · They say money can't buy happiness… really?",
+    "description": "الفلوس زادت… والسعادة لأ. وربنا قال في سورة التكاثر (102:1-2)، والنبي ﷺ علّمنا إن الغِنى الحقيقي إنك تبقى راضي من جوّاك (البخاري 6446).\n\nMore money… not more happiness. In Surah At-Takathur (102:1-2) the race for more is what distracts; and the Prophet ﷺ taught that true wealth is a content soul (Bukhari 6446).\n\nبس ربنا قال · 2 · But Allah Said · 2\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah At-Takathur (102:1-2) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/102/1-2\n• Meaning after Al-Tafsir al-Muyassar (102:1) · https://quran.com/102:1/tafsirs/ar-tafsir-muyassar\n• Sahih al-Bukhari 6446 · https://sunnah.com/bukhari:6446\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الرضا #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_التكاثر",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-2-ghina.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-2-ghina-cover.jpg",
+    "url": "https://youtube.com/shorts/oDa0DE7n_ak"
+   },
+   "notes": [],
+   "match": [
+    "theme:accroches/short-2"
+   ]
+  },
   {
    "id": "daily/2026-12-07-evening",
    "kind": "daily",
@@ -1613,132 +1659,6 @@
    "notes": [],
    "match": [
     "slot:2026-11-24/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-11-23",
-   "kind": "theme",
-   "key": "theme:2026-11-23",
-   "day": "2026-11-23",
-   "time": "18:00",
-   "created": "2026-11-23T16:51:37+00:00",
-   "title": "Dhul-Qarnayn: 3 tests of power · ذو القرنين: ٣ اختبارات للقوة",
-   "passage": "Dhul-Qarnayn : le film",
-   "label": "Dhul-Qarnayn: 3 tests of power · ذو القرنين: ٣ اختبارات للقوة",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1147023474431186/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/watch?v=R4LGH8IIyeI",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "ذو القرنين: ٣ اختبارات للقوة\nDhul-Qarnayn: 3 tests of power\n\nتعمل إيه لما تقدر على حد؟\nWhat do you do when you have power over someone?\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n#القرآن_الكريم #ذو_القرنين #Quran #سورة_الكهف\n",
-   "video": {
-    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qarnayn-9x16/qarnayn-film-9x16-tiktok.mp4"
-   },
-   "youtube": {
-    "title": "قصة ذو القرنين: 3 اختبارات للقوة · The story of Dhul-Qarnayn: 3 tests of power",
-    "description": "مصير قوم كاملين بكلمة منه، فلوس اتعرضت عليه، وسد محدش قدر يعدّيه: راجل واحد… وتلات اختبارات للقوة في سورة الكهف. تعمل إيه لما تقدر على حد، تاخد إيه من اللي محتاجك، وتقول إيه لما تنجح؟\n\nThe fate of a whole people at his word, money offered to him, a barrier no one could pass: one man, three tests of power in Surat al-Kahf. What do you do when you have power over someone, what do you take from those who need you, and what do you say when you succeed?\n\nChapters:\n0:00 تلات اختبارات · Three tests\n0:14 مين ذو القرنين؟ · Who was Dhul-Qarnayn?\n0:52 مصير قوم بكلمة منه · The fate of a people at his word\n2:48 مطلع الشمس · The rising of the sun\n3:26 عرضوا عليه فلوس… ورفض · They offered him money, he refused\n5:14 ده رحمة من ربي · This is a mercy from my Lord\n6:56 إن شاء الله · If God wills\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Surah Al-Kahf (18:83-98) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/83-98\n• Jami' at-Tirmidhi 3153 · Al-Albani: Sahih · Reading: Yusuf ibn Nuh Ahmad · https://sunnah.com/tirmidhi:3153\n• Surah Al-Kahf (18:23-24) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/23-24\n\nFootage: Pixabay (josefgadermaier, AttilaPergel, FlickrVideos, TeeFarm) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#القرآن_الكريم #ذو_القرنين #Quran #سورة_الكهف",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qarnayn/qarnayn-film-16x9.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qarnayn/qarnayn-film-thumbnail-barrier.jpg",
-    "url": "https://www.youtube.com/watch?v=R4LGH8IIyeI"
-   },
-   "notes": [],
-   "match": [
-    "theme:qarnayn/film",
-    "theme:qarnayn-9x16/film"
-   ]
-  },
-  {
-   "id": "theme/2026-11-23-2",
-   "kind": "theme",
-   "key": "theme:2026-11-23-2",
-   "day": "2026-11-23",
-   "time": "18:00",
-   "created": "2026-11-23T16:51:37+00:00",
-   "title": "A \"car\" in Surat Yusuf? · «سيارة» في سورة يوسف؟",
-   "passage": "« معاك 5 ثواني » 1 : «سيارة» في سورة يوسف؟ (12:19)",
-   "label": "A \"car\" in Surat Yusuf? · «سيارة» في سورة يوسف؟",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgF2W9dlEt9/",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": null,
-   "notes": [],
-   "match": [
-    "theme:quiz/short-1"
-   ]
-  },
-  {
-   "id": "daily/2026-11-23-morning",
-   "kind": "daily",
-   "key": "2026-11-23/morning",
-   "day": "2026-11-23",
-   "time": "07:30",
-   "created": "2026-11-23T06:49:20+00:00",
-   "title": "100:1-11 · Surah Al-'Adiyat · سورة العاديات",
-   "passage": "100:1-11",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1473209314776855/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgEw6VrjOOa/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok (brouillon)",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/ujIP-T6vG80",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة العاديات · Surah Al-'Adiyat (100:1-11)\n\nوَٱلْعَـٰدِيَـٰتِ ضَبْحًا ﴿١﴾\nفَٱلْمُورِيَـٰتِ قَدْحًا ﴿٢﴾\nفَٱلْمُغِيرَٰتِ صُبْحًا ﴿٣﴾\nفَأَثَرْنَ بِهِۦ نَقْعًا ﴿٤﴾\nفَوَسَطْنَ بِهِۦ جَمْعًا ﴿٥﴾\nإِنَّ ٱلْإِنسَـٰنَ لِرَبِّهِۦ لَكَنُودٌ ﴿٦﴾\nوَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ ﴿٧﴾\nوَإِنَّهُۥ لِحُبِّ ٱلْخَيْرِ لَشَدِيدٌ ﴿٨﴾\n۞ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ ﴿٩﴾\nوَحُصِّلَ مَا فِى ٱلصُّدُورِ ﴿١٠﴾\nإِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ ﴿١١﴾\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_العاديات #جزء_عم #QuranWordsDaily #Quran\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-23-morning-100_001-011.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-23-morning-100_001-011-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة العاديات · Surah Al-'Adiyat (100:1-11)",
-    "description": "سورة العاديات · Surah Al-'Adiyat (100:1-11)\n\nوَٱلْعَـٰدِيَـٰتِ ضَبْحًا ﴿١﴾\n1. By the racers, panting,\n\nفَٱلْمُورِيَـٰتِ قَدْحًا ﴿٢﴾\n2. And the producers of sparks [when] striking\n\nفَٱلْمُغِيرَٰتِ صُبْحًا ﴿٣﴾\n3. And the chargers at dawn,\n\nفَأَثَرْنَ بِهِۦ نَقْعًا ﴿٤﴾\n4. Stirring up thereby [clouds of] dust,\n\nفَوَسَطْنَ بِهِۦ جَمْعًا ﴿٥﴾\n5. Arriving thereby in the center collectively,\n\nإِنَّ ٱلْإِنسَـٰنَ لِرَبِّهِۦ لَكَنُودٌ ﴿٦﴾\n6. Indeed mankind, to his Lord, is ungrateful.\n\nوَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ ﴿٧﴾\n7. And indeed, he is to that a witness.\n\nوَإِنَّهُۥ لِحُبِّ ٱلْخَيْرِ لَشَدِيدٌ ﴿٨﴾\n8. And indeed he is, in love of wealth, intense.\n\n۞ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ ﴿٩﴾\n9. But does he not know that when the contents of the graves are scattered\n\nوَحُصِّلَ مَا فِى ٱلصُّدُورِ ﴿١٠﴾\n10. And that within the breasts is obtained,\n\nإِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ ﴿١١﴾\n11. Indeed, their Lord with them, that Day, is [fully] Aware.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAlAdiyat #سورة_العاديات #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-23-morning-100_001-011-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-11-23/morning"
    ]
   }
  ]

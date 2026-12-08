@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-08-matin",
+ "created": "2026-12-08T08:47:29+00:00",
+ "key": "theme:2026-12-08-matin",
+ "day": "2026-12-08",
+ "time": "10:00",
+ "title": "They say money can't buy happiness… really? · بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟",
+ "passage": "« بس ربنا قال » 2 : بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟ (la croyance, bonhomme)",
+ "label": "They say money can't buy happiness… really? · بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1710658420766175/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DgrmvirTLjH/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/oDa0DE7n_ak",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟ · They say money can't buy happiness… really?",
+  "description": "الفلوس زادت… والسعادة لأ. وربنا قال في سورة التكاثر (102:1-2)، والنبي ﷺ علّمنا إن الغِنى الحقيقي إنك تبقى راضي من جوّاك (البخاري 6446).\n\nMore money… not more happiness. In Surah At-Takathur (102:1-2) the race for more is what distracts; and the Prophet ﷺ taught that true wealth is a content soul (Bukhari 6446).\n\nبس ربنا قال · 2 · But Allah Said · 2\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Surah At-Takathur (102:1-2) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/102/1-2\n• Meaning after Al-Tafsir al-Muyassar (102:1) · https://quran.com/102:1/tafsirs/ar-tafsir-muyassar\n• Sahih al-Bukhari 6446 · https://sunnah.com/bukhari:6446\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الرضا #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_التكاثر",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-2-ghina.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-2-ghina-cover.jpg",
+  "url": "https://youtube.com/shorts/oDa0DE7n_ak"
+ },
+ "match": [
+  "theme:accroches/short-2"
+ ],
+ "notes": []
+}
