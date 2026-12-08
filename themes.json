@@ -1102,6 +1102,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-08": {
+   "label": "« مخيّر ولا مسيّر؟ », short 1 : «كله مكتوب… أتعب ليه؟»",
+   "videos": {
+    "facebook": "qadar/short-1",
+    "instagram": "qadar/short-1",
+    "youtube": "qadar/short-1"
+   },
+   "at": "2026-12-08T15:28:18+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2408402896578181",
+     "url": "https://www.facebook.com/reel/2408402896578181/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.22689388800000643,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "17964102987337846",
+     "url": "https://www.instagram.com/reel/DgsVElnSh6w/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.190939258999975,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "0dRa_LkKHik",
+     "url": "https://youtube.com/shorts/0dRa_LkKHik",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
