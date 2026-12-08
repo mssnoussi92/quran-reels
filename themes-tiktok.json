@@ -143,6 +143,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-08": {
+   "label": "Les deux amis : « The one you sit with: musk… or sparks? » (« الصاحب ساحب » en anglais)",
+   "videos": {
+    "tiktok": "tiktok/short-9"
+   },
+   "at": "2026-12-08T09:43:13+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7716866109043476482",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
