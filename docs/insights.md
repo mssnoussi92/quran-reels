@@ -602,7 +602,7 @@ jusqu'au mardi 26 janvier, une vidéo par jour, les dimanches de janvier libres.
   ça la semaine du 14 aussi sans récitation du matin et on publie les sketch validés », « Les 5 sketch pour le moment
   et on crée 2 autres avant samedi ») : à 10 h, à la place du reel, du lundi 14 au jeudi 17 et le samedi 19
   (`calendar-matin.md` de quran-themes-demo) ; Al-Kahf le vendredi 18 ; le dimanche 20, l'épisode 6, « أبو وشّين!! » (validé par lui le
-  2026-12-07), le reel de retour le lundi 21. **À cette revue : YouTube** (son choix, « Partout, revu le 13 ») : si les accroches du
+  2026-12-07), le reel de retour le lundi 21 ; l'épisode 7, « يوم نحس!! » (validé le 2026-12-08), placé à la revue du 20. **À cette revue : YouTube** (son choix, « Partout, revu le 13 ») : si les accroches du
   7 au 13 font nettement moins sur YouTube que les reels du matin (907 vues à 48 h en médiane au 2 décembre, contre 276
   pour un short thématique, à d'autres heures), lui proposer (choix) de garder le reel sur YouTube du 14 au 19.
 - **« فاهمينها غلط » · Got It Wrong** : quatre shorts, validés le 3 décembre ; date à cette revue (son choix).
@@ -646,10 +646,17 @@ Puis les colonnes que le propriétaire ajoute à l'extraction : `viewed_pct` (Yo
   à moins de 10 vues, et le compte des reels sous 10 vues de la semaine (les du'a de 18:00, Al-Kahf du 11).
 - **YouTube** : les reels du du'a à 18:00 (à partir du 7) contre ceux du matin à 07:30 par le run (622 vues) et à la main
   (953) : l'heure compte-t-elle ?
-- **Les reels du matin sans la question du mot** (Al-Kahf les 11 et 18, puis le retour du 20) : `trials`, à juger à la
+- **Les reels du matin sans la question du mot** (Al-Kahf les 11 et 18, puis le retour du 21) : `trials`, à juger à la
   revue du 3 janvier.
 - La ligne YouTube « non rattachée » du 27 novembre (18:19-20) est une vidéo **privée** sur YouTube (le propriétaire,
   6 décembre ; republiée le 4 décembre) : l'import la laisse de côté chaque semaine, ce n'est pas une erreur.
+- **« فيه ناس كده » 7, « يوم نحس!! »** (1:34, validé par le propriétaire le 2026-12-08, fichiers publics `page-nas`) : **sa
+  date se choisit à cette revue** (son choix, 2026-12-08 : « En réserve, placé à la revue du 20 »). Ce qu'on regarde : les
+  cinq sketchs du matin du 14 au 19, à 48 h, contre les reels du matin (YouTube : 907 vues à 48 h en médiane au
+  2 décembre) et contre les accroches du 7 au 13 ; la question (choix) : un matin à la place du reel, comme l'épisode 6 le
+  20, un dimanche à 16:00 après « بس ربنا قال » (fini le 27), ou avec la série si elle prend les dimanches de janvier.
+  Une fois daté : sa ligne dans le calendrier de quran-themes-demo (`calendar-matin.md` ou `calendar.md`), et, pour un
+  matin, le jour retiré du créneau du matin dans `config/schedule.yaml`.
 
 ## Les heures 10:00 et 16:00 (depuis le 3 décembre)
 
