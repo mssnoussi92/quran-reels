@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-08T08:47:30+00:00",
+ "updated": "2026-12-08T09:44:02+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-08-tiktok",
+   "kind": "theme",
+   "key": "theme:2026-12-08-tiktok",
+   "day": "2026-12-08",
+   "time": "11:00",
+   "created": "2026-12-08T09:44:01+00:00",
+   "title": "The one you sit with: musk… or sparks? · Celui avec qui tu t'assois : musc… ou étincelles ?",
+   "passage": "Les deux amis : « The one you sit with: musk… or sparks? » (« الصاحب ساحب » en anglais)",
+   "label": "The one you sit with: musk… or sparks? · Celui avec qui tu t'assois : musc… ou étincelles ?",
+   "reciter": "",
+   "results": [
+    {
+     "name": "TikTok",
+     "url": null,
+     "label": "brouillon, non publié"
+    }
+   ],
+   "tiktok": "The one you sit with: musk… or sparks?\nCelui avec qui tu t'assois : musc… ou étincelles ?\n\nQuran 43:67 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nal-Bukhari 5534 · Al-Tafsir al-Muyassar\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Friendship #Quran #Islam #Muslim #QuranRecitation\n",
+   "video": {
+    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-9-jalis-en-tiktok.mp4"
+   },
+   "youtube": null,
+   "notes": [],
+   "match": [
+    "theme:tiktok/short-9"
+   ]
+  },
   {
    "id": "theme/2026-12-08-matin",
    "kind": "theme",
