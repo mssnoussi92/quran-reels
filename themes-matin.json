@@ -55,6 +55,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-08": {
+   "label": "« بس ربنا قال » 2 : بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟ (la croyance, bonhomme)",
+   "videos": {
+    "facebook": "accroches/short-2",
+    "instagram": "accroches/short-2",
+    "youtube": "accroches/short-2"
+   },
+   "at": "2026-12-08T08:44:02+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1710658420766175",
+     "url": "https://www.facebook.com/reel/1710658420766175/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.21933221800000524,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "17958326787320389",
+     "url": "https://www.instagram.com/reel/DgrmvirTLjH/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.79555942499999,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "oDa0DE7n_ak",
+     "url": "https://youtube.com/shorts/oDa0DE7n_ak",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
