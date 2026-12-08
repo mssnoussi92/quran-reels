@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-08",
+ "created": "2026-12-08T15:33:27+00:00",
+ "key": "theme:2026-12-08",
+ "day": "2026-12-08",
+ "time": "16:00",
+ "title": "“It's all written, why bother?” The Companions asked it · «كله مكتوب… أتعب ليه؟» الصحابة سألوها",
+ "passage": "« مخيّر ولا مسيّر؟ », short 1 : «كله مكتوب… أتعب ليه؟»",
+ "label": "“It's all written, why bother?” The Companions asked it · «كله مكتوب… أتعب ليه؟» الصحابة سألوها",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/2408402896578181/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DgsVElnSh6w/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/0dRa_LkKHik",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "«كله مكتوب… أتعب ليه؟» الصحابة سألوها · “It's all written, why bother?” The Companions asked it",
+  "description": "«النتيجة مكتوبة… أشتغل ليه؟» الصحابة سألوا النبي صلى الله عليه وسلم السؤال ده نفسه في جنازة. إجابته، والآيات اللي قرأها بعدها: اللي يجيب الأسباب… ربنا يسهّل له الطريق.\n\n“The result is already written, so why work?” The Companions asked the Prophet ﷺ this very question at a funeral. His answer, and the verses he recited after it: whoever brings the means, God makes the way easy for him.\n\nمخيّر ولا مسيّر؟ · الجزء ١ من ٣ · Free will or fate? · part 1/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih al-Bukhari 4949 (told in the narration's own words) · https://sunnah.com/bukhari:4949\n• Sahih al-Bukhari 4949 · Reading: Abu Malik Ibn Abd'Azeez as-Salafi al-Asqalane · https://sunnah.com/bukhari:4949\n• Surah Al-Layl (92:5-10) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/92/5-10\n• Meaning after Al-Tafsir al-Muyassar (92:5) · https://quran.com/92:5/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (92:7) · https://quran.com/92:7/tafsirs/ar-tafseer-al-saddi\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#القضاء_والقدر #القرآن_الكريم #Quran #مخير_ولا_مسير",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-short-1-amal.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-short-1-amal-cover.jpg",
+  "url": "https://youtube.com/shorts/0dRa_LkKHik"
+ },
+ "match": [
+  "theme:qadar/short-1"
+ ],
+ "notes": []
+}
