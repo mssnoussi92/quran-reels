@@ -1,0 +1,27 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-09-tiktok",
+ "created": "2026-12-09T09:43:43+00:00",
+ "key": "theme:2026-12-09-tiktok",
+ "day": "2026-12-09",
+ "time": "11:00",
+ "title": "Try this: think of a mistake you made… twice. · Essaie : pense à une erreur que tu as faite… deux fois.",
+ "passage": "Le pilote des accroches : « Try this: think of a mistake you made… twice. » (« والنبي ﷺ علّمنا » 1 en anglais)",
+ "label": "Try this: think of a mistake you made… twice. · Essaie : pense à une erreur que tu as faite… deux fois.",
+ "results": [
+  {
+   "name": "TikTok",
+   "url": null,
+   "label": "brouillon, non publié"
+  }
+ ],
+ "tiktok": "Try this: think of a mistake you made… twice.\nEssaie : pense à une erreur que tu as faite… deux fois.\n\nal-Bukhari 6133\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Quran #Islam #Muslim #QuranRecitation\n",
+ "video": {
+  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-10-juhr-en-tiktok.mp4"
+ },
+ "youtube": null,
+ "match": [
+  "theme:tiktok/short-10"
+ ],
+ "notes": []
+}
