@@ -111,6 +111,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-09": {
+   "label": "« بس ربنا قال » 3 : أنا كل يوم بقول: بكرة هبدأ… (l'aveu, bonhomme)",
+   "videos": {
+    "facebook": "accroches/short-3",
+    "instagram": "accroches/short-3",
+    "youtube": "accroches/short-3"
+   },
+   "at": "2026-12-09T08:44:08+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1054053951058232",
+     "url": "https://www.facebook.com/reel/1054053951058232/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.19089303999999174,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "17875673925646894",
+     "url": "https://www.instagram.com/reel/DguLiznzoAz/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.67489601599999,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "JNelBxZR444",
+     "url": "https://youtube.com/shorts/JNelBxZR444",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
