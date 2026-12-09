@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-09T09:43:44+00:00",
+ "updated": "2026-12-09T14:46:41+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-09",
+   "kind": "theme",
+   "key": "theme:2026-12-09",
+   "day": "2026-12-09",
+   "time": "16:00",
+   "created": "2026-12-09T14:46:40+00:00",
+   "title": "“When God guides me…” Two verses answer it · «لما ربنا يهديني»… آيتين بيردّوا عليها",
+   "passage": "« مخيّر ولا مسيّر؟ », short 2 : «لما ربنا يهديني»",
+   "label": "“When God guides me…” Two verses answer it · «لما ربنا يهديني»… آيتين بيردّوا عليها",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/903416932834054/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dgu0jWAh35F/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/mL4pM9S0hic",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "«لما ربنا يهديني»… آيتين بيردّوا عليها · “When God guides me…” Two verses answer it",
+    "description": "«لما ربنا يهديني… هبقى أصلّي.» في آيتين ورا بعض، كلمة «شاء» جت مرتين: مرة ليك ومرة لربنا. ليك مشيئة حقيقية وفعل حقيقي، ومشيئتك ماشية تحت مشيئة ربنا: لا إنت مجبور، ولا مشيئتك برّه مشيئته.\n\n“When God guides me, I'll start praying.” In two verses in a row, the word “wills” comes twice: once for you, once for God. You have a real will and real deeds, and your will runs under God's will: you are not forced, and your will is not outside His.\n\nمخيّر ولا مسيّر؟ · الجزء ٢ من ٣ · Free will or fate? · part 2/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah At-Takwir (81:28-29) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/81/28-29\n• Meaning after Tafsir as-Sa'di (81:29) · https://quran.com/81:29/tafsirs/ar-tafseer-al-saddi\n• Meaning after Al-Tafsir al-Muyassar (81:29) · https://quran.com/81:29/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#القضاء_والقدر #القرآن_الكريم #Quran #مخير_ولا_مسير",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-short-2-shaa.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-short-2-shaa-cover.jpg",
+    "url": "https://youtube.com/shorts/mL4pM9S0hic"
+   },
+   "notes": [],
+   "match": [
+    "theme:qadar/short-2"
+   ]
+  },
   {
    "id": "theme/2026-12-09-tiktok",
    "kind": "theme",
