@@ -1158,6 +1158,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-09": {
+   "label": "« مخيّر ولا مسيّر؟ », short 2 : «لما ربنا يهديني»",
+   "videos": {
+    "facebook": "qadar/short-2",
+    "instagram": "qadar/short-2",
+    "youtube": "qadar/short-2"
+   },
+   "at": "2026-12-09T14:41:14+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "903416932834054",
+     "url": "https://www.facebook.com/reel/903416932834054/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.18273705900000436,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18173880457458471",
+     "url": "https://www.instagram.com/reel/Dgu0jWAh35F/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.088019994000035,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "mL4pM9S0hic",
+     "url": "https://youtube.com/shorts/mL4pM9S0hic",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
