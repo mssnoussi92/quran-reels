@@ -161,6 +161,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-09": {
+   "label": "Le pilote des accroches : « Try this: think of a mistake you made… twice. » (« والنبي ﷺ علّمنا » 1 en anglais)",
+   "videos": {
+    "tiktok": "tiktok/short-10"
+   },
+   "at": "2026-12-09T09:43:05+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7717237370315573271",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
