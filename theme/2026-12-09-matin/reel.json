@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-09-matin",
+ "created": "2026-12-09T08:47:31+00:00",
+ "key": "theme:2026-12-09-matin",
+ "day": "2026-12-09",
+ "time": "10:00",
+ "title": "Every day I say: I'll start tomorrow… · أنا كل يوم بقول: بكرة هبدأ…",
+ "passage": "« بس ربنا قال » 3 : أنا كل يوم بقول: بكرة هبدأ… (l'aveu, bonhomme)",
+ "label": "Every day I say: I'll start tomorrow… · أنا كل يوم بقول: بكرة هبدأ…",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1054053951058232/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DguLiznzoAz/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/JNelBxZR444",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "أنا كل يوم بقول: بكرة هبدأ… · Every day I say: I'll start tomorrow…",
+  "description": "بكرة هبدأ… كل يوم. وربنا قال في سورة البلد (90:4): التعب جزء من الدنيا… فاتعب في حاجة تستاهل.\n\nI'll start tomorrow… every day. In Surah Al-Balad (90:4), toil is part of this life (as-Sa'di): so toil for something worth it.\n\nبس ربنا قال · 3 · But Allah Said · 3\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Surah Al-Balad (90:4) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/90/4\n• Meaning after Tafsir as-Sa'di (90:4) · https://quran.com/90:4/tafsirs/ar-tafseer-al-saddi\n• Meaning after Al-Tafsir al-Muyassar (90:4) · https://quran.com/90:4/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#بكرة_هبدأ #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_البلد",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-3-kabad.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-3-kabad-cover.jpg",
+  "url": "https://youtube.com/shorts/JNelBxZR444"
+ },
+ "match": [
+  "theme:accroches/short-3"
+ ],
+ "notes": []
+}
