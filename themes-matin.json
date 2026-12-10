@@ -167,6 +167,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-10": {
+   "label": "« بس ربنا قال » 4 : بيقولوا: المؤمن ما يزعلش… بجد؟ (la croyance, écran partagé)",
+   "videos": {
+    "facebook": "accroches/short-4",
+    "instagram": "accroches/short-4",
+    "youtube": "accroches/short-4"
+   },
+   "at": "2026-12-10T08:44:24+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1822562216307997",
+     "url": "https://www.facebook.com/reel/1822562216307997/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.1235369510000055,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18131354257897940",
+     "url": "https://www.instagram.com/reel/DgwwXL-TKII/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.923565284000006,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "5nAd827Wupo",
+     "url": "https://youtube.com/shorts/5nAd827Wupo",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
