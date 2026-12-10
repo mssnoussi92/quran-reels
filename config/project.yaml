@@ -305,7 +305,8 @@ platforms:
       # uploaded by the next run, within 2 days, once he is (daily.youtube_catch_up). Owner's exception, 2026-12-02:
       # 94:1-8, Tawfiq As-Sayegh's split fixed the same day (« essaie de le publier à 18h aujourd'hui exceptionnellement »).
       # « @HH:MM »: not before that time (Paris), whatever run comes first (GitHub's cron of daily.yml runs at any hour).
-      again: ["2026-12-02/morning@17:45"]
+      # Used: 94:1-8 put on YouTube on 2026-12-02 at 17:56 (https://youtube.com/shorts/zQZNIoVI_vU).
+      again: []
       # category: "27"               # unset: YouTube's default, as for the uploads by hand
     # YouTube has its own claims (Content ID), not Meta's: Salah Budair's Al-Kahf (al-Haram,
     # 1426-1427 H) is registered there; the Short 18:1-10 (1:28) was blocked worldwide
