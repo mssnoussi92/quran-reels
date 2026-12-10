@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-10",
+ "created": "2026-12-10T14:45:45+00:00",
+ "key": "theme:2026-12-10",
+ "day": "2026-12-10",
+ "time": "16:00",
+ "title": "A two-letter word the Prophet ﷺ warned against · كلمة من حرفين… النبي ﷺ حذّر منها",
+ "passage": "« مخيّر ولا مسيّر؟ », short 3 : كلمة من حرفين («لو»)",
+ "label": "A two-letter word the Prophet ﷺ warned against · كلمة من حرفين… النبي ﷺ حذّر منها",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1204065212290875/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DgxZOhhB__b/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/gwtzNWZLpJI",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "كلمة من حرفين… النبي ﷺ حذّر منها · A two-letter word the Prophet ﷺ warned against",
+  "description": "«لو كنت عملت كذا…» النبي صلى الله عليه وسلم قال لنا نقول إيه لما حاجة تحصلنا، وحذّر من «لو». كل مصيبة مكتوبة من قبل ما الخلق يتخلق: اللي فات ما كانش فيه طريق يتمنع… سيبه لربنا، واشتغل على اللي جاي.\n\n“If only I had…” The Prophet ﷺ told us what to say when something befalls us, and warned against “if only”. Every misfortune was written before creation: what is gone could not have been stopped, so leave it to God and work on what is ahead.\n\nمخيّر ولا مسيّر؟ · الجزء ٣ من ٣ · Free will or fate? · part 3/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih Muslim 2664 · Reading: Ryadussalihin.org · https://sunnah.com/muslim:2664\n• Surah Al-Hadid (57:22) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/57/22\n• Meaning after Al-Tafsir al-Muyassar (57:22) · https://quran.com/57:22/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (57:22) · https://quran.com/57:22/tafsirs/ar-tafseer-al-saddi\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#القضاء_والقدر #القرآن_الكريم #Quran #مخير_ولا_مسير",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-short-3-law.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-short-3-law-cover.jpg",
+  "url": "https://youtube.com/shorts/gwtzNWZLpJI"
+ },
+ "match": [
+  "theme:qadar/short-3"
+ ],
+ "notes": []
+}
