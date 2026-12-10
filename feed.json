@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-10T08:48:10+00:00",
+ "updated": "2026-12-10T09:43:54+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-10-tiktok",
+   "kind": "theme",
+   "key": "theme:2026-12-10-tiktok",
+   "day": "2026-12-10",
+   "time": "11:00",
+   "created": "2026-12-10T09:43:52+00:00",
+   "title": "They say money can't buy happiness… really? · On dit que l'argent ne fait pas le bonheur… vraiment ?",
+   "passage": "Le pilote des accroches : « They say money can't buy happiness… really? » (« بس ربنا قال » 2 en anglais)",
+   "label": "They say money can't buy happiness… really? · On dit que l'argent ne fait pas le bonheur… vraiment ?",
+   "reciter": "",
+   "results": [
+    {
+     "name": "TikTok",
+     "url": null,
+     "label": "brouillon, non publié"
+    }
+   ],
+   "tiktok": "They say money can't buy happiness… really?\nOn dit que l'argent ne fait pas le bonheur… vraiment ?\n\nQuran 102:1-2 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nAl-Tafsir al-Muyassar · al-Bukhari 6446\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Quran #Islam #Muslim #QuranRecitation\n",
+   "video": {
+    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-11-ghina-en-tiktok.mp4"
+   },
+   "youtube": null,
+   "notes": [],
+   "match": [
+    "theme:tiktok/short-11"
+   ]
+  },
   {
    "id": "theme/2026-12-10-matin",
    "kind": "theme",
