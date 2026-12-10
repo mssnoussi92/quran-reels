@@ -1214,6 +1214,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-10": {
+   "label": "« مخيّر ولا مسيّر؟ », short 3 : كلمة من حرفين («لو»)",
+   "videos": {
+    "facebook": "qadar/short-3",
+    "instagram": "qadar/short-3",
+    "youtube": "qadar/short-3"
+   },
+   "at": "2026-12-10T14:41:08+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1204065212290875",
+     "url": "https://www.facebook.com/reel/1204065212290875/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.08690999999998894,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "17943906789400291",
+     "url": "https://www.instagram.com/reel/DgxZOhhB__b/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.252563976999994,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "gwtzNWZLpJI",
+     "url": "https://youtube.com/shorts/gwtzNWZLpJI",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
