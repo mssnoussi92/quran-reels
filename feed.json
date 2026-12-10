@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-09T16:51:12+00:00",
+ "updated": "2026-12-10T08:48:10+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-10-matin",
+   "kind": "theme",
+   "key": "theme:2026-12-10-matin",
+   "day": "2026-12-10",
+   "time": "10:00",
+   "created": "2026-12-10T08:48:09+00:00",
+   "title": "They say a believer never gets sad… really? · بيقولوا: المؤمن ما يزعلش… بجد؟",
+   "passage": "« بس ربنا قال » 4 : بيقولوا: المؤمن ما يزعلش… بجد؟ (la croyance, écran partagé)",
+   "label": "They say a believer never gets sad… really? · بيقولوا: المؤمن ما يزعلش… بجد؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1822562216307997/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DgwwXL-TKII/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/5nAd827Wupo",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "بيقولوا: المؤمن ما يزعلش… بجد؟ · They say a believer never gets sad… really?",
+    "description": "المؤمن ما يزعلش؟ النبي ﷺ عينه دمعت يوم ما ابنه إبراهيم مات (البخاري 1303)، ويعقوب اشتكى حزنه لربنا (يوسف 86).\n\nA believer never gets sad? The Prophet ﷺ wept when his son Ibrahim died (Bukhari 1303), and Jacob complained of his grief to Allah (Yusuf 86).\n\nبس ربنا قال · 4 · But Allah Said · 4\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Sahih al-Bukhari 1303 · https://sunnah.com/bukhari:1303\n• Surah Yusuf (12:86) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/12/86\n• Meaning after Al-Tafsir al-Muyassar (12:86) · https://quran.com/12:86/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الحزن #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_يوسف",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-4-huzn.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-4-huzn-cover.jpg",
+    "url": "https://youtube.com/shorts/5nAd827Wupo"
+   },
+   "notes": [],
+   "match": [
+    "theme:accroches/short-4"
+   ]
+  },
   {
    "id": "daily/2026-12-09-evening",
    "kind": "daily",
@@ -1751,108 +1797,6 @@
    "notes": [],
    "match": [
     "slot:2026-11-26/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-11-25",
-   "kind": "theme",
-   "key": "theme:2026-11-25",
-   "day": "2026-11-25",
-   "time": "18:00",
-   "created": "2026-11-25T16:49:14+00:00",
-   "title": "They offered him money… he refused · عرضوا عليه فلوس… ورفض!",
-   "passage": "Dhul-Qarnayn, short 2 : l'argent refusé",
-   "label": "They offered him money… he refused · عرضوا عليه فلوس… ورفض!",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1820639179245155/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgK_VGcBTGq/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/xhGOrAO-Cjo",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "عرضوا عليه فلوس… ورفض!\nThey offered him money… he refused\n\nرفض الفلوس: اللي ربنا إداهولي أحسن.\nHe refused the money: what my Lord has given me is better.\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n#القناعة #القرآن_الكريم #ذو_القرنين #Quran #قصص_القرآن\n",
-   "video": {
-    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qarnayn/qarnayn-short-2-tribute-tiktok.mp4"
-   },
-   "youtube": {
-    "title": "عرضوا عليه فلوس… ورفض! · They offered him money… he refused",
-    "description": "قوم بين جبلين عرضوا على ذي القرنين فلوس عشان يبني لهم سد من يأجوج ومأجوج. رفض الفلوس: اللي ربنا إداهولي أحسن… وطلب منهم قوتهم، وبنى معاهم.\n\nA people living between two mountains offered Dhul-Qarnayn a tribute to build a barrier against Gog and Magog. He refused the money: what my Lord has given me is better. He asked for their hands instead, and built it with them.\n\nذو القرنين · الجزء ٢ من ٣ · Dhul-Qarnayn · part 2/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Surah Al-Kahf (18:93-95) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/93-95\n\nFootage: Pixabay (AttilaPergel) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#القناعة #القرآن_الكريم #ذو_القرنين #Quran #قصص_القرآن",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qarnayn/qarnayn-short-2-tribute-cut.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qarnayn/qarnayn-short-2-tribute-cover.jpg",
-    "url": "https://youtube.com/shorts/xhGOrAO-Cjo"
-   },
-   "notes": [],
-   "match": [
-    "theme:qarnayn/short-2"
-   ]
-  },
-  {
-   "id": "daily/2026-11-25-morning",
-   "kind": "daily",
-   "key": "2026-11-25/morning",
-   "day": "2026-11-25",
-   "time": "07:30",
-   "created": "2026-11-26T09:42:15+00:00",
-   "title": "98:1-5 · Surah Al-Bayyinah · سورة البينة",
-   "passage": "98:1-5",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/29352074384449212/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgJ37jNp_Z1/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok (brouillon)",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/aMjdvY1p5-0",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة البينة (98:1-5)\n\nلَمْ يَكُنِ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ وَٱلْمُشْرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأْتِيَهُمُ ٱلْبَيِّنَةُ ﴿١﴾\nرَسُولٌ مِّنَ ٱللَّهِ يَتْلُوا۟ صُحُفًا مُّطَهَّرَةً ﴿٢﴾\nفِيهَا كُتُبٌ قَيِّمَةٌ ﴿٣﴾\nوَمَا تَفَرَّقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَةُ ﴿٤﴾\nوَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ ﴿٥﴾\n\nتلاوة: توفيق الصايغ · الترجمة: Sahih International · معاني الكلمات: التفسير الميسر، مجمع الملك فهد\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_البينة #جزء_عم #توفيق_الصايغ #تفسير_القرآن\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-25-morning-098_001-005.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-25-morning-098_001-005-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة البينة · Surah Al-Bayyinah (98:1-5)",
-    "description": "سورة البينة · Surah Al-Bayyinah (98:1-5)\n\nلَمْ يَكُنِ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ وَٱلْمُشْرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأْتِيَهُمُ ٱلْبَيِّنَةُ ﴿١﴾\n1. Those who disbelieved among the People of the Scripture and the polytheists were not to be parted [from misbelief] until there came to them clear evidence\n\nرَسُولٌ مِّنَ ٱللَّهِ يَتْلُوا۟ صُحُفًا مُّطَهَّرَةً ﴿٢﴾\n2. A Messenger from Allāh, reciting purified scriptures\n\nفِيهَا كُتُبٌ قَيِّمَةٌ ﴿٣﴾\n3. Within which are correct writings [i.e., rulings and laws].\n\nوَمَا تَفَرَّقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَةُ ﴿٤﴾\n4. Nor did those who were given the Scripture become divided until after there had come to them clear evidence.\n\nوَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ ﴿٥﴾\n5. And they were not commanded except to worship Allāh, [being] sincere to Him in religion, inclining to truth, and to establish prayer and to give zakāh. And that is the correct religion.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAlBayyinah #سورة_البينة #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-25-morning-098_001-005-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-11-25/morning"
    ]
   }
  ]

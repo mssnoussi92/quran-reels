@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-10-matin",
+ "created": "2026-12-10T08:48:09+00:00",
+ "key": "theme:2026-12-10-matin",
+ "day": "2026-12-10",
+ "time": "10:00",
+ "title": "They say a believer never gets sad… really? · بيقولوا: المؤمن ما يزعلش… بجد؟",
+ "passage": "« بس ربنا قال » 4 : بيقولوا: المؤمن ما يزعلش… بجد؟ (la croyance, écran partagé)",
+ "label": "They say a believer never gets sad… really? · بيقولوا: المؤمن ما يزعلش… بجد؟",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1822562216307997/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DgwwXL-TKII/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/5nAd827Wupo",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "بيقولوا: المؤمن ما يزعلش… بجد؟ · They say a believer never gets sad… really?",
+  "description": "المؤمن ما يزعلش؟ النبي ﷺ عينه دمعت يوم ما ابنه إبراهيم مات (البخاري 1303)، ويعقوب اشتكى حزنه لربنا (يوسف 86).\n\nA believer never gets sad? The Prophet ﷺ wept when his son Ibrahim died (Bukhari 1303), and Jacob complained of his grief to Allah (Yusuf 86).\n\nبس ربنا قال · 4 · But Allah Said · 4\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih al-Bukhari 1303 · https://sunnah.com/bukhari:1303\n• Surah Yusuf (12:86) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/12/86\n• Meaning after Al-Tafsir al-Muyassar (12:86) · https://quran.com/12:86/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الحزن #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_يوسف",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-4-huzn.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-4-huzn-cover.jpg",
+  "url": "https://youtube.com/shorts/5nAd827Wupo"
+ },
+ "match": [
+  "theme:accroches/short-4"
+ ],
+ "notes": []
+}
