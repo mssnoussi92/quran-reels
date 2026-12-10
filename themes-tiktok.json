@@ -179,6 +179,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-10": {
+   "label": "Le pilote des accroches : « They say money can't buy happiness… really? » (« بس ربنا قال » 2 en anglais)",
+   "videos": {
+    "tiktok": "tiktok/short-11"
+   },
+   "at": "2026-12-10T09:43:13+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7717608546669463574",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
