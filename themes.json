@@ -1270,6 +1270,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-11": {
+   "label": "« آية وحكايتها » 4 : 24:22, le pardon à un proche",
+   "videos": {
+    "facebook": "ayah/short-4",
+    "instagram": "ayah/short-4",
+    "youtube": "ayah/short-4"
+   },
+   "at": "2026-12-11T14:41:12+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1951692786192849",
+     "url": "https://www.facebook.com/reel/1951692786192849/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.12654220999996824,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18022196939975912",
+     "url": "https://www.instagram.com/reel/Dgz-NGzsOKM/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.535365325999976,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "jOO4V53gR3A",
+     "url": "https://youtube.com/shorts/jOO4V53gR3A",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
