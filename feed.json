@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-10T16:54:41+00:00",
+ "updated": "2026-12-11T08:49:58+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-11-morning",
+   "kind": "daily",
+   "key": "2026-12-11/morning",
+   "day": "2026-12-11",
+   "time": "10:00",
+   "created": "2026-12-11T08:49:57+00:00",
+   "title": "18:21-21 · Surah Al-Kahf · سورة الكهف",
+   "passage": "18:21-21",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1167840512609910/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DgzVWXuB7oj/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/JRdxaeY0N24",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 5/36\nسورة الكهف · Surah Al-Kahf (18:21)\n\nوَكَذَٰلِكَ أَعْثَرْنَا عَلَيْهِمْ لِيَعْلَمُوٓا۟ أَنَّ وَعْدَ ٱللَّهِ حَقٌّ وَأَنَّ ٱلسَّاعَةَ لَا رَيْبَ فِيهَآ إِذْ يَتَنَـٰزَعُونَ بَيْنَهُمْ أَمْرَهُمْ ۖ فَقَالُوا۟ ٱبْنُوا۟ عَلَيْهِم بُنْيَـٰنًا ۖ رَّبُّهُمْ أَعْلَمُ بِهِمْ ۚ قَالَ ٱلَّذِينَ غَلَبُوا۟ عَلَىٰٓ أَمْرِهِمْ لَنَتَّخِذَنَّ عَلَيْهِم مَّسْجِدًا ﴿٢١﴾\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الكهف #يوم_الجمعة #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-11-morning-018_021-021.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-11-morning-018_021-021.mp4"
+   },
+   "youtube": {
+    "title": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 5/36 · سورة الكهف · Surah Al-Kahf (18:21)",
+    "description": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 5/36\nسورة الكهف · Surah Al-Kahf (18:21)\n\nوَكَذَٰلِكَ أَعْثَرْنَا عَلَيْهِمْ لِيَعْلَمُوٓا۟ أَنَّ وَعْدَ ٱللَّهِ حَقٌّ وَأَنَّ ٱلسَّاعَةَ لَا رَيْبَ فِيهَآ إِذْ يَتَنَـٰزَعُونَ بَيْنَهُمْ أَمْرَهُمْ ۖ فَقَالُوا۟ ٱبْنُوا۟ عَلَيْهِم بُنْيَـٰنًا ۖ رَّبُّهُمْ أَعْلَمُ بِهِمْ ۚ قَالَ ٱلَّذِينَ غَلَبُوا۟ عَلَىٰٓ أَمْرِهِمْ لَنَتَّخِذَنَّ عَلَيْهِم مَّسْجِدًا ﴿٢١﴾\n21. And similarly, We caused them to be found that they [who found them] would know that the promise of Allāh is truth and that of the Hour there is no doubt. [That was] when they disputed among themselves about their affair and [then] said, \"Construct over them a structure. Their Lord is most knowing about them.\" Said those who prevailed in the matter, \"We will surely take [for ourselves] over them a masjid.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Jumuah #SurahAlKahf #سورة_الكهف #القرآن_الكريم #يوم_الجمعة #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-11-morning-018_021-021.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-11/morning"
+   ]
+  },
   {
    "id": "daily/2026-12-10-evening",
    "kind": "daily",
@@ -1835,93 +1881,6 @@
    "notes": [],
    "match": [
     "slot:2026-11-27/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-11-26",
-   "kind": "theme",
-   "key": "theme:2026-11-26",
-   "day": "2026-11-26",
-   "time": "18:00",
-   "created": "2026-11-26T16:46:58+00:00",
-   "title": "He built the barrier… and said: not from me · بنى السد… وقال: مش مني!",
-   "passage": "Dhul-Qarnayn, short 3 : le barrage",
-   "label": "He built the barrier… and said: not from me · بنى السد… وقال: مش مني!",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1681822340262974/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgNj2U4Ktam/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/EbRv-YmRLZM",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "بنى السد… وقال: مش مني!\nHe built the barrier… and said: not from me\n\nولما خلص، ذو القرنين قال: ده رحمة من ربي.\nAnd when it stood, Dhul-Qarnayn said: this is a mercy from my Lord.\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n#يأجوج_ومأجوج #القرآن_الكريم #ذو_القرنين #Quran #قصص_القرآن\n",
-   "video": {
-    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qarnayn/qarnayn-short-3-barrier-tiktok.mp4"
-   },
-   "youtube": {
-    "title": "بنى السد… وقال: مش مني! · He built the barrier… and said: not from me",
-    "description": "قطع حديد بين جبلين، ونار، ونحاس دايب: سد محدش قدر يطلع عليه ولا يخرمه. ولما خلص، ذو القرنين قال: ده رحمة من ربي. النجاح رحمة… ومفيش حاجة دايمة غير ربنا.\n\nBlocks of iron between two mountains, fire, molten copper: a barrier no one could climb or pierce. And when it stood, Dhul-Qarnayn said: this is a mercy from my Lord. Success is a mercy, and nothing lasts but God.\n\nذو القرنين · الجزء ٣ من ٣ · Dhul-Qarnayn · part 3/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Surah Al-Kahf (18:96-98) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/96-98\n\nFootage: Pixabay (FlickrVideos) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#يأجوج_ومأجوج #القرآن_الكريم #ذو_القرنين #Quran #قصص_القرآن",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qarnayn/qarnayn-short-3-barrier-cut.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qarnayn/qarnayn-short-3-barrier-cover.jpg",
-    "url": "https://youtube.com/shorts/EbRv-YmRLZM"
-   },
-   "notes": [],
-   "match": [
-    "theme:qarnayn/short-3"
-   ]
-  },
-  {
-   "id": "daily/2026-11-26-morning",
-   "kind": "daily",
-   "key": "2026-11-26/morning",
-   "day": "2026-11-26",
-   "time": "07:30",
-   "created": "2026-11-26T08:59:05+00:00",
-   "title": "98:6-8 · Surah Al-Bayyinah · سورة البينة",
-   "passage": "98:6-8",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgMueIrAvJH/",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة البينة (98:6-8)\n\nإِنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ وَٱلْمُشْرِكِينَ فِى نَارِ جَهَنَّمَ خَـٰلِدِينَ فِيهَآ ۚ أُو۟لَـٰٓئِكَ هُمْ شَرُّ ٱلْبَرِيَّةِ ﴿٦﴾\nإِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ أُو۟لَـٰٓئِكَ هُمْ خَيْرُ ٱلْبَرِيَّةِ ﴿٧﴾\nجَزَآؤُهُمْ عِندَ رَبِّهِمْ جَنَّـٰتُ عَدْنٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَآ أَبَدًا ۖ رَّضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ ۚ ذَٰلِكَ لِمَنْ خَشِىَ رَبَّهُۥ ﴿٨﴾\n\nتلاوة: محمد صديق المنشاوي · الترجمة: Sahih International · معاني الكلمات: التفسير الميسر، مجمع الملك فهد\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_البينة #جزء_عم #المنشاوي #تفسير_القرآن\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-26-morning-098_006-008.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-26-morning-098_006-008-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة البينة · Surah Al-Bayyinah (98:6-8)",
-    "description": "سورة البينة · Surah Al-Bayyinah (98:6-8)\n\nإِنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ وَٱلْمُشْرِكِينَ فِى نَارِ جَهَنَّمَ خَـٰلِدِينَ فِيهَآ ۚ أُو۟لَـٰٓئِكَ هُمْ شَرُّ ٱلْبَرِيَّةِ ﴿٦﴾\n6. Indeed, they who disbelieved among the People of the Scripture and the polytheists will be in the fire of Hell, abiding eternally therein. Those are the worst of creatures.\n\nإِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ أُو۟لَـٰٓئِكَ هُمْ خَيْرُ ٱلْبَرِيَّةِ ﴿٧﴾\n7. Indeed, they who have believed and done righteous deeds - those are the best of creatures.\n\nجَزَآؤُهُمْ عِندَ رَبِّهِمْ جَنَّـٰتُ عَدْنٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَآ أَبَدًا ۖ رَّضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ ۚ ذَٰلِكَ لِمَنْ خَشِىَ رَبَّهُۥ ﴿٨﴾\n8. Their reward with their Lord will be gardens of perpetual residence beneath which rivers flow, wherein they will abide forever, Allāh being pleased with them and they with Him. That is for whoever has feared his Lord.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAlBayyinah #سورة_البينة #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-26-morning-098_006-008-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-11-26/morning"
    ]
   }
  ]
