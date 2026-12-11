@@ -61,7 +61,8 @@
     "al-kahf/18:11-14",
     "al-kahf/18:15-16",
     "al-kahf/18:17-18",
-    "al-kahf/18:19-20"
+    "al-kahf/18:19-20",
+    "al-kahf/18:21-21"
    ]
   }
  },
@@ -1584,6 +1585,37 @@
     "reciter": "sayegh",
     "video": "youtube/002_250-250.mp4"
    }
+  },
+  "2026-12-11/morning": {
+   "queue": "kahf",
+   "item": "al-kahf/18:21-21",
+   "passage": "18:21-21",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1167840512609910",
+     "url": "https://www.facebook.com/reel/1167840512609910/",
+     "error": null,
+     "at": "2026-12-11T08:49:19+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18108426869341022",
+     "url": "https://www.instagram.com/reel/DgzVWXuB7oj/",
+     "error": null,
+     "at": "2026-12-11T08:49:19+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "JRdxaeY0N24",
+     "url": "https://youtube.com/shorts/JRdxaeY0N24",
+     "error": null,
+     "at": "2026-12-11T08:49:51+00:00"
+    }
+   },
+   "reciter": "sayegh",
+   "background": "dawn",
+   "seconds": 37.0
   }
  },
  "removed": [
