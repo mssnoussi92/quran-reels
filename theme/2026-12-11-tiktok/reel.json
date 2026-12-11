@@ -1,0 +1,27 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-11-tiktok",
+ "created": "2026-12-11T09:43:32+00:00",
+ "key": "theme:2026-12-11-tiktok",
+ "day": "2026-12-11",
+ "time": "11:00",
+ "title": "Every day I say: I'll start tomorrow… · Chaque jour je me dis : je commence demain…",
+ "passage": "Le pilote des accroches : « Every day I say: I'll start tomorrow… » (« بس ربنا قال » 3 en anglais)",
+ "label": "Every day I say: I'll start tomorrow… · Chaque jour je me dis : je commence demain…",
+ "results": [
+  {
+   "name": "TikTok",
+   "url": null,
+   "label": "brouillon, non publié"
+  }
+ ],
+ "tiktok": "Every day I say: I'll start tomorrow…\nChaque jour je me dis : je commence demain…\n\nQuran 90:4 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nTafsir as-Sa'di · Al-Tafsir al-Muyassar\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Quran #Islam #Muslim #QuranRecitation\n",
+ "video": {
+  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-12-kabad-en-tiktok.mp4"
+ },
+ "youtube": null,
+ "match": [
+  "theme:tiktok/short-12"
+ ],
+ "notes": []
+}
