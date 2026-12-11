@@ -197,6 +197,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-11": {
+   "label": "Le pilote des accroches : « Every day I say: I'll start tomorrow… » (« بس ربنا قال » 3 en anglais)",
+   "videos": {
+    "tiktok": "tiktok/short-12"
+   },
+   "at": "2026-12-11T09:42:59+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7717979462167775254",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
