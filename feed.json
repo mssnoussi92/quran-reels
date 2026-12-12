@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-11T16:51:33+00:00",
+ "updated": "2026-12-12T08:48:32+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-12-matin",
+   "kind": "theme",
+   "key": "theme:2026-12-12-matin",
+   "day": "2026-12-12",
+   "time": "10:00",
+   "created": "2026-12-12T08:48:31+00:00",
+   "title": "The last news you forwarded… were you sure? · افتكر آخر خبر بعته… كنت متأكد منه؟",
+   "passage": "« بس ربنا قال » 5 : جرّب: افتكر آخر خبر بعته… كنت متأكد منه؟ (le défi, typographie animée)",
+   "label": "The last news you forwarded… were you sure? · افتكر آخر خبر بعته… كنت متأكد منه؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1595304855696070/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg158BMui1l/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/Yfko9_PC398",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "افتكر آخر خبر بعته… كنت متأكد منه؟ · The last news you forwarded… were you sure?",
+    "description": "خبر واحد… اتغيّر في كل مرة اتبعت. وربنا قال في سورة الحجرات (49:6): قبل ما تصدّق أو تبعت… اتأكد.\n\nOne piece of news… changed every time it was forwarded. In Surah Al-Hujurat (49:6): before you believe it or forward it, check.\n\nبس ربنا قال · 5 · But Allah Said · 5\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah Al-Hujurat (49:6) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/49/6\n• Meaning after Al-Tafsir al-Muyassar (49:6) · https://quran.com/49:6/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الشائعات #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_الحجرات",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-5-tabayyun.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-5-tabayyun-cover.jpg",
+    "url": "https://youtube.com/shorts/Yfko9_PC398"
+   },
+   "notes": [],
+   "match": [
+    "theme:accroches/short-5"
+   ]
+  },
   {
    "id": "daily/2026-12-11-evening",
    "kind": "daily",
@@ -1904,108 +1950,6 @@
    "notes": [],
    "match": [
     "slot:2026-11-28/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-11-27",
-   "kind": "theme",
-   "key": "theme:2026-11-27",
-   "day": "2026-11-27",
-   "time": "13:00",
-   "created": "2026-11-27T11:47:45+00:00",
-   "title": "She told him: you've been left… and the answer came down · قالتله: سابك… فنزل الرد",
-   "passage": "« آية وحكايتها » 2 : الضحى",
-   "label": "She told him: you've been left… and the answer came down · قالتله: سابك… فنزل الرد",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/4426367764174531/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgPmcGkqbXG/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/xTnhF-CsHy0",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "قالتله: سابك… فنزل الرد\nShe told him: you've been left… and the answer came down\n\nواحدة قالت للنبي ﷺ: اللي بيجيلك سابك. والرد ما جاش منه: نزلت سورة.\nA woman told the Prophet ﷺ: the one who comes to you has left you. The answer did not come from him: a surah came down.\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n#سورة_الضحى #القرآن_الكريم #آية_وحكايتها #Quran #جبر_الخواطر\n",
-   "video": {
-    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-ayah/ayah-short-2-duha-tiktok.mp4"
-   },
-   "youtube": {
-    "title": "قالتله: سابك… فنزل الرد · She told him: you've been left… and the answer came down",
-    "description": "النبي ﷺ كان تعبان ليلتين تلاتة… فجت واحدة تشمت وتقوله: اللي بيجيلك سابك. والرد ما جاش منه: نزلت سورة. اتأخر عليك… بس ما سابكش.\n\nThe Prophet ﷺ had been ill for two or three nights when a woman came to gloat: the one who comes to you has left you. The answer did not come from him: a surah came down. Late does not mean left.\n\nآية وحكايتها · ٢ · A Verse and Its Story · 2\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Sahih al-Bukhari 4950 (told in the narration's own words) · https://sunnah.com/bukhari:4950\n• Surah Ad-Duhaa (93:1-5) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/93/1-5\n• Meaning after Al-Tafsir al-Muyassar (93:3) · https://quran.com/93:3/tafsirs/ar-tafsir-muyassar\n• Meaning after Al-Tafsir al-Muyassar (93:4) · https://quran.com/93:4/tafsirs/ar-tafsir-muyassar\n• Surah Ad-Duhaa (93:6-8) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/93/6-8\n• Meaning after Al-Tafsir al-Muyassar (93:6) · https://quran.com/93:6/tafsirs/ar-tafsir-muyassar\n• Meaning after Al-Tafsir al-Muyassar (93:7) · https://quran.com/93:7/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (93:8) · https://quran.com/93:8/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (bellergy) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#سورة_الضحى #القرآن_الكريم #آية_وحكايتها #Quran #جبر_الخواطر",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-ayah/ayah-short-2-duha.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-ayah/ayah-short-2-duha-cover.jpg",
-    "url": "https://youtube.com/shorts/xTnhF-CsHy0"
-   },
-   "notes": [],
-   "match": [
-    "theme:ayah/short-2"
-   ]
-  },
-  {
-   "id": "daily/2026-11-27-morning",
-   "kind": "daily",
-   "key": "2026-11-27/morning",
-   "day": "2026-11-27",
-   "time": "07:30",
-   "created": "2026-11-27T06:28:20+00:00",
-   "title": "18:19-20 · Surah Al-Kahf · سورة الكهف",
-   "passage": "18:19-20",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/28422446494027556/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgPBEwupl3T/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok (brouillon)",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/JEhTa2--NAM",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة الكهف يوم الجمعة · 4 من 36\nسورة الكهف (18:19-20)\n\nوَكَذَٰلِكَ بَعَثْنَـٰهُمْ لِيَتَسَآءَلُوا۟ بَيْنَهُمْ ۚ قَالَ قَآئِلٌ مِّنْهُمْ كَمْ لَبِثْتُمْ ۖ قَالُوا۟ لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ ۚ قَالُوا۟ رَبُّكُمْ أَعْلَمُ بِمَا لَبِثْتُمْ فَٱبْعَثُوٓا۟ أَحَدَكُم بِوَرِقِكُمْ هَـٰذِهِۦٓ إِلَى ٱلْمَدِينَةِ فَلْيَنظُرْ أَيُّهَآ أَزْكَىٰ طَعَامًا فَلْيَأْتِكُم بِرِزْقٍ مِّنْهُ وَلْيَتَلَطَّفْ وَلَا يُشْعِرَنَّ بِكُمْ أَحَدًا ﴿١٩﴾\nإِنَّهُمْ إِن يَظْهَرُوا۟ عَلَيْكُمْ يَرْجُمُوكُمْ أَوْ يُعِيدُوكُمْ فِى مِلَّتِهِمْ وَلَن تُفْلِحُوٓا۟ إِذًا أَبَدًا ﴿٢٠﴾\n\nتلاوة: صلاح البدير · الترجمة: Sahih International · معاني الكلمات: التفسير الميسر، مجمع الملك فهد\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الكهف #يوم_الجمعة #صلاح_البدير #تفسير_القرآن\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-27-morning-018_019-020.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-27-morning-018_019-020-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 4/36 · سورة الكهف · Surah Al-Kahf (18:19-20)",
-    "description": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 4/36\nسورة الكهف · Surah Al-Kahf (18:19-20)\n\nوَكَذَٰلِكَ بَعَثْنَـٰهُمْ لِيَتَسَآءَلُوا۟ بَيْنَهُمْ ۚ قَالَ قَآئِلٌ مِّنْهُمْ كَمْ لَبِثْتُمْ ۖ قَالُوا۟ لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ ۚ قَالُوا۟ رَبُّكُمْ أَعْلَمُ بِمَا لَبِثْتُمْ فَٱبْعَثُوٓا۟ أَحَدَكُم بِوَرِقِكُمْ هَـٰذِهِۦٓ إِلَى ٱلْمَدِينَةِ فَلْيَنظُرْ أَيُّهَآ أَزْكَىٰ طَعَامًا فَلْيَأْتِكُم بِرِزْقٍ مِّنْهُ وَلْيَتَلَطَّفْ وَلَا يُشْعِرَنَّ بِكُمْ أَحَدًا ﴿١٩﴾\n19. And similarly, We awakened them that they might question one another. Said a speaker from among them, \"How long have you remained [here]?\" They said, \"We have remained a day or part of a day.\" They said, \"Your Lord is most knowing of how long you remained. So send one of you with this silver coin of yours to the city and let him look to which is the best of food and bring you provision from it and let him be cautious. And let no one be aware of you.\n\nإِنَّهُمْ إِن يَظْهَرُوا۟ عَلَيْكُمْ يَرْجُمُوكُمْ أَوْ يُعِيدُوكُمْ فِى مِلَّتِهِمْ وَلَن تُفْلِحُوٓا۟ إِذًا أَبَدًا ﴿٢٠﴾\n20. Indeed, if they come to know of you, they will stone you or return you to their religion. And never would you succeed, then - ever.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #Jumuah #SurahAlKahf #سورة_الكهف #القرآن_الكريم #يوم_الجمعة #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-27-morning-018_019-020-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-11-27/morning"
    ]
   }
  ]

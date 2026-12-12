@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-12-matin",
+ "created": "2026-12-12T08:48:31+00:00",
+ "key": "theme:2026-12-12-matin",
+ "day": "2026-12-12",
+ "time": "10:00",
+ "title": "The last news you forwarded… were you sure? · افتكر آخر خبر بعته… كنت متأكد منه؟",
+ "passage": "« بس ربنا قال » 5 : جرّب: افتكر آخر خبر بعته… كنت متأكد منه؟ (le défi, typographie animée)",
+ "label": "The last news you forwarded… were you sure? · افتكر آخر خبر بعته… كنت متأكد منه؟",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1595304855696070/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/Dg158BMui1l/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/Yfko9_PC398",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "افتكر آخر خبر بعته… كنت متأكد منه؟ · The last news you forwarded… were you sure?",
+  "description": "خبر واحد… اتغيّر في كل مرة اتبعت. وربنا قال في سورة الحجرات (49:6): قبل ما تصدّق أو تبعت… اتأكد.\n\nOne piece of news… changed every time it was forwarded. In Surah Al-Hujurat (49:6): before you believe it or forward it, check.\n\nبس ربنا قال · 5 · But Allah Said · 5\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Surah Al-Hujurat (49:6) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/49/6\n• Meaning after Al-Tafsir al-Muyassar (49:6) · https://quran.com/49:6/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الشائعات #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_الحجرات",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-5-tabayyun.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-5-tabayyun-cover.jpg",
+  "url": "https://youtube.com/shorts/Yfko9_PC398"
+ },
+ "match": [
+  "theme:accroches/short-5"
+ ],
+ "notes": []
+}
