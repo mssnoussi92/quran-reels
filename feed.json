@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-12T09:43:45+00:00",
+ "updated": "2026-12-12T14:46:38+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-12",
+   "kind": "theme",
+   "key": "theme:2026-12-12",
+   "day": "2026-12-12",
+   "time": "16:00",
+   "created": "2026-12-12T14:46:37+00:00",
+   "title": "1,000 years before microscopes, the Quran described you · قبل الميكروسكوب بألف سنة… القرآن وصف شكلك",
+   "passage": "« سنريهم آياتنا » 4 : l'embryon",
+   "label": "1,000 years before microscopes, the Quran described you · قبل الميكروسكوب بألف سنة… القرآن وصف شكلك",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1686474563176066/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg2i32YO56S/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/ux9QFONrY9U",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "قبل الميكروسكوب بألف سنة… القرآن وصف شكلك · 1,000 years before microscopes, the Quran described you",
+    "description": "من أيام أرسطو والعلما فاكرين الجنين دم بيتجمد زي اللبن، ومحدش كان يقدر يشوف شكله وهو تلاتة مللي. والقرآن سمّى المرحلة دي بكلمة واحدة: علقة. وابن كثير وصفها من أكتر من ستمية سنة.\n\nSince Aristotle, scholars thought the embryo was blood setting like milk; no one could see its shape at four weeks, three millimetres long. The Quran named that stage with one word: 'alaqa. Ibn Kathir, six centuries ago, described it.\n\nسنريهم آياتنا · ٤ · We Will Show Them Our Signs · 4\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Aristote, De la génération des animaux, IVᵉ siècle av. J.-C., -350 · https://embryo.asu.edu/pages/generation-animals-aristotle-0\n• Zacharias Janssen (attribué), Cornelis Drebbel, Les premiers microscopes composés, Pays-Bas et Londres, années 1590-1620 (première description datée : Boreel, 1619), 1619 · https://en.wikipedia.org/wiki/Timeline_of_microscope_technology\n• R. O'Rahilly, F. Müller, Developmental Stages in Human Embryos, stade 11, Carnegie Institution of Washington, 1987 · https://embryology.med.unsw.edu.au/embryology/index.php/Carnegie_stage_11\n• Surah Al-Mu'minun (23:12-14) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/23/12-14\n• Meaning after Tafsir Ibn Kathir (23:14) · https://quran.com/23:14/tafsirs/ar-tafsir-ibn-kathir\n• Meaning after Al-Tafsir al-Muyassar (23:14) · https://quran.com/23:14/tafsirs/ar-tafsir-muyassar\n• Ibn Kathir, Ismaïl ibn Kathir, auteur du Tafsir, mort à Damas, 774 H / 1373, 1373 · https://en.wikipedia.org/wiki/Ibn_Kathir\n• Surah Fussilat (41:53) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/41/53\n• Meaning after Al-Tafsir al-Muyassar (41:53) · https://quran.com/41:53/tafsirs/ar-tafsir-muyassar\n\nImages: NASA, ESA, S. Beckwith (STScI), HUDF Team (CC BY 4.0) · Ambience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#خلق_الإنسان #القرآن_الكريم #سنريهم_آياتنا #Quran #الجنين",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-4-womb.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-4-womb-cover.jpg",
+    "url": "https://youtube.com/shorts/ux9QFONrY9U"
+   },
+   "notes": [],
+   "match": [
+    "theme:signs/short-4"
+   ]
+  },
   {
    "id": "theme/2026-12-12-tiktok",
    "kind": "theme",
