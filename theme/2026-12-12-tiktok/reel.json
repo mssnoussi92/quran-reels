@@ -1,0 +1,27 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-12-tiktok",
+ "created": "2026-12-12T09:43:44+00:00",
+ "key": "theme:2026-12-12-tiktok",
+ "day": "2026-12-12",
+ "time": "11:00",
+ "title": "They say a believer never gets sad… really? · On dit qu'un croyant n'est jamais triste… vraiment ?",
+ "passage": "Le pilote des accroches : « They say a believer never gets sad… really? » (« بس ربنا قال » 4 en anglais)",
+ "label": "They say a believer never gets sad… really? · On dit qu'un croyant n'est jamais triste… vraiment ?",
+ "results": [
+  {
+   "name": "TikTok",
+   "url": null,
+   "label": "brouillon, non publié"
+  }
+ ],
+ "tiktok": "They say a believer never gets sad… really?\nOn dit qu'un croyant n'est jamais triste… vraiment ?\n\nQuran 12:86 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nal-Bukhari 1303 · Al-Tafsir al-Muyassar\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Quran #Islam #Muslim #QuranRecitation\n",
+ "video": {
+  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-13-huzn-en-tiktok.mp4"
+ },
+ "youtube": null,
+ "match": [
+  "theme:tiktok/short-13"
+ ],
+ "notes": []
+}
