@@ -215,6 +215,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-12": {
+   "label": "Le pilote des accroches : « They say a believer never gets sad… really? » (« بس ربنا قال » 4 en anglais)",
+   "videos": {
+    "tiktok": "tiktok/short-13"
+   },
+   "at": "2026-12-12T09:43:07+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7718350694419679254",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
