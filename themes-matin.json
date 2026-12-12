@@ -223,6 +223,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-12": {
+   "label": "« بس ربنا قال » 5 : جرّب: افتكر آخر خبر بعته… كنت متأكد منه؟ (le défi, typographie animée)",
+   "videos": {
+    "facebook": "accroches/short-5",
+    "instagram": "accroches/short-5",
+    "youtube": "accroches/short-5"
+   },
+   "at": "2026-12-12T08:44:01+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1595304855696070",
+     "url": "https://www.facebook.com/reel/1595304855696070/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.12132356399999367,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18349064197260530",
+     "url": "https://www.instagram.com/reel/Dg158BMui1l/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.004733345999995,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "Yfko9_PC398",
+     "url": "https://youtube.com/shorts/Yfko9_PC398",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
