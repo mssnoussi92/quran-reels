@@ -1326,6 +1326,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-12": {
+   "label": "« سنريهم آياتنا » 4 : l'embryon",
+   "videos": {
+    "facebook": "signs/short-4",
+    "instagram": "signs/short-4",
+    "youtube": "signs/short-4"
+   },
+   "at": "2026-12-12T14:41:14+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1686474563176066",
+     "url": "https://www.facebook.com/reel/1686474563176066/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.1272647099999915,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "17911049322670679",
+     "url": "https://www.instagram.com/reel/Dg2i32YO56S/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.81594199899999,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "ux9QFONrY9U",
+     "url": "https://youtube.com/shorts/ux9QFONrY9U",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
