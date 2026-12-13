@@ -48,7 +48,8 @@
     "dua/2:201-201",
     "dua/2:250-250",
     "dua/2:285-285",
-    "dua/2:286-286"
+    "dua/2:286-286",
+    "dua/3:8-9"
    ]
   },
   "kahf-first-ten": {
@@ -1701,6 +1702,48 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/002_286-286.mp4"
+   }
+  },
+  "2026-12-13/evening": {
+   "queue": "themes",
+   "item": "dua/3:8-9",
+   "passage": "3:8-9",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1190954570054710",
+     "url": "https://www.facebook.com/reel/1190954570054710/",
+     "error": null,
+     "at": "2026-12-13T16:46:49+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18145509745722810",
+     "url": "https://www.instagram.com/reel/Dg5VhweuMs-/",
+     "error": null,
+     "at": "2026-12-13T16:46:49+00:00"
+    },
+    "tiktok": {
+     "status": "draft",
+     "id": "v_inbox_file~v2.7718830844542191638",
+     "url": null,
+     "error": null,
+     "at": "2026-12-13T16:46:49+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "cNL3gZHi_KA",
+     "url": "https://youtube.com/shorts/cNL3gZHi_KA",
+     "error": null,
+     "at": "2026-12-13T16:49:55+00:00"
+    }
+   },
+   "reciter": "fares_abbad",
+   "background": "night",
+   "seconds": 29.9,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/003_008-009.mp4"
    }
   }
  },
