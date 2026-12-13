@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-13T14:44:26+00:00",
+ "updated": "2026-12-13T16:50:02+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-13-evening",
+   "kind": "daily",
+   "key": "2026-12-13/evening",
+   "day": "2026-12-13",
+   "time": "18:00",
+   "created": "2026-12-13T16:50:01+00:00",
+   "title": "3:8-9 · Surah Ali 'Imran · سورة آل عمران",
+   "passage": "3:8-9",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1190954570054710/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg5VhweuMs-/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "brouillon, non publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/cNL3gZHi_KA",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 8/38\nسورة آل عمران · Surah Ali 'Imran (3:8-9)\n\nرَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ ﴿٨﴾\nرَبَّنَآ إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوْمٍ لَّا رَيْبَ فِيهِ ۚ إِنَّ ٱللَّهَ لَا يُخْلِفُ ٱلْمِيعَادَ ﴿٩﴾\n\nRecitation: Fares Abbad · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_آل_عمران #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-13-evening-003_008-009.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-13-evening-003_008-009-youtube.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 8/38 · سورة آل عمران · Surah Ali 'Imran (3:8-9)",
+    "description": "آيات الدعاء · Supplications from the Quran · 8/38\nسورة آل عمران · Surah Ali 'Imran (3:8-9)\n\nرَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ ﴿٨﴾\n8. [Who say], \"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.\n\nرَبَّنَآ إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوْمٍ لَّا رَيْبَ فِيهِ ۚ إِنَّ ٱللَّهَ لَا يُخْلِفُ ٱلْمِيعَادَ ﴿٩﴾\n9. Our Lord, surely You will gather the people for a Day about which there is no doubt. Indeed, Allāh does not fail in His promise.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahAliImran #سورة_آل_عمران #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-13-evening-003_008-009-youtube.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-13/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-13",
    "kind": "theme",
