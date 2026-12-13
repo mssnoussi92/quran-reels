@@ -1382,6 +1382,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-13": {
+   "label": "« بس ربنا قال » 6 : كل حاجة جت فوق دماغك مرة واحدة؟ (94:5-6)",
+   "videos": {
+    "facebook": "bonhomme/short-6",
+    "instagram": "bonhomme/short-6",
+    "youtube": "bonhomme/short-6"
+   },
+   "at": "2026-12-13T14:41:04+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1859010892039311",
+     "url": "https://www.facebook.com/reel/1859010892039311/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.20523447000002193,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18164003611511236",
+     "url": "https://www.instagram.com/reel/Dg5Hj-bP63m/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.697983985999997,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "1CgpklWW3-g",
+     "url": "https://youtube.com/shorts/1CgpklWW3-g",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
