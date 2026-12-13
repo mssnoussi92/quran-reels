@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-13T08:48:51+00:00",
+ "updated": "2026-12-13T09:44:01+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-13-tiktok",
+   "kind": "theme",
+   "key": "theme:2026-12-13-tiktok",
+   "day": "2026-12-13",
+   "time": "11:00",
+   "created": "2026-12-13T09:44:01+00:00",
+   "title": "Try this: think of the last news you forwarded… were you sure of it? · Essaie : pense à la dernière info que tu as transférée… tu en étais sûr ?",
+   "passage": "Le pilote des accroches : « Try this: think of the last news you forwarded… were you sure of it? » (« بس ربنا قال » 5 en anglais)",
+   "label": "Try this: think of the last news you forwarded… were you sure of it? · Essaie : pense à la dernière info que tu as transférée… tu en étais sûr ?",
+   "reciter": "",
+   "results": [
+    {
+     "name": "TikTok",
+     "url": null,
+     "label": "brouillon, non publié"
+    }
+   ],
+   "tiktok": "Try this: think of the last news you forwarded… were you sure of it?\nEssaie : pense à la dernière info que tu as transférée… tu en étais sûr ?\n\nQuran 49:6 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nAl-Tafsir al-Muyassar\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Quran #Islam #Muslim #QuranRecitation\n",
+   "video": {
+    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-14-tabayyun-en-tiktok.mp4"
+   },
+   "youtube": null,
+   "notes": [],
+   "match": [
+    "theme:tiktok/short-14"
+   ]
+  },
   {
    "id": "theme/2026-12-13-matin",
    "kind": "theme",
