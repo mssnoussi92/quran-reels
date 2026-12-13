@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-13-matin",
+ "created": "2026-12-13T08:48:50+00:00",
+ "key": "theme:2026-12-13-matin",
+ "day": "2026-12-13",
+ "time": "10:00",
+ "title": "Two weeks comparing… still no choice · بقالي أسبوعين بقارن… ولسه ما اخترتش",
+ "passage": "« والنبي ﷺ علّمنا » 2 : أنا بقالي أسبوعين بقارن… ولسه ما اخترتش. (l'aveu, écran partagé)",
+ "label": "Two weeks comparing… still no choice · بقالي أسبوعين بقارن… ولسه ما اخترتش",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/2697340154013671/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/Dg4e3iLt3Q_/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/c5cAfWrdY3U",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "بقالي أسبوعين بقارن… ولسه ما اخترتش · Two weeks comparing… still no choice",
+  "description": "محتار بين اختيارين؟ النبي ﷺ علّمنا الاستخارة: ركعتين ودعاء، واطلب من ربنا يختارلك (البخاري 1166).\n\nTorn between two choices? The Prophet ﷺ taught istikhara: two rak'ahs and a du'a, asking Allah to choose for you (Bukhari 1166).\n\nوالنبي ﷺ علّمنا · 2 · The Prophet ﷺ Taught Us · 2\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih al-Bukhari 1166 · https://sunnah.com/bukhari:1166\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الاستخارة #القرآن_الكريم #والنبي_علمنا #Quran #صحيح_البخاري",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nabi/nabi-short-2-istikhara.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nabi/nabi-short-2-istikhara-cover.jpg",
+  "url": "https://youtube.com/shorts/c5cAfWrdY3U"
+ },
+ "match": [
+  "theme:nabi/short-2"
+ ],
+ "notes": []
+}

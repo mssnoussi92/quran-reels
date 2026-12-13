@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-12T18:35:23+00:00",
+ "updated": "2026-12-13T08:48:51+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-13-matin",
+   "kind": "theme",
+   "key": "theme:2026-12-13-matin",
+   "day": "2026-12-13",
+   "time": "10:00",
+   "created": "2026-12-13T08:48:50+00:00",
+   "title": "Two weeks comparing… still no choice · بقالي أسبوعين بقارن… ولسه ما اخترتش",
+   "passage": "« والنبي ﷺ علّمنا » 2 : أنا بقالي أسبوعين بقارن… ولسه ما اخترتش. (l'aveu, écran partagé)",
+   "label": "Two weeks comparing… still no choice · بقالي أسبوعين بقارن… ولسه ما اخترتش",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/2697340154013671/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg4e3iLt3Q_/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/c5cAfWrdY3U",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "بقالي أسبوعين بقارن… ولسه ما اخترتش · Two weeks comparing… still no choice",
+    "description": "محتار بين اختيارين؟ النبي ﷺ علّمنا الاستخارة: ركعتين ودعاء، واطلب من ربنا يختارلك (البخاري 1166).\n\nTorn between two choices? The Prophet ﷺ taught istikhara: two rak'ahs and a du'a, asking Allah to choose for you (Bukhari 1166).\n\nوالنبي ﷺ علّمنا · 2 · The Prophet ﷺ Taught Us · 2\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Sahih al-Bukhari 1166 · https://sunnah.com/bukhari:1166\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الاستخارة #القرآن_الكريم #والنبي_علمنا #Quran #صحيح_البخاري",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nabi/nabi-short-2-istikhara.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nabi/nabi-short-2-istikhara-cover.jpg",
+    "url": "https://youtube.com/shorts/c5cAfWrdY3U"
+   },
+   "notes": [],
+   "match": [
+    "theme:nabi/short-2"
+   ]
+  },
   {
    "id": "daily/2026-12-12-evening",
    "kind": "daily",
@@ -1973,108 +2019,6 @@
    "notes": [],
    "match": [
     "slot:2026-11-29/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-11-28",
-   "kind": "theme",
-   "key": "theme:2026-11-28",
-   "day": "2026-11-28",
-   "time": "13:00",
-   "created": "2026-11-28T11:47:25+00:00",
-   "title": "Even Einstein got this wrong · حتى أينشتاين غلط فيها",
-   "passage": "« سنريهم آياتنا » 2 : le cosmos",
-   "label": "Even Einstein got this wrong · حتى أينشتاين غلط فيها",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/2363242284436545/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgSLLXlBuxf/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/M0OXqSSC4Vo",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "حتى أينشتاين غلط فيها\nEven Einstein got this wrong\n\nطب آية نزلت من ١٤٠٠ سنة قالت إيه عن السما؟\nWhat does a verse revealed fourteen centuries ago say about the sky?\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n#الكون #القرآن_الكريم #سنريهم_آياتنا #Quran #سورة_الذاريات\n",
-   "video": {
-    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-2-universe-tiktok.mp4"
-   },
-   "youtube": {
-    "title": "حتى أينشتاين غلط فيها · Even Einstein got this wrong",
-    "description": "أكتر من ألفين سنة وأذكى العقول متأكدة إن الكون ثابت، وحتى أينشتاين سنة ١٩١٧ عدّل معادلاته عشان يفضل ثابت. وسنة ١٩٢٩ هابل شاف المجرات بتبعد. طب آية نزلت من ١٤٠٠ سنة قالت إيه عن السما؟\n\nFor more than two thousand years the greatest minds were sure the universe never changes; in 1917 even Einstein adjusted his equations to keep it still. In 1929, Hubble saw the galaxies moving away. What does a verse revealed fourteen centuries ago say about the sky?\n\nسنريهم آياتنا · ٢ · We Will Show Them Our Signs · 2\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Albert Einstein, Kosmologische Betrachtungen zur allgemeinen Relativitätstheorie, Sitzungsberichte der Preußischen Akademie der Wissenschaften, 1917 · https://en.wikipedia.org/wiki/Einstein%27s_static_universe\n• Aristote, Du ciel (De caelo), livre I, traduction J. L. Stocks, MIT Classics, -350 · https://classics.mit.edu/Aristotle/heavens.2.ii.html\n• Ptolémée, Almageste, Alexandrie, vers 150, 150 · https://en.wikipedia.org/wiki/Almagest\n• Edwin Hubble, A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae, Proceedings of the National Academy of Sciences 15: 168-173, 1929 · https://ui.adsabs.harvard.edu/abs/1929PNAS...15..168H/abstract\n• Surah Adh-Dhariyat (51:47-49) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/51/47-49\n• Meaning after Al-Tafsir al-Muyassar (51:47) · https://quran.com/51:47/tafsirs/ar-tafsir-muyassar\n• Surah Fussilat (41:53) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/41/53\n• Meaning after Tafsir as-Sa'di (51:47) · https://quran.com/51:47/tafsirs/ar-tafseer-al-saddi\n\nImages: NASA, ESA, S. Beckwith (STScI), HUDF Team (CC BY 4.0), NASA, ESA, CSA, STScI (CC BY 4.0) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#الكون #القرآن_الكريم #سنريهم_آياتنا #Quran #سورة_الذاريات",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-2-universe.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-2-universe-cover.jpg",
-    "url": "https://youtube.com/shorts/M0OXqSSC4Vo"
-   },
-   "notes": [],
-   "match": [
-    "theme:signs/short-2"
-   ]
-  },
-  {
-   "id": "daily/2026-11-28-morning",
-   "kind": "daily",
-   "key": "2026-11-28/morning",
-   "day": "2026-11-28",
-   "time": "07:30",
-   "created": "2026-11-28T06:22:12+00:00",
-   "title": "97:1-5 · Surah Al-Qadr · سورة القدر",
-   "passage": "97:1-5",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1829802838230679/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgRl2FAzbnL/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok (brouillon)",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/n7HbmAcPD2w",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة القدر (97:1-5)\n\nإِنَّآ أَنزَلْنَـٰهُ فِى لَيْلَةِ ٱلْقَدْرِ ﴿١﴾\nوَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ ﴿٢﴾\nلَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ ﴿٣﴾\nتَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ ﴿٤﴾\nسَلَـٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ ﴿٥﴾\n\nتلاوة: فارس عباد · الترجمة: Sahih International · معاني الكلمات: التفسير الميسر، مجمع الملك فهد\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_القدر #جزء_عم #فارس_عباد #تفسير_القرآن\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-28-morning-097_001-005.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-28-morning-097_001-005-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة القدر · Surah Al-Qadr (97:1-5)",
-    "description": "سورة القدر · Surah Al-Qadr (97:1-5)\n\nإِنَّآ أَنزَلْنَـٰهُ فِى لَيْلَةِ ٱلْقَدْرِ ﴿١﴾\n1. Indeed, We sent it [i.e., the Qur’ān] down during the Night of Decree.\n\nوَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ ﴿٢﴾\n2. And what can make you know what is the Night of Decree?\n\nلَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ ﴿٣﴾\n3. The Night of Decree is better than a thousand months.\n\nتَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ ﴿٤﴾\n4. The angels and the Spirit [i.e., Gabriel] descend therein by permission of their Lord for every matter.\n\nسَلَـٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ ﴿٥﴾\n5. Peace it is until the emergence of dawn.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAlQadr #سورة_القدر #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-28-morning-097_001-005-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-11-28/morning"
    ]
   }
  ]
