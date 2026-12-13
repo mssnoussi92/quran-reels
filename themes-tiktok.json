@@ -233,6 +233,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-13": {
+   "label": "Le pilote des accroches : « Try this: think of the last news you forwarded… were you sure of it? » (« بس ربنا قال » 5 en anglais)",
+   "videos": {
+    "tiktok": "tiktok/short-14"
+   },
+   "at": "2026-12-13T09:43:19+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7718721858455242774",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
