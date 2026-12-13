@@ -279,6 +279,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-13": {
+   "label": "« والنبي ﷺ علّمنا » 2 : أنا بقالي أسبوعين بقارن… ولسه ما اخترتش. (l'aveu, écran partagé)",
+   "videos": {
+    "facebook": "nabi/short-2",
+    "instagram": "nabi/short-2",
+    "youtube": "nabi/short-2"
+   },
+   "at": "2026-12-13T08:45:30+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2697340154013671",
+     "url": "https://www.facebook.com/reel/2697340154013671/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.15570946100000072,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18232317445336704",
+     "url": "https://www.instagram.com/reel/Dg4e3iLt3Q_/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.00525442499999,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "c5cAfWrdY3U",
+     "url": "https://youtube.com/shorts/c5cAfWrdY3U",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
