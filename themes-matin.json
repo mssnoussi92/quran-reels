@@ -335,6 +335,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-14": {
+   "label": "« فيه ناس كده » 1 : الحسود وصل!! (le pilote)",
+   "videos": {
+    "facebook": "nas/short-1",
+    "instagram": "nas/short-1",
+    "youtube": "nas/short-1"
+   },
+   "at": "2026-12-14T08:44:14+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1154427413661407",
+     "url": "https://www.facebook.com/reel/1154427413661407/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.11488285500001894,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18141283405636900",
+     "url": "https://www.instagram.com/reel/Dg7Dm73hed_/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 61.88565498,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "2_A8JmAv1Uc",
+     "url": "https://youtube.com/shorts/2_A8JmAv1Uc",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
