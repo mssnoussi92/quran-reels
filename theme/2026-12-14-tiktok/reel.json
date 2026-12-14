@@ -1,0 +1,27 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-14-tiktok",
+ "created": "2026-12-14T09:43:48+00:00",
+ "key": "theme:2026-12-14-tiktok",
+ "day": "2026-12-14",
+ "time": "11:00",
+ "title": "I've been comparing for two weeks… and still haven't chosen. · Ça fait deux semaines que je compare… et je n'ai toujours pas choisi.",
+ "passage": "Le pilote des accroches : « I've been comparing for two weeks… and still haven't chosen. » (« والنبي ﷺ علّمنا » 2 en anglais)",
+ "label": "I've been comparing for two weeks… and still haven't chosen. · Ça fait deux semaines que je compare… et je n'ai toujours pas choisi.",
+ "results": [
+  {
+   "name": "TikTok",
+   "url": null,
+   "label": "brouillon, non publié"
+  }
+ ],
+ "tiktok": "I've been comparing for two weeks… and still haven't chosen.\nÇa fait deux semaines que je compare… et je n'ai toujours pas choisi.\n\nal-Bukhari 1166\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Quran #Islam #Muslim #QuranRecitation\n",
+ "video": {
+  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-15-istikhara-en-tiktok.mp4"
+ },
+ "youtube": null,
+ "match": [
+  "theme:tiktok/short-15"
+ ],
+ "notes": []
+}
