@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-14-matin",
+ "created": "2026-12-14T08:50:15+00:00",
+ "key": "theme:2026-12-14-matin",
+ "day": "2026-12-14",
+ "time": "10:00",
+ "title": "The envier is here!! · الحسود وصل!!",
+ "passage": "« فيه ناس كده » 1 : الحسود وصل!! (le pilote)",
+ "label": "The envier is here!! · الحسود وصل!!",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1154427413661407/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/Dg7Dm73hed_/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/2_A8JmAv1Uc",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "الحسود وصل!! · The envier is here!!",
+  "description": "الحسود وصل الشارع… وكل ما يبص على حاجة تبوظ! بنهزّر، بس العين حق (صحيح مسلم 2188)، ومفيش حاجة بتسبق القدر. ومش كل مصيبة عين، ولا حد «وشّه نحس» (صحيح البخاري 5754). والحماية في سورة الفلق (113).\n\nThe envier walks into the street… and everything he looks at breaks! A joke, but the evil eye is real (Sahih Muslim 2188), and nothing outruns the decree. Not every misfortune is the eye, and nobody is “a jinx” (Sahih al-Bukhari 5754). The protection is in Surah al-Falaq (113).\n\nفيه ناس كده · 1 · Some People · 1\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih Muslim 2188 · https://sunnah.com/muslim:2188\n• Sahih al-Bukhari 5754 · https://sunnah.com/bukhari:5754\n• Jami' at-Tirmidhi 2058 (told in the narration's own words) · https://sunnah.com/tirmidhi:2058\n• Surah Al-Falaq (113:1-5) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/113/1-5\n• Meaning after Al-Tafsir al-Muyassar (113:5) · https://quran.com/113:5/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (113:5) · https://quran.com/113:5/tafsirs/ar-tafseer-al-saddi\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الحسد #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_الفلق",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-1-hasud.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-1-hasud-cover.jpg",
+  "url": "https://youtube.com/shorts/2_A8JmAv1Uc"
+ },
+ "match": [
+  "theme:nas/short-1"
+ ],
+ "notes": []
+}
