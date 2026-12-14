@@ -1438,6 +1438,43 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-14": {
+   "label": "« تخيّل لو… » : le film (42:27, 10:11, 28:71-73, 17:11)",
+   "videos": {
+    "facebook": "takhayyal-9x16/film",
+    "youtube": "takhayyal/film"
+   },
+   "at": "2026-12-14T14:41:23+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2525126864680636",
+     "url": "https://www.facebook.com/reel/2525126864680636/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.12019302900000639,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "wdEIF5LDyUE",
+     "url": "https://www.youtube.com/watch?v=wdEIF5LDyUE",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
