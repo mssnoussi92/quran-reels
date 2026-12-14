@@ -251,6 +251,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-14": {
+   "label": "Le pilote des accroches : « I've been comparing for two weeks… and still haven't chosen. » (« والنبي ﷺ علّمنا » 2 en anglais)",
+   "videos": {
+    "tiktok": "tiktok/short-15"
+   },
+   "at": "2026-12-14T09:43:16+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7719092770060945430",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
