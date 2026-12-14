@@ -1,0 +1,41 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-14",
+ "created": "2026-12-14T14:47:29+00:00",
+ "key": "theme:2026-12-14",
+ "day": "2026-12-14",
+ "time": "16:00",
+ "title": "Imagine all your wishes came true… the Quran answered · تخيّل لو كل أمنياتك اتحققت… القرآن جاوب",
+ "passage": "« تخيّل لو… » : le film (42:27, 10:11, 28:71-73, 17:11)",
+ "label": "Imagine all your wishes came true… the Quran answered · تخيّل لو كل أمنياتك اتحققت… القرآن جاوب",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/2525126864680636/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/watch?v=wdEIF5LDyUE",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "تخيّل لو كل أمنياتك اتحققت… القرآن جاوب · Imagine all your wishes came true… the Quran answered",
+  "description": "تخيّل لو كل حاجة بتتمناها اتحققت فورًا: فلوس من غير حساب، كل دعوة بتقولها وإنت متعصّب، وليل ما بيخلصش. هاني جرّب التلاتة… والقرآن كان قايل هيحصل إيه (42:27 · 10:11 · 17:11 · 28:71-73).\n\nImagine everything you wish for came true at once: money without count, every prayer said in anger, a night that never ends. Hany tried all three… and the Quran had already said what would happen (42:27 · 10:11 · 17:11 · 28:71-73).\n\nChapters:\n0:00 تخيّل لو… · Imagine if…\n0:14 لو بقيت غني فجأة · If you suddenly got rich\n1:13 لو دعوة الغضب اتحققت · If your angry prayer came true\n2:18 لو الليل ما خلصش · If the night never ended\n4:19 ليه بنتمنى كده؟ · Why do we wish like this?\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Surah Ash-Shuraa (42:27) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/42/27\n• Surah Yunus (10:11) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/10/11\n• Surah Al-Qasas (28:71-72) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/28/71-72\n• Meaning after Tafsir Ibn Kathir (28:72) · https://quran.com/28:72/tafsirs/ar-tafsir-ibn-kathir\n• Surah Al-Qasas (28:73) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/28/73\n• Meaning after Al-Tafsir al-Muyassar (28:73) · https://quran.com/28:73/tafsirs/ar-tafsir-muyassar\n• Surah Al-Isra (17:11) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/11\n• Meaning after Al-Tafsir al-Muyassar (17:11) · https://quran.com/17:11/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#القرآن_الكريم #تخيل_لو #Quran #تدبر_القرآن",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-film-16x9.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-film-thumbnail-rich.jpg",
+  "url": "https://www.youtube.com/watch?v=wdEIF5LDyUE"
+ },
+ "match": [
+  "theme:takhayyal/film",
+  "theme:takhayyal-9x16/film"
+ ],
+ "notes": []
+}
