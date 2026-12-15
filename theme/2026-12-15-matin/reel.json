@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-15-matin",
+ "created": "2026-12-15T08:50:34+00:00",
+ "key": "theme:2026-12-15-matin",
+ "day": "2026-12-15",
+ "time": "10:00",
+ "title": "Where are you going?! · رايح فين؟!",
+ "passage": "« فيه ناس كده » 2 : رايح فين؟! (الحشري)",
+ "label": "Where are you going?! · رايح فين؟!",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1843945250269745/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/Dg9okhkN368/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/ZuwM4NkfK70",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "رايح فين؟! · Where are you going?!",
+  "description": "الحشري عايز يعرف كل حاجة: رايح فين، وجاي منين، والكيس فيه إيه، ومرتبك كام! بنهزّر، بس من حُسن إسلامك إنك تسيب اللي ملكش فيه (جامع الترمذي 2317، صحّحه الألباني)، واللي بتسمعه وتبص عليه هتتسأل عنه (سورة الإسراء 36).\n\nThe nosy neighbour must know everything: where you're going, where you've been, what's in the bag, what you earn! A joke, but part of the excellence of your Islam is leaving what is none of your business (Jami' at-Tirmidhi 2317, graded sahih by al-Albani), and you will answer for what you listen to and look at (Surah al-Isra 36).\n\nفيه ناس كده · 2 · Some People · 2\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Jami' at-Tirmidhi 2317 · Al-Albani: Sahih · https://sunnah.com/tirmidhi:2317\n• Surah Al-Isra (17:36) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/36\n• Meaning after Al-Tafsir al-Muyassar (17:36) · https://quran.com/17:36/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الفضول #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_الإسراء",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-2-hishari.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-2-hishari-cover.jpg",
+  "url": "https://youtube.com/shorts/ZuwM4NkfK70"
+ },
+ "match": [
+  "theme:nas/short-2"
+ ],
+ "notes": []
+}

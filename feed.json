@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-14T16:50:26+00:00",
+ "updated": "2026-12-15T08:50:35+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-15-matin",
+   "kind": "theme",
+   "key": "theme:2026-12-15-matin",
+   "day": "2026-12-15",
+   "time": "10:00",
+   "created": "2026-12-15T08:50:34+00:00",
+   "title": "Where are you going?! · رايح فين؟!",
+   "passage": "« فيه ناس كده » 2 : رايح فين؟! (الحشري)",
+   "label": "Where are you going?! · رايح فين؟!",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1843945250269745/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg9okhkN368/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/ZuwM4NkfK70",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "رايح فين؟! · Where are you going?!",
+    "description": "الحشري عايز يعرف كل حاجة: رايح فين، وجاي منين، والكيس فيه إيه، ومرتبك كام! بنهزّر، بس من حُسن إسلامك إنك تسيب اللي ملكش فيه (جامع الترمذي 2317، صحّحه الألباني)، واللي بتسمعه وتبص عليه هتتسأل عنه (سورة الإسراء 36).\n\nThe nosy neighbour must know everything: where you're going, where you've been, what's in the bag, what you earn! A joke, but part of the excellence of your Islam is leaving what is none of your business (Jami' at-Tirmidhi 2317, graded sahih by al-Albani), and you will answer for what you listen to and look at (Surah al-Isra 36).\n\nفيه ناس كده · 2 · Some People · 2\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Jami' at-Tirmidhi 2317 · Al-Albani: Sahih · https://sunnah.com/tirmidhi:2317\n• Surah Al-Isra (17:36) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/36\n• Meaning after Al-Tafsir al-Muyassar (17:36) · https://quran.com/17:36/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الفضول #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_الإسراء",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-2-hishari.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-2-hishari-cover.jpg",
+    "url": "https://youtube.com/shorts/ZuwM4NkfK70"
+   },
+   "notes": [],
+   "match": [
+    "theme:nas/short-2"
+   ]
+  },
   {
    "id": "daily/2026-12-14-evening",
    "kind": "daily",
@@ -2098,122 +2144,6 @@
    "notes": [],
    "match": [
     "slot:2026-12-01/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-11-30",
-   "kind": "theme",
-   "key": "theme:2026-11-30",
-   "day": "2026-11-30",
-   "time": "13:00",
-   "created": "2026-11-30T12:25:03+00:00",
-   "title": "The People of the Cave: 3 moments · أصحاب الكهف: ٣ مواقف",
-   "passage": "Les gens de la caverne : le film",
-   "label": "The People of the Cave: 3 moments · أصحاب الكهف: ٣ مواقف",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/2252726132337478/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/watch?v=vaJodaxvBCw",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": {
-    "title": "قصة أصحاب الكهف: 3 مواقف · The story of the People of the Cave: 3 moments",
-    "description": "شباب سابوا مدينتهم بدعوة واحدة، وشمس بتميل عن كهفهم كل يوم، ونومة تلتمية وتسع سنين فاكرينها يوم: القصة اللي في أول سورة الكهف، في تلات مواقف. ربنا بيعمل إيه مع اللي يلجأ له.\n\nYoung men who leave their city with a single prayer, a sun that turns away from their cave every day, and a sleep of three hundred and nine years they took for a day: the story at the start of Surat al-Kahf, in three moments. What God does for those who take refuge in Him.\n\nChapters:\n0:00 تلات مواقف · Three moments\n0:12 أول سورة الكهف · The opening of Surat al-Kahf\n0:42 دعوة في كهف · A prayer in a cave\n1:49 شمس بتميل عنهم · A sun that turned away\n2:57 فاكرينها يوم · They thought it was a day\n4:01 ليه القصة دي؟ · Why this story?\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Sahih Muslim 809a · Reading: Ryadussalihin.org · https://sunnah.com/muslim:809a\n• Surah Al-Kahf (18:9) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/9\n• Meaning after Al-Tafsir al-Muyassar (18:9) · https://quran.com/18:9/tafsirs/ar-tafsir-muyassar\n• Surah Al-Kahf (18:10) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/10\n• Surah Al-Kahf (18:17) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/17\n• Surah Al-Kahf (18:19) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/19\n• Surah Al-Kahf (18:25) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/25\n• Sahih al-Bukhari 6324 · Reading: Abu Malik Ibn Abd'Azeez as-Salafi al-Asqalane · https://sunnah.com/bukhari:6324\n• Surah Al-Kahf (18:21) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/21\n• Meaning after Al-Tafsir al-Muyassar (18:21) · https://quran.com/18:21/tafsirs/ar-tafsir-muyassar\n• Surah Al-Kahf (18:22) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/22\n• Meaning after Tafsir as-Sa'di (18:22) · https://quran.com/18:22/tafsirs/ar-tafseer-al-saddi\n• Surah Al-Kahf (18:26) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/26\n• Meaning after Tafsir as-Sa'di (18:26) · https://quran.com/18:26/tafsirs/ar-tafseer-al-saddi\n• Meaning after Tafsir as-Sa'di (18:21) · https://quran.com/18:21/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (adege, TeeFarm) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#القرآن_الكريم #أصحاب_الكهف #Quran #سورة_الكهف",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-film-16x9.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-film-thumbnail-awake.jpg",
-    "url": "https://www.youtube.com/watch?v=vaJodaxvBCw"
-   },
-   "notes": [],
-   "match": [
-    "theme:kahf/film",
-    "theme:kahf-9x16/film"
-   ]
-  },
-  {
-   "id": "theme/2026-11-30-2",
-   "kind": "theme",
-   "key": "theme:2026-11-30-2",
-   "day": "2026-11-30",
-   "time": "13:00",
-   "created": "2026-11-30T12:25:03+00:00",
-   "title": "How do you think this verse ends? · تفتكر الآية دي خلصت بإيه؟",
-   "passage": "« معاك 5 ثواني » 2 : تفتكر الآية دي خلصت بإيه؟ (5:118)",
-   "label": "How do you think this verse ends? · تفتكر الآية دي خلصت بإيه؟",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgXZWk-Bxfv/",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": null,
-   "notes": [],
-   "match": [
-    "theme:quiz/short-2"
-   ]
-  },
-  {
-   "id": "daily/2026-11-30-morning",
-   "kind": "daily",
-   "key": "2026-11-30/morning",
-   "day": "2026-11-30",
-   "time": "07:30",
-   "created": "2026-11-30T06:27:28+00:00",
-   "title": "96:6-19 · Surah Al-'Alaq · سورة العلق",
-   "passage": "96:6-19",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1664409614610115/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgWv3lLhJgO/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/1_v-W82NPUg",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة العلق (96:6-19)\n\nكَلَّآ إِنَّ ٱلْإِنسَـٰنَ لَيَطْغَىٰٓ ﴿٦﴾\nأَن رَّءَاهُ ٱسْتَغْنَىٰٓ ﴿٧﴾\nإِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ ﴿٨﴾\nأَرَءَيْتَ ٱلَّذِى يَنْهَىٰ ﴿٩﴾\nعَبْدًا إِذَا صَلَّىٰٓ ﴿١٠﴾\nأَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ ﴿١١﴾\nأَوْ أَمَرَ بِٱلتَّقْوَىٰٓ ﴿١٢﴾\nأَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ ﴿١٣﴾\nأَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ ﴿١٤﴾\nكَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ ﴿١٥﴾\nنَاصِيَةٍ كَـٰذِبَةٍ خَاطِئَةٍ ﴿١٦﴾\nفَلْيَدْعُ نَادِيَهُۥ ﴿١٧﴾\nسَنَدْعُ ٱلزَّبَانِيَةَ ﴿١٨﴾\nكَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩ ﴿١٩﴾\n\nتلاوة: توفيق الصايغ · الترجمة: Sahih International · معاني الكلمات: التفسير الميسر، مجمع الملك فهد\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_العلق #جزء_عم #توفيق_الصايغ #تفسير_القرآن\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-30-morning-096_006-019.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-30-morning-096_006-019-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة العلق · Surah Al-'Alaq (96:6-19)",
-    "description": "سورة العلق · Surah Al-'Alaq (96:6-19)\n\nكَلَّآ إِنَّ ٱلْإِنسَـٰنَ لَيَطْغَىٰٓ ﴿٦﴾\n6. No! [But] indeed, man transgresses\n\nأَن رَّءَاهُ ٱسْتَغْنَىٰٓ ﴿٧﴾\n7. Because he sees himself self-sufficient.\n\nإِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ ﴿٨﴾\n8. Indeed, to your Lord is the return.\n\nأَرَءَيْتَ ٱلَّذِى يَنْهَىٰ ﴿٩﴾\n9. Have you seen the one who forbids\n\nعَبْدًا إِذَا صَلَّىٰٓ ﴿١٠﴾\n10. A servant when he prays?\n\nأَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ ﴿١١﴾\n11. Have you seen if he is upon guidance\n\nأَوْ أَمَرَ بِٱلتَّقْوَىٰٓ ﴿١٢﴾\n12. Or enjoins righteousness?\n\nأَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ ﴿١٣﴾\n13. Have you seen if he denies and turns away -\n\nأَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ ﴿١٤﴾\n14. Does he not know that Allāh sees?\n\nكَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ ﴿١٥﴾\n15. No! If he does not desist, We will surely drag him by the forelock\n\nنَاصِيَةٍ كَـٰذِبَةٍ خَاطِئَةٍ ﴿١٦﴾\n16. A lying, sinning forelock.\n\nفَلْيَدْعُ نَادِيَهُۥ ﴿١٧﴾\n17. Then let him call his associates;\n\nسَنَدْعُ ٱلزَّبَانِيَةَ ﴿١٨﴾\n18. We will call the angels of Hell.\n\nكَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩ ﴿١٩﴾\n19. No! Do not obey him. But prostrate and draw near [to Allāh].\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAlAlaq #سورة_العلق #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-11-30-morning-096_006-019-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-11-30/morning"
    ]
   }
  ]
