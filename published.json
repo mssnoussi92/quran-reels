@@ -50,7 +50,8 @@
     "dua/2:285-285",
     "dua/2:286-286",
     "dua/3:8-9",
-    "dua/3:15-17"
+    "dua/3:15-17",
+    "dua/3:38-38"
    ]
   },
   "kahf-first-ten": {
@@ -1784,6 +1785,48 @@
    "reciter": "sayegh",
    "background": "pb-mossy-stream",
    "seconds": 66.8
+  },
+  "2026-12-15/evening": {
+   "queue": "themes",
+   "item": "dua/3:38-38",
+   "passage": "3:38-38",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1170287432530684",
+     "url": "https://www.facebook.com/reel/1170287432530684/",
+     "error": null,
+     "at": "2026-12-15T16:55:33+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "17952913380069512",
+     "url": "https://www.instagram.com/reel/Dg-fDJyhdyz/",
+     "error": null,
+     "at": "2026-12-15T16:55:33+00:00"
+    },
+    "tiktok": {
+     "status": "failed",
+     "id": "v_inbox_file~v2.7719572803392981014",
+     "url": null,
+     "error": "tiktok v_inbox_file~v2.7719572803392981014: still processing after 600 s",
+     "at": "2026-12-15T16:55:33+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "gaFb6UwYHzU",
+     "url": "https://youtube.com/shorts/gaFb6UwYHzU",
+     "error": null,
+     "at": "2026-12-15T16:58:03+00:00"
+    }
+   },
+   "reciter": "budair",
+   "background": "dawn",
+   "seconds": 22.5,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/003_038-038.mp4"
+   }
   }
  },
  "removed": [
