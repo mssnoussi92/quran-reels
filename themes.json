@@ -1475,6 +1475,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-15": {
+   "label": "« تخيّل لو… », short 1 : لو صحيت لقيت نفسك غني؟ (42:27)",
+   "videos": {
+    "facebook": "takhayyal/short-1",
+    "instagram": "takhayyal/short-1",
+    "youtube": "takhayyal/short-1"
+   },
+   "at": "2026-12-15T14:41:12+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1879497243383273",
+     "url": "https://www.facebook.com/reel/1879497243383273/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.1965058899999974,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "17916566778592680",
+     "url": "https://www.instagram.com/reel/Dg-ROUppXcP/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.583038759000004,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "eI1YM4Ij6y4",
+     "url": "https://youtube.com/shorts/eI1YM4Ij6y4",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
