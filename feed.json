@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-15T08:50:35+00:00",
+ "updated": "2026-12-15T14:46:14+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-15",
+   "kind": "theme",
+   "key": "theme:2026-12-15",
+   "day": "2026-12-15",
+   "time": "16:00",
+   "created": "2026-12-15T14:46:13+00:00",
+   "title": "What if you woke up rich? · لو صحيت لقيت نفسك غني؟",
+   "passage": "« تخيّل لو… », short 1 : لو صحيت لقيت نفسك غني؟ (42:27)",
+   "label": "What if you woke up rich? · لو صحيت لقيت نفسك غني؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1879497243383273/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg-ROUppXcP/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/eI1YM4Ij6y4",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "لو صحيت لقيت نفسك غني؟ · What if you woke up rich?",
+    "description": "لو صحيت لقيت نفسك غني… هتفضل زي ما إنت؟ هاني جرّب في خياله، والقرآن جاوب في سورة الشورى (42:27): الرزق بينزل بقدر، من خبير بعباده.\n\nIf you woke up rich… would you stay the same? Hany tried it in his imagination, and the Quran answers in Surah Ash-Shuraa (42:27): provision comes down in measure, from the One who knows His servants.\n\nتخيّل لو… · 1 · Imagine if… · 1\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah Ash-Shuraa (42:27) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/42/27\n• Meaning after Tafsir Ibn Kathir (42:27) · https://quran.com/42:27/tafsirs/ar-tafsir-ibn-kathir\n• Meaning after Al-Tafsir al-Muyassar (42:27) · https://quran.com/42:27/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الرزق #القرآن_الكريم #تخيل_لو #Quran #سورة_الشورى",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-short-1-tharwa.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-short-1-tharwa-cover.jpg",
+    "url": "https://youtube.com/shorts/eI1YM4Ij6y4"
+   },
+   "notes": [],
+   "match": [
+    "theme:takhayyal/short-1"
+   ]
+  },
   {
    "id": "theme/2026-12-15-matin",
    "kind": "theme",
