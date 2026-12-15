@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-15T14:46:14+00:00",
+ "updated": "2026-12-15T16:58:12+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-15-evening",
+   "kind": "daily",
+   "key": "2026-12-15/evening",
+   "day": "2026-12-15",
+   "time": "18:00",
+   "created": "2026-12-15T16:58:11+00:00",
+   "title": "3:38-38 · Surah Ali 'Imran · سورة آل عمران",
+   "passage": "3:38-38",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1170287432530684/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg-fDJyhdyz/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "échec"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/gaFb6UwYHzU",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 10/38\nسورة آل عمران · Surah Ali 'Imran (3:38)\n\nهُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥ ۖ قَالَ رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ﴿٣٨﴾\n\nRecitation: Salah Budair · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_آل_عمران #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-15-evening-003_038-038.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-15-evening-003_038-038-youtube.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 10/38 · سورة آل عمران · Surah Ali 'Imran (3:38)",
+    "description": "آيات الدعاء · Supplications from the Quran · 10/38\nسورة آل عمران · Surah Ali 'Imran (3:38)\n\nهُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥ ۖ قَالَ رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ﴿٣٨﴾\n38. At that, Zechariah called upon his Lord, saying, \"My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahAliImran #سورة_آل_عمران #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-15-evening-003_038-038-youtube.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-15/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-15",
    "kind": "theme",
