@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-16T08:50:19+00:00",
+ "updated": "2026-12-16T14:46:21+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-16",
+   "kind": "theme",
+   "key": "theme:2026-12-16",
+   "day": "2026-12-16",
+   "time": "16:00",
+   "created": "2026-12-16T14:46:20+00:00",
+   "title": "What if your angry prayer came true? · لو دعوة الغضب اتحققت؟",
+   "passage": "« تخيّل لو… », short 2 : لو دعوة الغضب اتحققت؟ (10:11)",
+   "label": "What if your angry prayer came true? · لو دعوة الغضب اتحققت؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1513747794191929/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhA2EaQtsz8/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/K2ei7gJLyfI",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "لو دعوة الغضب اتحققت؟ · What if your angry prayer came true?",
+    "description": "تخيّل لو كل دعوة بتقولها وإنت متعصّب اتحققت… القرآن جاوب في سورة يونس (10:11): ربنا حليم بينا، عارف إننا مش قاصدين.\n\nImagine if every prayer you said in anger came true… The Quran answers in Surah Yunus (10:11): Allah is forbearing with us, He knows we don't mean it.\n\nتخيّل لو… · 2 · Imagine if… · 2\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah Yunus (10:11) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/10/11\n• Meaning after Tafsir Ibn Kathir (10:11) · https://quran.com/10:11/tafsirs/ar-tafsir-ibn-kathir\n• Meaning after Al-Tafsir al-Muyassar (10:11) · https://quran.com/10:11/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الدعاء #القرآن_الكريم #تخيل_لو #Quran #سورة_يونس",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-short-2-daawa.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-short-2-daawa-cover.jpg",
+    "url": "https://youtube.com/shorts/K2ei7gJLyfI"
+   },
+   "notes": [],
+   "match": [
+    "theme:takhayyal/short-2"
+   ]
+  },
   {
    "id": "theme/2026-12-16-matin",
    "kind": "theme",
