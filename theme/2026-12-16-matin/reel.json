@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-16-matin",
+ "created": "2026-12-16T08:50:18+00:00",
+ "key": "theme:2026-12-16-matin",
+ "day": "2026-12-16",
+ "time": "10:00",
+ "title": "On my way!! · جاي حالًا!!",
+ "passage": "« فيه ناس كده » 3 : جاي حالًا!!",
+ "label": "On my way!! · جاي حالًا!!",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/2280115139570068/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DhANTxJNK8g/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/N3eOPxlU0fA",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "جاي حالًا!! · On my way!!",
+  "description": "«أنا في السكة… خمس دقايق!» وهو لسه في السرير. بنهزّر، بس الكدب في الكلام وخُلف الوعد من علامات المنافق (صحيح البخاري 33)، والآية 2 من سورة الصف بتعاتب اللي يقول وما يعملش. اتأخرت؟ قول الحقيقة.\n\n“On my way… five minutes!” and he's still in bed. A joke, but lying when you speak and breaking a promise are among the signs of the hypocrite (Sahih al-Bukhari 33), and verse 2 of Surah as-Saff blames those who say what they do not do. Running late? Say the truth.\n\nفيه ناس كده · 3 · Some People · 3\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih al-Bukhari 33 · https://sunnah.com/bukhari:33\n• Surah As-Saf (61:2) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/61/2\n• Meaning after Al-Tafsir al-Muyassar (61:2) · https://quran.com/61:2/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الصدق #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_الصف",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-3-gayy.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-3-gayy-cover.jpg",
+  "url": "https://youtube.com/shorts/N3eOPxlU0fA"
+ },
+ "match": [
+  "theme:nas/short-3"
+ ],
+ "notes": []
+}

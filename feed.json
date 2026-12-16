@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-15T16:58:12+00:00",
+ "updated": "2026-12-16T08:50:19+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-16-matin",
+   "kind": "theme",
+   "key": "theme:2026-12-16-matin",
+   "day": "2026-12-16",
+   "time": "10:00",
+   "created": "2026-12-16T08:50:18+00:00",
+   "title": "On my way!! · جاي حالًا!!",
+   "passage": "« فيه ناس كده » 3 : جاي حالًا!!",
+   "label": "On my way!! · جاي حالًا!!",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/2280115139570068/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhANTxJNK8g/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/N3eOPxlU0fA",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "جاي حالًا!! · On my way!!",
+    "description": "«أنا في السكة… خمس دقايق!» وهو لسه في السرير. بنهزّر، بس الكدب في الكلام وخُلف الوعد من علامات المنافق (صحيح البخاري 33)، والآية 2 من سورة الصف بتعاتب اللي يقول وما يعملش. اتأخرت؟ قول الحقيقة.\n\n“On my way… five minutes!” and he's still in bed. A joke, but lying when you speak and breaking a promise are among the signs of the hypocrite (Sahih al-Bukhari 33), and verse 2 of Surah as-Saff blames those who say what they do not do. Running late? Say the truth.\n\nفيه ناس كده · 3 · Some People · 3\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Sahih al-Bukhari 33 · https://sunnah.com/bukhari:33\n• Surah As-Saf (61:2) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/61/2\n• Meaning after Al-Tafsir al-Muyassar (61:2) · https://quran.com/61:2/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الصدق #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_الصف",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-3-gayy.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-3-gayy-cover.jpg",
+    "url": "https://youtube.com/shorts/N3eOPxlU0fA"
+   },
+   "notes": [],
+   "match": [
+    "theme:nas/short-3"
+   ]
+  },
   {
    "id": "daily/2026-12-15-evening",
    "kind": "daily",
@@ -2149,98 +2195,6 @@
    "notes": [],
    "match": [
     "slot:2026-12-02/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-12-01",
-   "kind": "theme",
-   "key": "theme:2026-12-01",
-   "day": "2026-12-01",
-   "time": "13:00",
-   "created": "2026-12-01T11:46:12+00:00",
-   "title": "They left their city… and hid in a cave! · سابوا مدينتهم… واستخبّوا في كهف!",
-   "passage": "Les gens de la caverne, short 1 : la fuite",
-   "label": "They left their city… and hid in a cave! · سابوا مدينتهم… واستخبّوا في كهف!",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1660153578849439/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgZ5hboMJ58/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/t280K2R8T34",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": {
-    "title": "سابوا مدينتهم… واستخبّوا في كهف! · They left their city… and hid in a cave!",
-    "description": "شباب سابوا مدينتهم وبيوتهم واستخبّوا في كهف، عشان قومهم كانوا عايزين يجبروهم يعبدوا أصنام. ودخلوا بدعوة واحدة… عملوا اللي عليهم، وطلبوا الباقي من ربنا.\n\nYoung men left their city and their homes to hide in a cave, because their people wanted to force them to worship idols. They went in with a single prayer. They did their part, and asked God for the rest.\n\nأصحاب الكهف · الجزء ١ من ٣ · The People of the Cave · part 1/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Meaning after Al-Tafsir al-Muyassar (18:10) · https://quran.com/18:10/tafsirs/ar-tafsir-muyassar\n• Surah Al-Kahf (18:10) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/10\n• Meaning after Tafsir as-Sa'di (18:10) · https://quran.com/18:10/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (adege) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#الثبات #القرآن_الكريم #أصحاب_الكهف #Quran #قصص_القرآن",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-1-refuge.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-1-refuge-cover.jpg",
-    "url": "https://youtube.com/shorts/t280K2R8T34"
-   },
-   "notes": [],
-   "match": [
-    "theme:kahf/short-1"
-   ]
-  },
-  {
-   "id": "daily/2026-12-01-morning",
-   "kind": "daily",
-   "key": "2026-12-01/morning",
-   "day": "2026-12-01",
-   "time": "07:30",
-   "created": "2026-12-01T06:24:15+00:00",
-   "title": "95:1-8 · Surah At-Tin · سورة التين",
-   "passage": "95:1-8",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1506652851388478/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgZUaRACyCA/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/u6izOeiHT0I",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة التين · Surah At-Tin (95:1-8)\n\nوَٱلتِّينِ وَٱلزَّيْتُونِ ﴿١﴾\nوَطُورِ سِينِينَ ﴿٢﴾\nوَهَـٰذَا ٱلْبَلَدِ ٱلْأَمِينِ ﴿٣﴾\nلَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ ﴿٤﴾\nثُمَّ رَدَدْنَـٰهُ أَسْفَلَ سَـٰفِلِينَ ﴿٥﴾\nإِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ ﴿٦﴾\nفَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ ﴿٧﴾\nأَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَـٰكِمِينَ ﴿٨﴾\n\nRecitation: Fares Abbad · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_التين #جزء_عم #QuranWordsDaily #Quran\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-01-morning-095_001-008.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-01-morning-095_001-008-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة التين · Surah At-Tin (95:1-8)",
-    "description": "سورة التين · Surah At-Tin (95:1-8)\n\nوَٱلتِّينِ وَٱلزَّيْتُونِ ﴿١﴾\n1. By the fig and the olive\n\nوَطُورِ سِينِينَ ﴿٢﴾\n2. And [by] Mount Sinai\n\nوَهَـٰذَا ٱلْبَلَدِ ٱلْأَمِينِ ﴿٣﴾\n3. And [by] this secure city [i.e., Makkah],\n\nلَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ ﴿٤﴾\n4. We have certainly created man in the best of stature;\n\nثُمَّ رَدَدْنَـٰهُ أَسْفَلَ سَـٰفِلِينَ ﴿٥﴾\n5. Then We return him to the lowest of the low,\n\nإِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ ﴿٦﴾\n6. Except for those who believe and do righteous deeds, for they will have a reward uninterrupted.\n\nفَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ ﴿٧﴾\n7. So what yet causes you to deny the Recompense?\n\nأَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَـٰكِمِينَ ﴿٨﴾\n8. Is not Allāh the most just of judges?\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAtTin #سورة_التين #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-01-morning-095_001-008-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-12-01/morning"
    ]
   }
  ]
