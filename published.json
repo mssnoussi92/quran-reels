@@ -1850,10 +1850,10 @@
     },
     "tiktok": {
      "status": "failed",
-     "id": "v_inbox_file~v2.7719943813883693078",
+     "id": "v_inbox_file~v2.7719947767686105110",
      "url": null,
-     "error": "tiktok v_inbox_file~v2.7719943813883693078: still processing after 600 s",
-     "at": "2026-12-16T16:55:14+00:00"
+     "error": "tiktok v_inbox_file~v2.7719947767686105110: still processing after 600 s",
+     "at": "2026-12-16T17:10:14+00:00"
     },
     "youtube": {
      "status": "published",
