@@ -447,6 +447,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-16": {
+   "label": "« فيه ناس كده » 3 : جاي حالًا!!",
+   "videos": {
+    "facebook": "nas/short-3",
+    "instagram": "nas/short-3",
+    "youtube": "nas/short-3"
+   },
+   "at": "2026-12-16T08:45:31+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2280115139570068",
+     "url": "https://www.facebook.com/reel/2280115139570068/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.06339932700001327,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18001812980841002",
+     "url": "https://www.instagram.com/reel/DhANTxJNK8g/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.392282684999998,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "N3eOPxlU0fA",
+     "url": "https://youtube.com/shorts/N3eOPxlU0fA",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
