@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-16T14:46:21+00:00",
+ "updated": "2026-12-16T16:57:54+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-16-evening",
+   "kind": "daily",
+   "key": "2026-12-16/evening",
+   "day": "2026-12-16",
+   "time": "18:00",
+   "created": "2026-12-16T16:57:53+00:00",
+   "title": "3:53-53 · Surah Ali 'Imran · سورة آل عمران",
+   "passage": "3:53-53",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/3437822426408492/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhBD1lFhU2N/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "échec"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/TZ3UEml-TOI",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 11/38\nسورة آل عمران · Surah Ali 'Imran (3:53)\n\nرَبَّنَآ ءَامَنَّا بِمَآ أَنزَلْتَ وَٱتَّبَعْنَا ٱلرَّسُولَ فَٱكْتُبْنَا مَعَ ٱلشَّـٰهِدِينَ ﴿٥٣﴾\n\nRecitation: Fares Abbad · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_آل_عمران #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-16-evening-003_053-053.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-16-evening-003_053-053-youtube.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 11/38 · سورة آل عمران · Surah Ali 'Imran (3:53)",
+    "description": "آيات الدعاء · Supplications from the Quran · 11/38\nسورة آل عمران · Surah Ali 'Imran (3:53)\n\nرَبَّنَآ ءَامَنَّا بِمَآ أَنزَلْتَ وَٱتَّبَعْنَا ٱلرَّسُولَ فَٱكْتُبْنَا مَعَ ٱلشَّـٰهِدِينَ ﴿٥٣﴾\n53. Our Lord, we have believed in what You revealed and have followed the messenger [i.e., Jesus], so register us among the witnesses [to truth].\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahAliImran #سورة_آل_عمران #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-16-evening-003_053-053-youtube.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-16/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-16",
    "kind": "theme",
