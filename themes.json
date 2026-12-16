@@ -1531,6 +1531,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-16": {
+   "label": "« تخيّل لو… », short 2 : لو دعوة الغضب اتحققت؟ (10:11)",
+   "videos": {
+    "facebook": "takhayyal/short-2",
+    "instagram": "takhayyal/short-2",
+    "youtube": "takhayyal/short-2"
+   },
+   "at": "2026-12-16T14:41:14+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1513747794191929",
+     "url": "https://www.facebook.com/reel/1513747794191929/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.1717921810000007,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18003911613028410",
+     "url": "https://www.instagram.com/reel/DhA2EaQtsz8/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.707826582999985,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "K2ei7gJLyfI",
+     "url": "https://youtube.com/shorts/K2ei7gJLyfI",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
