@@ -1587,6 +1587,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-17": {
+   "label": "« تخيّل لو… », short 3 : لو الليل ما خلصش؟ (28:71)",
+   "videos": {
+    "facebook": "takhayyal/short-3",
+    "instagram": "takhayyal/short-3",
+    "youtube": "takhayyal/short-3"
+   },
+   "at": "2026-12-17T14:41:09+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1805998280656693",
+     "url": "https://www.facebook.com/reel/1805998280656693/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.131196435999982,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18192080665411441",
+     "url": "https://www.instagram.com/reel/DhDazWOhNUG/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.39043614800005,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "kotNl2RZnQw",
+     "url": "https://youtube.com/shorts/kotNl2RZnQw",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
