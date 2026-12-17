@@ -1893,10 +1893,10 @@
     },
     "tiktok": {
      "status": "failed",
-     "id": "v_inbox_file~v2.7720315068700985366",
+     "id": "v_inbox_file~v2.7720319640970381334",
      "url": null,
-     "error": "tiktok v_inbox_file~v2.7720315068700985366: still processing after 600 s",
-     "at": "2026-12-17T16:55:51+00:00"
+     "error": "tiktok v_inbox_file~v2.7720319640970381334: still processing after 600 s",
+     "at": "2026-12-17T17:13:22+00:00"
     },
     "youtube": {
      "status": "published",
