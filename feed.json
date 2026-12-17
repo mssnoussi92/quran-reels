@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-16T16:57:54+00:00",
+ "updated": "2026-12-17T08:50:23+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-17-matin",
+   "kind": "theme",
+   "key": "theme:2026-12-17-matin",
+   "day": "2026-12-17",
+   "time": "10:00",
+   "created": "2026-12-17T08:50:22+00:00",
+   "title": "The miser's treating us!! · البخيل عازمنا!!",
+   "passage": "« فيه ناس كده » 4 : البخيل عازمنا!!",
+   "label": "The miser's treating us!! · البخيل عازمنا!!",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/2936219906765074/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhCyH8wvAks/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/T907cbrmUQo",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "البخيل عازمنا!! · The miser's treating us!!",
+    "description": "البخيل قال «الشاي عليّا»… بكيس شاي واحد لتلات كوبايات! بنهزّر، بس كل يوم ملَكين بيدعوا: واحد للي بينفق بالعوض، والتاني على اللي ماسك بالخسارة (صحيح البخاري 1442). والآية 29 من سورة الإسراء بتقول الوسط: لا بخل ولا إسراف.\n\nThe miser said “tea's on me”… with one tea bag for three glasses! A joke, but every day two angels pray: one for the giver, to be repaid, the other against the one who holds back, with loss (Sahih al-Bukhari 1442). And verse 29 of Surah al-Isra gives the middle way: neither stinginess nor waste.\n\nفيه ناس كده · 4 · Some People · 4\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Sahih al-Bukhari 1442 · https://sunnah.com/bukhari:1442\n• Surah Al-Isra (17:29) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/29\n• Meaning after Al-Tafsir al-Muyassar (17:29) · https://quran.com/17:29/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#البخل #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_الإسراء",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-4-bakhil.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-4-bakhil-cover.jpg",
+    "url": "https://youtube.com/shorts/T907cbrmUQo"
+   },
+   "notes": [],
+   "match": [
+    "theme:nas/short-4"
+   ]
+  },
   {
    "id": "daily/2026-12-16-evening",
    "kind": "daily",
@@ -2200,98 +2246,6 @@
    "notes": [],
    "match": [
     "slot:2026-12-03/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-12-02",
-   "kind": "theme",
-   "key": "theme:2026-12-02",
-   "day": "2026-12-02",
-   "time": "13:00",
-   "created": "2026-12-02T11:46:44+00:00",
-   "title": "The sun turned away from them, every day! · الشمس كانت بتميل عنهم!",
-   "passage": "Les gens de la caverne, short 2 : le soleil",
-   "label": "The sun turned away from them, every day! · الشمس كانت بتميل عنهم!",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1201262705794656/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgceaBWMxzf/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/fzvmjy5rQ5I",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": {
-    "title": "الشمس كانت بتميل عنهم! · The sun turned away from them, every day!",
-    "description": "كل يوم الشمس تطلع وتميل عن الكهف اللي الشباب نايمين فيه، وتغرب من غير ما تلمسهم، وهما في مكان واسع والهوا واصلهم. طلبوا رحمة… والإجابة جت حتى في زاوية الشمس.\n\nEvery day the sun rose and turned away from the cave where the young men slept, and set without touching them, while they lay in a wide space where the air kept reaching them. They had asked for mercy, and the answer came even in the angle of the sun.\n\nأصحاب الكهف · الجزء ٢ من ٣ · The People of the Cave · part 2/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Meaning after Al-Tafsir al-Muyassar (18:17) · https://quran.com/18:17/tafsirs/ar-tafsir-muyassar\n• Surah Al-Kahf (18:17) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/18/17\n• Meaning after Tafsir as-Sa'di (18:17) · https://quran.com/18:17/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (TeeFarm) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#الدعاء #القرآن_الكريم #أصحاب_الكهف #Quran #قصص_القرآن",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-2-sunpath.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kahf/kahf-short-2-sunpath-cover.jpg",
-    "url": "https://youtube.com/shorts/fzvmjy5rQ5I"
-   },
-   "notes": [],
-   "match": [
-    "theme:kahf/short-2"
-   ]
-  },
-  {
-   "id": "daily/2026-12-02-morning",
-   "kind": "daily",
-   "key": "2026-12-02/morning",
-   "day": "2026-12-02",
-   "time": "07:30",
-   "created": "2026-12-02T16:56:38+00:00",
-   "title": "94:1-8 · Surah Ash-Sharh · سورة الشرح",
-   "passage": "94:1-8",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1884514272968450/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/Dgb49Vthatp/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/zQZNIoVI_vU",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة الشرح · Surah Ash-Sharh (94:1-8)\n\nأَلَمْ نَشْرَحْ لَكَ صَدْرَكَ ﴿١﴾\nوَوَضَعْنَا عَنكَ وِزْرَكَ ﴿٢﴾\nٱلَّذِىٓ أَنقَضَ ظَهْرَكَ ﴿٣﴾\nوَرَفَعْنَا لَكَ ذِكْرَكَ ﴿٤﴾\nفَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ﴿٥﴾\nإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ﴿٦﴾\nفَإِذَا فَرَغْتَ فَٱنصَبْ ﴿٧﴾\nوَإِلَىٰ رَبِّكَ فَٱرْغَب ﴿٨﴾\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الشرح #جزء_عم #QuranWordsDaily #Quran\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-02-morning-094_001-008.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-02-morning-094_001-008-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة الشرح · Surah Ash-Sharh (94:1-8)",
-    "description": "سورة الشرح · Surah Ash-Sharh (94:1-8)\n\nأَلَمْ نَشْرَحْ لَكَ صَدْرَكَ ﴿١﴾\n1. Did We not expand for you, [O Muḥammad], your breast?\n\nوَوَضَعْنَا عَنكَ وِزْرَكَ ﴿٢﴾\n2. And We removed from you your burden\n\nٱلَّذِىٓ أَنقَضَ ظَهْرَكَ ﴿٣﴾\n3. Which had weighed upon your back\n\nوَرَفَعْنَا لَكَ ذِكْرَكَ ﴿٤﴾\n4. And raised high for you your repute.\n\nفَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ﴿٥﴾\n5. For indeed, with hardship [will be] ease [i.e., relief].\n\nإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ﴿٦﴾\n6. Indeed, with hardship [will be] ease.\n\nفَإِذَا فَرَغْتَ فَٱنصَبْ ﴿٧﴾\n7. So when you have finished [your duties], then stand up [for worship].\n\nوَإِلَىٰ رَبِّكَ فَٱرْغَب ﴿٨﴾\n8. And to your Lord direct [your] longing.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAshSharh #سورة_الشرح #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-02-morning-094_001-008-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-12-02/morning"
    ]
   }
  ]

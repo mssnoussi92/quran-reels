@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-17-matin",
+ "created": "2026-12-17T08:50:22+00:00",
+ "key": "theme:2026-12-17-matin",
+ "day": "2026-12-17",
+ "time": "10:00",
+ "title": "The miser's treating us!! · البخيل عازمنا!!",
+ "passage": "« فيه ناس كده » 4 : البخيل عازمنا!!",
+ "label": "The miser's treating us!! · البخيل عازمنا!!",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/2936219906765074/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DhCyH8wvAks/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/T907cbrmUQo",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "البخيل عازمنا!! · The miser's treating us!!",
+  "description": "البخيل قال «الشاي عليّا»… بكيس شاي واحد لتلات كوبايات! بنهزّر، بس كل يوم ملَكين بيدعوا: واحد للي بينفق بالعوض، والتاني على اللي ماسك بالخسارة (صحيح البخاري 1442). والآية 29 من سورة الإسراء بتقول الوسط: لا بخل ولا إسراف.\n\nThe miser said “tea's on me”… with one tea bag for three glasses! A joke, but every day two angels pray: one for the giver, to be repaid, the other against the one who holds back, with loss (Sahih al-Bukhari 1442). And verse 29 of Surah al-Isra gives the middle way: neither stinginess nor waste.\n\nفيه ناس كده · 4 · Some People · 4\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih al-Bukhari 1442 · https://sunnah.com/bukhari:1442\n• Surah Al-Isra (17:29) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/29\n• Meaning after Al-Tafsir al-Muyassar (17:29) · https://quran.com/17:29/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#البخل #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_الإسراء",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-4-bakhil.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-4-bakhil-cover.jpg",
+  "url": "https://youtube.com/shorts/T907cbrmUQo"
+ },
+ "match": [
+  "theme:nas/short-4"
+ ],
+ "notes": []
+}
