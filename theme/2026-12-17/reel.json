@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-17",
+ "created": "2026-12-17T14:45:56+00:00",
+ "key": "theme:2026-12-17",
+ "day": "2026-12-17",
+ "time": "16:00",
+ "title": "What if the night never ended? · لو الليل ما خلصش؟",
+ "passage": "« تخيّل لو… », short 3 : لو الليل ما خلصش؟ (28:71)",
+ "label": "What if the night never ended? · لو الليل ما خلصش؟",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1805998280656693/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DhDazWOhNUG/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/kotNl2RZnQw",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "لو الليل ما خلصش؟ · What if the night never ended?",
+  "description": "كل يوم بنتمنى الليل يطول… طب لو طال وما خلصش؟ ربنا سأل السؤال ده في سورة القصص (28:71).\n\nEvery morning we wish the night were longer… what if it never ended? Allah asks that very question in Surah Al-Qasas (28:71).\n\nتخيّل لو… · 3 · Imagine if… · 3\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Surah Al-Qasas (28:71) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/28/71\n• Meaning after Tafsir Ibn Kathir (28:71) · https://quran.com/28:71/tafsirs/ar-tafsir-ibn-kathir\n• Meaning after Al-Tafsir al-Muyassar (28:71) · https://quran.com/28:71/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#نعمة_الصبح #القرآن_الكريم #تخيل_لو #Quran #سورة_القصص",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-short-3-sarmad.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-short-3-sarmad-cover.jpg",
+  "url": "https://youtube.com/shorts/kotNl2RZnQw"
+ },
+ "match": [
+  "theme:takhayyal/short-3"
+ ],
+ "notes": []
+}
