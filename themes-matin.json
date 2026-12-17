@@ -503,6 +503,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-17": {
+   "label": "« فيه ناس كده » 4 : البخيل عازمنا!!",
+   "videos": {
+    "facebook": "nas/short-4",
+    "instagram": "nas/short-4",
+    "youtube": "nas/short-4"
+   },
+   "at": "2026-12-17T08:45:14+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2936219906765074",
+     "url": "https://www.facebook.com/reel/2936219906765074/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.15303672299990012,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18094342466273731",
+     "url": "https://www.instagram.com/reel/DhCyH8wvAks/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.53378033900003,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "T907cbrmUQo",
+     "url": "https://youtube.com/shorts/T907cbrmUQo",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
