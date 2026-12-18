@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-18T08:48:57+00:00",
+ "updated": "2026-12-18T14:46:15+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-18",
+   "kind": "theme",
+   "key": "theme:2026-12-18",
+   "day": "2026-12-18",
+   "time": "16:00",
+   "created": "2026-12-18T14:46:14+00:00",
+   "title": "Two words swapped places… why? · كلمتين اتبدّلوا… ليه؟",
+   "passage": "« لاحظت الفرق؟ » 1 : le rizq (6:151 et 17:31)",
+   "label": "Two words swapped places… why? · كلمتين اتبدّلوا… ليه؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/2179947733399438/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhF_qBMg5Ra/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/98mBFlneihc",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "كلمتين اتبدّلوا… ليه؟ · Two words swapped places… why?",
+    "description": "آيتين تقريبًا نفس الكلام، بس كلمتين بدّلوا مكانهم. في الأولى الفقر موجود، فطمّنك إنت الأول؛ وفي التانية الخوف من فقر جاي، فطمّنك عليهم هما الأول. رزقهم على ربنا.\n\nTwo verses, almost the same words: 'We provide for you and them' and 'We provide for them and you'. In the first, poverty is already there; in the second, it is feared. Their provision is on God.\n\nلاحظت الفرق؟ · ١ · Did You Notice the Difference? · 1\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah Al-An'am (6:151) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/6/151\n• Surah Al-Isra (17:31) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/31\n• Meaning after Tafsir Ibn Kathir (6:151) · https://quran.com/6:151/tafsirs/ar-tafsir-ibn-kathir\n• Meaning after Tafsir Ibn Kathir (17:31) · https://quran.com/17:31/tafsirs/ar-tafsir-ibn-kathir\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الرزق #القرآن_الكريم #لاحظت_الفرق #Quran #تدبر_القرآن",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-farq/farq-short-1-rizq.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-farq/farq-short-1-rizq-cover.jpg",
+    "url": "https://youtube.com/shorts/98mBFlneihc"
+   },
+   "notes": [],
+   "match": [
+    "theme:farq/short-1"
+   ]
+  },
   {
    "id": "daily/2026-12-18-morning",
    "kind": "daily",
