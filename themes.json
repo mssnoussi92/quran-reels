@@ -1643,6 +1643,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-18": {
+   "label": "« لاحظت الفرق؟ » 1 : le rizq (6:151 et 17:31)",
+   "videos": {
+    "facebook": "farq/short-1",
+    "instagram": "farq/short-1",
+    "youtube": "farq/short-1"
+   },
+   "at": "2026-12-18T14:41:36+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2179947733399438",
+     "url": "https://www.facebook.com/reel/2179947733399438/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.13688222500002212,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18653904934023755",
+     "url": "https://www.instagram.com/reel/DhF_qBMg5Ra/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.391068992999976,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "98mBFlneihc",
+     "url": "https://youtube.com/shorts/98mBFlneihc",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
