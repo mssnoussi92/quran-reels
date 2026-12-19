@@ -559,6 +559,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-19": {
+   "label": "« فيه ناس كده » 5 : منفوخ على الفاضي!! (المنفوخ)",
+   "videos": {
+    "facebook": "nas/short-5",
+    "instagram": "nas/short-5",
+    "youtube": "nas/short-5"
+   },
+   "at": "2026-12-19T08:45:25+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1145763134942120",
+     "url": "https://www.facebook.com/reel/1145763134942120/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.14997454299987112,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18062091845572722",
+     "url": "https://www.instagram.com/reel/DhH7u-1p_NH/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.68848720599999,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "vBpsI_sTQPc",
+     "url": "https://youtube.com/shorts/vBpsI_sTQPc",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
