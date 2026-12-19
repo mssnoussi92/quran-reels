@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-19-matin",
+ "created": "2026-12-19T08:51:02+00:00",
+ "key": "theme:2026-12-19-matin",
+ "day": "2026-12-19",
+ "time": "10:00",
+ "title": "Puffed up over nothing!! · منفوخ على الفاضي!!",
+ "passage": "« فيه ناس كده » 5 : منفوخ على الفاضي!! (المنفوخ)",
+ "label": "Puffed up over nothing!! · منفوخ على الفاضي!!",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1145763134942120/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DhH7u-1p_NH/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/vBpsI_sTQPc",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "منفوخ على الفاضي!! · Puffed up over nothing!!",
+  "description": "«إنتو عارفين أنا مين؟» وكل كلمة ينفخ أكتر… لحد ما طار فوق الشارع! بنهزّر، بس اللبس الحلو مش كِبر: الكِبر إنك ترفض الحق وتستصغر الناس (صحيح مسلم 91). والآية 37 من سورة الإسراء بتنهى عن مشية المتكبّر.\n\n“Do you know who I am?” and with every word he swells… until he floats over the street! A joke, but dressing well is not arrogance: arrogance is rejecting the truth and looking down on people (Sahih Muslim 91). And verse 37 of Surah al-Isra forbids walking the earth with pride.\n\nفيه ناس كده · 5 · Some People · 5\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih Muslim 91a · https://sunnah.com/muslim:91a\n• Surah Al-Isra (17:37) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/37\n• Meaning after Tafsir as-Sa'di (17:37) · https://quran.com/17:37/tafsirs/ar-tafseer-al-saddi\n• Meaning after Al-Tafsir al-Muyassar (17:37) · https://quran.com/17:37/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#التواضع #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_الإسراء",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-5-manfukh.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-5-manfukh-cover.jpg",
+  "url": "https://youtube.com/shorts/vBpsI_sTQPc"
+ },
+ "match": [
+  "theme:nas/short-5"
+ ],
+ "notes": []
+}

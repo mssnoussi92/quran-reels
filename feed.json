@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-18T16:51:32+00:00",
+ "updated": "2026-12-19T08:51:03+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-19-matin",
+   "kind": "theme",
+   "key": "theme:2026-12-19-matin",
+   "day": "2026-12-19",
+   "time": "10:00",
+   "created": "2026-12-19T08:51:02+00:00",
+   "title": "Puffed up over nothing!! · منفوخ على الفاضي!!",
+   "passage": "« فيه ناس كده » 5 : منفوخ على الفاضي!! (المنفوخ)",
+   "label": "Puffed up over nothing!! · منفوخ على الفاضي!!",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1145763134942120/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhH7u-1p_NH/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/vBpsI_sTQPc",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "منفوخ على الفاضي!! · Puffed up over nothing!!",
+    "description": "«إنتو عارفين أنا مين؟» وكل كلمة ينفخ أكتر… لحد ما طار فوق الشارع! بنهزّر، بس اللبس الحلو مش كِبر: الكِبر إنك ترفض الحق وتستصغر الناس (صحيح مسلم 91). والآية 37 من سورة الإسراء بتنهى عن مشية المتكبّر.\n\n“Do you know who I am?” and with every word he swells… until he floats over the street! A joke, but dressing well is not arrogance: arrogance is rejecting the truth and looking down on people (Sahih Muslim 91). And verse 37 of Surah al-Isra forbids walking the earth with pride.\n\nفيه ناس كده · 5 · Some People · 5\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Sahih Muslim 91a · https://sunnah.com/muslim:91a\n• Surah Al-Isra (17:37) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/37\n• Meaning after Tafsir as-Sa'di (17:37) · https://quran.com/17:37/tafsirs/ar-tafseer-al-saddi\n• Meaning after Al-Tafsir al-Muyassar (17:37) · https://quran.com/17:37/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#التواضع #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_الإسراء",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-5-manfukh.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-5-manfukh-cover.jpg",
+    "url": "https://youtube.com/shorts/vBpsI_sTQPc"
+   },
+   "notes": [],
+   "match": [
+    "theme:nas/short-5"
+   ]
+  },
   {
    "id": "daily/2026-12-18-evening",
    "kind": "daily",
@@ -2246,126 +2292,6 @@
    "notes": [],
    "match": [
     "slot:2026-12-05/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-12-04",
-   "kind": "theme",
-   "key": "theme:2026-12-04",
-   "day": "2026-12-04",
-   "time": "16:00",
-   "created": "2026-12-04T14:46:05+00:00",
-   "title": "They had committed grave sins… and came to ask · عملوا ذنوب كبيرة… وجم يسألوا!",
-   "passage": "« آية وحكايتها » 3 : l'espoir",
-   "label": "They had committed grave sins… and came to ask · عملوا ذنوب كبيرة… وجم يسألوا!",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1029132703580021/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/Dgh8iKLhB9R/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/bNgWygLTrGQ",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": {
-    "title": "عملوا ذنوب كبيرة… وجم يسألوا! · They had committed grave sins… and came to ask",
-    "description": "ناس عملوا ذنوب كبيرة… وجم للنبي ﷺ يسألوا: اللي عملناه ليه كفّارة؟ والآية اللي نزلت لكل واحد شايف إن ذنبه أكبر من إنه يتغفر. ومش معناها اعمل اللي إنت عايزه… معناها: ارجع.\n\nPeople who had committed grave sins came to the Prophet ﷺ and asked: is there any expiation for what we have done? The verse that came down is for everyone who thinks his sin is too great to be forgiven. It does not mean: do as you please. It means: come back.\n\nآية وحكايتها · ٣ · A Verse and Its Story · 3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Sahih al-Bukhari 4810 (told in the narration's own words) · https://sunnah.com/bukhari:4810\n• Surah Az-Zumar (39:53) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/39/53\n• Meaning after Al-Tafsir al-Muyassar (39:53) · https://quran.com/39:53/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (39:53) · https://quran.com/39:53/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (max_bbb) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#رحمة_الله #القرآن_الكريم #آية_وحكايتها #Quran #التوبة",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-ayah/ayah-short-3-hope.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-ayah/ayah-short-3-hope-cover.jpg",
-    "url": "https://youtube.com/shorts/bNgWygLTrGQ"
-   },
-   "notes": [],
-   "match": [
-    "theme:ayah/short-3"
-   ]
-  },
-  {
-   "id": "theme/2026-12-04-tiktok",
-   "kind": "theme",
-   "key": "theme:2026-12-04-tiktok",
-   "day": "2026-12-04",
-   "time": "11:00",
-   "created": "2026-12-04T09:44:11+00:00",
-   "title": "\"The heart\" in the Quran: how many times? · « Le cœur » dans le Coran : combien de fois ?",
-   "passage": "« The heart » : « \"The heart\" in the Quran: how many times? » (« خريطة كلمة » en anglais)",
-   "label": "\"The heart\" in the Quran: how many times? · « Le cœur » dans le Coran : combien de fois ?",
-   "reciter": "",
-   "results": [
-    {
-     "name": "TikTok",
-     "url": null,
-     "label": "brouillon, non publié"
-    }
-   ],
-   "tiktok": "\"The heart\" in the Quran: how many times?\n« Le cœur » dans le Coran : combien de fois ?\n\nQuran 2:7, 83:14, 13:28 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nWord counts: Quranic Arabic Corpus · Al-Tafsir al-Muyassar\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Heart #Quran #Islam #Muslim #QuranRecitation\n",
-   "video": {
-    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-5-qalb-en-tiktok.mp4"
-   },
-   "youtube": null,
-   "notes": [],
-   "match": [
-    "theme:tiktok/short-5"
-   ]
-  },
-  {
-   "id": "daily/2026-12-04-morning",
-   "kind": "daily",
-   "key": "2026-12-04/morning",
-   "day": "2026-12-04",
-   "time": "10:00",
-   "created": "2026-12-04T08:53:53+00:00",
-   "title": "18:19-20 · Surah Al-Kahf · سورة الكهف",
-   "passage": "18:19-20",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1788519582222416/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DghTzHAz2mU/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/WDn5zZceQqU",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 4/36\nسورة الكهف · Surah Al-Kahf (18:19-20)\n\nوَكَذَٰلِكَ بَعَثْنَـٰهُمْ لِيَتَسَآءَلُوا۟ بَيْنَهُمْ ۚ قَالَ قَآئِلٌ مِّنْهُمْ كَمْ لَبِثْتُمْ ۖ قَالُوا۟ لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ ۚ قَالُوا۟ رَبُّكُمْ أَعْلَمُ بِمَا لَبِثْتُمْ فَٱبْعَثُوٓا۟ أَحَدَكُم بِوَرِقِكُمْ هَـٰذِهِۦٓ إِلَى ٱلْمَدِينَةِ فَلْيَنظُرْ أَيُّهَآ أَزْكَىٰ طَعَامًا فَلْيَأْتِكُم بِرِزْقٍ مِّنْهُ وَلْيَتَلَطَّفْ وَلَا يُشْعِرَنَّ بِكُمْ أَحَدًا ﴿١٩﴾\nإِنَّهُمْ إِن يَظْهَرُوا۟ عَلَيْكُمْ يَرْجُمُوكُمْ أَوْ يُعِيدُوكُمْ فِى مِلَّتِهِمْ وَلَن تُفْلِحُوٓا۟ إِذًا أَبَدًا ﴿٢٠﴾\n\nRecitation: Salah Budair · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الكهف #يوم_الجمعة #QuranWordsDaily #Quran\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-04-morning-018_019-020.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-04-morning-018_019-020-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 4/36 · سورة الكهف · Surah Al-Kahf (18:19-20)",
-    "description": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 4/36\nسورة الكهف · Surah Al-Kahf (18:19-20)\n\nوَكَذَٰلِكَ بَعَثْنَـٰهُمْ لِيَتَسَآءَلُوا۟ بَيْنَهُمْ ۚ قَالَ قَآئِلٌ مِّنْهُمْ كَمْ لَبِثْتُمْ ۖ قَالُوا۟ لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ ۚ قَالُوا۟ رَبُّكُمْ أَعْلَمُ بِمَا لَبِثْتُمْ فَٱبْعَثُوٓا۟ أَحَدَكُم بِوَرِقِكُمْ هَـٰذِهِۦٓ إِلَى ٱلْمَدِينَةِ فَلْيَنظُرْ أَيُّهَآ أَزْكَىٰ طَعَامًا فَلْيَأْتِكُم بِرِزْقٍ مِّنْهُ وَلْيَتَلَطَّفْ وَلَا يُشْعِرَنَّ بِكُمْ أَحَدًا ﴿١٩﴾\n19. And similarly, We awakened them that they might question one another. Said a speaker from among them, \"How long have you remained [here]?\" They said, \"We have remained a day or part of a day.\" They said, \"Your Lord is most knowing of how long you remained. So send one of you with this silver coin of yours to the city and let him look to which is the best of food and bring you provision from it and let him be cautious. And let no one be aware of you.\n\nإِنَّهُمْ إِن يَظْهَرُوا۟ عَلَيْكُمْ يَرْجُمُوكُمْ أَوْ يُعِيدُوكُمْ فِى مِلَّتِهِمْ وَلَن تُفْلِحُوٓا۟ إِذًا أَبَدًا ﴿٢٠﴾\n20. Indeed, if they come to know of you, they will stone you or return you to their religion. And never would you succeed, then - ever.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #Jumuah #SurahAlKahf #سورة_الكهف #القرآن_الكريم #يوم_الجمعة #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-04-morning-018_019-020-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-12-04/morning"
    ]
   }
  ]
