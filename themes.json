@@ -1699,6 +1699,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-19": {
+   "label": "« سنريهم آياتنا » 5 : « بيقولوا 365… عدّيتها بنفسي » (annoncé par la fin de womb)",
+   "videos": {
+    "facebook": "signs/short-5",
+    "instagram": "signs/short-5",
+    "youtube": "signs/short-5"
+   },
+   "at": "2026-12-19T14:41:34+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1714849430012355",
+     "url": "https://www.facebook.com/reel/1714849430012355/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.1841187360000731,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18042495650849339",
+     "url": "https://www.instagram.com/reel/DhIkj0wixVz/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.731386952999856,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "ohrUs1f3jag",
+     "url": "https://youtube.com/shorts/ohrUs1f3jag",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
