@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-19T08:51:03+00:00",
+ "updated": "2026-12-19T14:47:49+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-19",
+   "kind": "theme",
+   "key": "theme:2026-12-19",
+   "day": "2026-12-19",
+   "time": "16:00",
+   "created": "2026-12-19T14:47:48+00:00",
+   "title": "They say 365… I counted it myself · بيقولوا 365… عدّيتها بنفسي",
+   "passage": "« سنريهم آياتنا » 5 : « بيقولوا 365… عدّيتها بنفسي » (annoncé par la fin de womb)",
+   "label": "They say 365… I counted it myself · بيقولوا 365… عدّيتها بنفسي",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1714849430012355/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhIkj0wixVz/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/ohrUs1f3jag",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "بيقولوا 365… عدّيتها بنفسي · They say 365… I counted it myself",
+    "description": "بيقولوا «يوم» في القرآن 365 مرة، وهي بكل أشكالها 475. وأغلب الأرقام اللي بتتنشر صح، بس كل رقم بقاعدة. قبل ما تنشر رقم عن القرآن، عِدّه، وشوف العلما بيقولوا إيه.\n\nThey say 'day' is in the Quran 365 times; in all its forms it comes 475 times. Most numbers that circulate are right, each under its own rule, but no single rule makes them all hold. Before you share a number about the Quran, count it.\n\nسنريهم آياتنا · ٥ · We Will Show Them Our Signs · 5\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Quranic Arabic Corpus (University of Leeds), Morphology of the Quran, word by word: every form of يوم, counted, corpus.quran.com; quran-morphology.txt (github.com/mustafa0x/quran-morphology), 2011 · https://corpus.quran.com/\n• Quranic Arabic Corpus (University of Leeds), Eight circulating claims, counted under three fixed rules (every form, the singular, the root), corpus.quran.com; quran-morphology.txt (github.com/mustafa0x/quran-morphology), 2011 · https://corpus.quran.com/\n• Surah Al-Isra (17:88) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/88\n• Meaning after Al-Tafsir al-Muyassar (17:88) · https://quran.com/17:88/tafsirs/ar-tafsir-muyassar\n• Yvonne Yazbeck Haddad, Jane Idleman Smith, Mission to America: Five Islamic Sectarian Communities in North America (Rashad Khalifa), University Press of Florida, pp. 141-160, 1993 · https://en.wikipedia.org/wiki/Rashad_Khalifa\n• Surah Al-Baqarah (2:169) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/2/169\n• Meaning after Al-Tafsir al-Muyassar (2:169) · https://quran.com/2:169/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (2:169) · https://quran.com/2:169/tafsirs/ar-tafseer-al-saddi\n• Surah Fussilat (41:53) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/41/53\n\nImages: NASA, ESA, S. Beckwith (STScI), HUDF Team (CC BY 4.0) · Ambience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الإعجاز_العددي #القرآن_الكريم #سنريهم_آياتنا #Quran #تدبر",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-5-days.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-5-days-cover.jpg",
+    "url": "https://youtube.com/shorts/ohrUs1f3jag"
+   },
+   "notes": [],
+   "match": [
+    "theme:signs/short-5"
+   ]
+  },
   {
    "id": "theme/2026-12-19-matin",
    "kind": "theme",
