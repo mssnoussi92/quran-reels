@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-20",
+ "created": "2026-12-20T14:45:19+00:00",
+ "key": "theme:2026-12-20",
+ "day": "2026-12-20",
+ "time": "16:00",
+ "title": "Your mind won't stop? · دماغك مش بتبطل تفكير؟",
+ "passage": "« بس ربنا قال » 7 : دماغك مش بتبطل تفكير؟ (13:28)",
+ "label": "Your mind won't stop? · دماغك مش بتبطل تفكير؟",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/929308236876578/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DhLJMxABOtp/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/7hr0BHsH3Zg",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "دماغك مش بتبطل تفكير؟ · Your mind won't stop?",
+  "description": "الساعة 3 الفجر… والتفكير مش بيقف: بكرة، الشغل، الفلوس، الناس. وربنا قال في سورة الرعد (13:28): القلب بيهدى ويرتاح بذكر ربنا.\n\n3 a.m., and the thoughts won't stop: tomorrow, work, money, people. In Surah Ar-Ra'd (13:28), al-Muyassar explains that hearts find rest in remembering Allah.\n\nبس ربنا قال · 7 · But Allah Said · 7\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Surah Ar-Ra'd (13:28) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/13/28\n• Meaning after Al-Tafsir al-Muyassar (13:28) · https://quran.com/13:28/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#ألا_بذكر_الله_تطمئن_القلوب #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_الرعد",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-bonhomme/bonhomme-short-7-qalaq.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-bonhomme/bonhomme-short-7-qalaq-cover.jpg",
+  "url": "https://youtube.com/shorts/7hr0BHsH3Zg"
+ },
+ "match": [
+  "theme:bonhomme/short-7"
+ ],
+ "notes": []
+}
