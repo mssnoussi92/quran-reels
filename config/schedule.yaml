@@ -42,8 +42,11 @@ slots:
         until: 2026-12-18
       - from: 2026-12-21   # the reels are back
   evening:
-    time: "18:00"          # owner's request, 2026-11-19 (with the theme videos, like the test page);
-                           # before: 19:30, after work, the busiest hours on Reels; 20:00 in Mecca
+    time: "19:00"          # owner's choice, 2026-12-20, from Monday 21 (« décaler la série du du'a du soir vers
+                           # 19h pour donner un peu de temps à la vidéo thématique »; three hours after the 16:00
+                           # theme video instead of two; 21:00 in Mecca, 20:00 in Cairo): a measured trial
+                           # (config/insights.yaml), the numbers showed no harm from the 18:00 reel. 18:00 from
+                           # 2026-11-19 (with the theme videos, like the test page); before: 19:30
     queue: themes
     days:
       - until: 2026-11-13  # every evening until then (that Friday: Al-Kahf 18:15-16)

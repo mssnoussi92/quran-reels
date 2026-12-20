@@ -221,6 +221,19 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       fait douter de la cause ; Facebook et YouTube, où le fond ne changeait rien, ne doivent pas baisser"
     platforms: [instagram, facebook, youtube]
     kinds: [Reels]
+  - what: "Le reel du du'a à 19:00 au lieu de 18:00"
+    since: 2026-12-21
+    where: "le créneau du soir tous les jours, Facebook, Instagram, YouTube et le brouillon TikTok (choix du propriétaire,
+      2026-12-20 : « décaler la série du du'a du soir vers 19h pour donner un peu de temps à la vidéo thématique »,
+      « dès demain, lundi 21 ») : trois heures après la vidéo thématique de 16:00 au lieu de deux ; config/schedule.yaml,
+      le run du soir du planificateur à 18:40"
+    judge: "à la revue du 3 janvier, les vidéos thématiques de 16:00, avant / après, par plateforme (au 20 décembre,
+      médianes à 48 h avec le reel de 18:00, 7 au 18 décembre : Facebook 177, Instagram 1 399, YouTube 410, 10 ou
+      11 vidéos ; sans reel le soir, 3 au 6 décembre : 212, 263, 497, 4 vidéos ; aucun effet du reel montré) ; puis les
+      reels du du'a eux-mêmes, en sachant que l'essai des clips filmés change leur fond la même semaine ; sous 3 vidéos
+      ou 12 points d'écart, pas de différence"
+    platforms: [facebook, instagram, youtube]
+    kinds: [Reels, Shorts thématiques]
   - what: "« تخيّل لو… » : des sketches très animés, un film et ses trois shorts"
     since: 2026-12-14
     where: "le film le lundi 14 décembre (YouTube en 16:9, Facebook en vertical), ses trois shorts du 15 au 17 (Facebook,
