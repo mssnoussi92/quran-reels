@@ -483,7 +483,7 @@ def youtube_version(cfg: Config, p: Pending, reciter: str | None,
         other = opt.name
         ycfg = dataclasses.replace(rec.with_reciter(cfg, other), out_dir=cfg.out / YOUTUBE_DIR)
         video = render_passage(ycfg, p.item.key, p.item.label_ar, p.item.label_en,
-                               p.item.series.hashtags, variants=False).video
+                               p.item.series.hashtags, variants=False, day=p.day).video
         caption = publish_mod.load_reel(video).text(publish_mod.max_hashtags(cfg, "youtube"))
         print(f"{p.item.key}: YouTube version by {other} ("
               + ("without the question of the reel" if plain else
@@ -638,7 +638,7 @@ def _publish(cfg: Config, sched: Schedule, series: dict[str, Series], state: Sta
                 if arabic := arabic_platforms(cfg, p.day):
                     extra["arabic_only"] = tuple(arabic)
                 video = render_passage(pcfg, p.item.key, p.item.label_ar, p.item.label_en,
-                                       p.item.series.hashtags, **extra).video
+                                       p.item.series.hashtags, day=p.day, **extra).video
                 break
             except CutError as e:
                 # A basmala checked by recognition that the recording itself contradicts

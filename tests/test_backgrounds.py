@@ -64,6 +64,39 @@ def test_the_night_passage_of_ad_duha(cfg):
     assert theme == "night" and "night" in bg.tags
 
 
+def test_clips_only_days_never_take_a_generated_scene(cfg):
+    """The owner's trial (review of 2026-12-20): every reel of the period on a filmed clip,
+    chosen by theme among the clips, then among all of them; the usual rule outside it."""
+    from datetime import date
+
+    cfg.backgrounds["clips_only"] = {"from": "2026-12-21", "until": "2026-12-27"}
+    plain = passage("114:1-6", "Say, I seek refuge in the Lord of mankind,")
+    night = passage("93:1-2", "By the morning brightness", "And [by] the night when it covers "
+                    "with darkness,")
+    assert backgrounds.choose(cfg, plain)[0].scene                     # no day: as before
+    assert backgrounds.choose(cfg, plain, date(2026, 12, 20))[0].scene
+    assert backgrounds.choose(cfg, plain, date(2026, 12, 28))[0].scene
+    for day in (date(2026, 12, 21), date(2026, 12, 27)):
+        bg, theme, _ = backgrounds.choose(cfg, plain, day)
+        assert not bg.scene and theme == ""
+        assert backgrounds.choose(cfg, plain, day)[0] == bg              # always the same
+        bg, theme, _ = backgrounds.choose(cfg, night, day)
+        assert not bg.scene and (theme == "" or theme in bg.tags)
+    assert not backgrounds.clips_only(cfg, None)
+
+
+def test_the_clips_only_period_is_well_formed(cfg):
+    """config/backgrounds.yaml: `clips_only` is {from, until}, from before until."""
+    from datetime import date
+
+    period = cfg.backgrounds.get("clips_only")
+    if period is None:
+        return
+    assert set(period) <= {"from", "until"}
+    start, end = (date.fromisoformat(str(period[k])) for k in ("from", "until"))
+    assert start <= end
+
+
 def test_make_loop_blends_the_end_into_the_start(tmp_path: Path):
     src = tmp_path / "src.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i",

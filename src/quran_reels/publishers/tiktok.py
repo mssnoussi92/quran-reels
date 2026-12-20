@@ -29,7 +29,7 @@ import requests
 from quran_reels import __version__
 from quran_reels.gh_secrets import SecretSaveError, mask
 from quran_reels.models import PublishResult, PublishStatus, Reel
-from quran_reels.publishers.base import PublisherError, wait
+from quran_reels.publishers.base import PublisherError, StillProcessing, wait
 
 API = "https://open.tiktokapis.com"
 AUTHORIZE = "https://www.tiktok.com/v2/auth/authorize/"
@@ -237,7 +237,16 @@ class TikTokPublisher:
             uploaded = publish_id
             wait(lambda: self._status(access, publish_id), f"tiktok {publish_id}",
                  self.timeout, self.poll_interval)
-        except (PublisherError, KeyError) as e:      # TikTokError, or still processing
+        except StillProcessing as e:
+            # TikTok has the whole file and is still on it: the draft comes later. From 15 to
+            # 17 December 2026, « still processing after 600 s » every evening, yet 10/38 and
+            # 11/38 of the du'a reached the inbox (the owner published them on the 17th and the
+            # 18th), and each later run had uploaded them again. A draft, never another upload.
+            print(f"warning: {e}; the draft usually reaches the TikTok inbox later",
+                  file=sys.stderr)
+            return PublishResult(self.name, PublishStatus.DRAFT, remote_id=uploaded,
+                                 error=f"{e} : le brouillon arrive en général plus tard")
+        except (PublisherError, KeyError) as e:      # TikTokError
             return PublishResult(self.name, PublishStatus.FAILED, remote_id=uploaded,
                                  error=str(e))
         return PublishResult(self.name, PublishStatus.DRAFT, remote_id=publish_id)

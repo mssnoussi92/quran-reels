@@ -243,7 +243,8 @@ def test_youtubes_version_is_made_again_without_the_question(monkeypatch, tmp_pa
 
     made = []
 
-    def render(cfg, key, label_ar="", label_en="", series_tags=(), variants=True, hook_day=None):
+    def render(cfg, key, label_ar="", label_en="", series_tags=(), variants=True, hook_day=None,
+               day=None):
         made.append((cfg.out, variants, hook_day))
         return SimpleNamespace(video=cfg.out / "101_001-011.mp4")
 
@@ -256,7 +257,8 @@ def test_youtubes_version_is_made_again_without_the_question(monkeypatch, tmp_pa
         "content": {"reciters": {"sayegh": {"label": "Tawfiq As-Sayegh"}}},
         "video": {"hook": HOOK},
         "platforms": {"youtube": {"mode": "manual", "reciter": "sayegh", "hook": False}}})
-    p = SimpleNamespace(item=SimpleNamespace(key="101:1-11", label_ar="", label_en="",
+    p = SimpleNamespace(day=date(2026, 11, 24),
+                        item=SimpleNamespace(key="101:1-11", label_ar="", label_en="",
                                              series=SimpleNamespace(hashtags=())))
     assert daily.youtube_version(cfg, p, "sayegh", set()) is None       # no question: the same
     got = daily.youtube_version(cfg, p, "sayegh", set(), hooked=True)

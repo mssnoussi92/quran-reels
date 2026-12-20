@@ -135,6 +135,19 @@ def test_failed_processing(reel):
     assert r.remote_id == "v_inbox_file~v2.1"       # TikTok has the file: no other upload
 
 
+def test_still_processing_at_the_timeout_is_a_draft_on_its_way(reel):
+    """15 to 17 December 2026: « still processing after 600 s », yet the drafts reached the
+    inbox; each later run uploaded them again. TikTok has the file: a draft, no other upload."""
+    rt = routes(statuses=("PROCESSING_UPLOAD",) * 1000)
+    p = TikTokPublisher(TikTok(KEY, SECRET, session=FakeSession(rt)), "rt-1",
+                        save_refresh=[].append, poll_interval=0, timeout=0)
+    r = p.publish(reel)
+    assert (r.status, r.remote_id) == (PublishStatus.DRAFT, "v_inbox_file~v2.1")
+    assert "still processing" in r.error
+    assert len(p.client.session.find("PUT", "/video/?upload_id=1")) == 1
+    assert "tiktok" not in publish.to_retry([r])
+
+
 def test_api_error_is_reported_without_tokens(reel):
     rt = routes() | {("POST", "/v2/post/publish/inbox/video/init/"): Resp({
         "data": {}, "error": {"code": "spam_risk_too_many_pending_share", "message": "Too many",

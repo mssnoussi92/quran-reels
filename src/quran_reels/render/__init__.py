@@ -450,7 +450,8 @@ def _long_ayah(fr: FrameRenderer, src: Sources, passage: Passage, a: Ayah, sampl
 def render_passage(cfg: Config, key: str, label_ar: str = "", label_en: str = "",
                    series_tags: tuple[str, ...] = (), background: str | None = None,
                    glosses: dict | None = None, variants: bool = True,
-                   hook_day: date | None = None, arabic_only: tuple[str, ...] = ()) -> RenderResult:
+                   hook_day: date | None = None, arabic_only: tuple[str, ...] = (),
+                   day: date | None = None) -> RenderResult:
     """label_ar / label_en: the series the passage belongs to, on the first frame and caption;
     series_tags: its hashtags; background: an id of config/backgrounds.yaml imposed by the
     owner (on-demand reels), otherwise chosen from what the passage says; glosses: the word
@@ -459,7 +460,8 @@ def render_passage(cfg: Config, key: str, label_ar: str = "", label_en: str = ""
     hook_day: open on the question of video.hook (hook_for), on a screen of its own before the
     first ayah, its voice the one of that day (the daily run's slots of hook_slot; their YouTube
     version is rendered without); arabic_only: the platforms whose caption is in Arabic only
-    (arabic_platforms: captions.<name> and platform_hashtags.<name> of the manifest)."""
+    (arabic_platforms: captions.<name> and platform_hashtags.<name> of the manifest); day: the
+    day the reel goes out (backgrounds.choose: a `clips_only` period takes a filmed clip)."""
     src = Sources.from_config(cfg)
     passage = build(cfg, key, src, glosses)
     passage.label_ar, passage.label_en = label_ar, label_en
@@ -553,7 +555,7 @@ def render_passage(cfg: Config, key: str, label_ar: str = "", label_en: str = ""
         timeline = video.build_timeline(samples, fps=v["fps"], lead=lead,
                                         tail=float(v.get("tail_seconds", 1.2)), screens=screens)
 
-    bg_path, bg_info = backgrounds.pick(cfg, passage, force=background)
+    bg_path, bg_info = backgrounds.pick(cfg, passage, force=background, day=day)
     if zoom := backgrounds.push_in(cfg, bg_info, timeline.seconds):
         bg_info["push_in"] = zoom
     audio = video.write_audio(wavs, timeline, audio_dir / "passage.wav",
