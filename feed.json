@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-19T16:56:17+00:00",
+ "updated": "2026-12-20T08:51:29+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-20-matin",
+   "kind": "theme",
+   "key": "theme:2026-12-20-matin",
+   "day": "2026-12-20",
+   "time": "10:00",
+   "created": "2026-12-20T08:51:28+00:00",
+   "title": "Two-Faced!! · أبو وشّين!!",
+   "passage": "« فيه ناس كده » 6 : أبو وشّين!!",
+   "label": "Two-Faced!! · أبو وشّين!!",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/2406636816844318/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhKgik7uUk2/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/BlHYqTJZxtU",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "أبو وشّين!! · Two-Faced!!",
+    "description": "أبو وشّين مع النعناع عند الجار… ومع السادة عند الحاج، وكل وش بكوباية شاي! بنهزّر، بس النبي ﷺ قال إن من شرّ الناس يوم القيامة اللي ليه وشّين (صحيح البخاري 6058). والآية 119 من سورة التوبة بتقول: كونوا مع الصادقين.\n\nTwo-Faced is all for mint with the neighbour… and all for plain tea with the Hajj, and each face earns him a glass! A joke, but the Prophet ﷺ said that among the worst people on the Day of Resurrection is the two-faced (Sahih al-Bukhari 6058). And verse 119 of Surah at-Tawbah says: be with those who are true.\n\nفيه ناس كده · 6 · Some People · 6\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Sahih al-Bukhari 6058 · https://sunnah.com/bukhari:6058\n• Surah At-Tawbah (9:119) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/9/119\n• Meaning after Al-Tafsir al-Muyassar (9:119) · https://quran.com/9:119/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (9:119) · https://quran.com/9:119/tafsirs/ar-tafseer-al-saddi\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الصدق #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_التوبة",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-6-wishshen.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-6-wishshen-cover.jpg",
+    "url": "https://youtube.com/shorts/BlHYqTJZxtU"
+   },
+   "notes": [],
+   "match": [
+    "theme:nas/short-6"
+   ]
+  },
   {
    "id": "daily/2026-12-19-evening",
    "kind": "daily",
@@ -2269,126 +2315,6 @@
    "notes": [],
    "match": [
     "slot:2026-12-06/morning"
-   ]
-  },
-  {
-   "id": "theme/2026-12-05",
-   "kind": "theme",
-   "key": "theme:2026-12-05",
-   "day": "2026-12-05",
-   "time": "16:00",
-   "created": "2026-12-05T14:47:46+00:00",
-   "title": "What happens 8 km up… the Quran described it · اللي بيحصل فوق ٨ كيلو… القرآن وصفه",
-   "passage": "« سنريهم آياتنا » 3 : le ciel",
-   "label": "What happens 8 km up… the Quran described it · اللي بيحصل فوق ٨ كيلو… القرآن وصفه",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1509821254359095/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgkhbBKs_8L/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/XXN71vjzmgQ",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": {
-    "title": "اللي بيحصل فوق 8 كيلو… القرآن وصفه · What happens 8 km up… the Quran described it",
-    "description": "سنة ١٨٧٥ تلات رجالة طلعوا في السما ببالون، وبعد تمانية كيلو اتنين منهم ما رجعوش: الهوا ما بقاش يكفي. وقبل ما إنسان يطير بأكتر من ألف سنة، آية وصفت صدر بيضيق كل ما يطلع في السما.\n\nIn 1875 three men rose into the sky in a balloon; past eight kilometres, two of them never came back: the air was no longer enough. More than a thousand years before anyone flew, a verse spoke of a chest that tightens as one climbs into the sky.\n\nسنريهم آياتنا · ٣ · We Will Show Them Our Signs · 3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Gaston Tissandier, Joseph Crocé-Spinelli, Théodore Sivel, L'ascension du ballon Zénith, 15 avril 1875, 1875 · https://en.wikipedia.org/wiki/Th%C3%A9odore_Sivel\n• Florin Périer, Blaise Pascal, Récit de la grande expérience de l'équilibre des liqueurs, Puy de Dôme, 19 septembre 1648, 1648 · https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/meteorology/barometers\n• Jean-François Pilâtre de Rozier, François Laurent d'Arlandes, Premier vol libre habité, en montgolfière, Paris, 21 novembre 1783, 1783 · https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Pil%C3%A2tre_de_Rozier\n• Surah Al-An'am (6:125) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/6/125\n• Meaning after Al-Tafsir al-Muyassar (6:125) · https://quran.com/6:125/tafsirs/ar-tafsir-muyassar\n• Surah Fussilat (41:53) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/41/53\n• Meaning after Tafsir as-Sa'di (6:125) · https://quran.com/6:125/tafsirs/ar-tafseer-al-saddi\n\nImages: NASA, ESA, S. Beckwith (STScI), HUDF Team (CC BY 4.0) · Ambience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#ضيق_الصدر #القرآن_الكريم #سنريهم_آياتنا #Quran #سورة_الأنعام",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-3-sky.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-signs/signs-short-3-sky-cover.jpg",
-    "url": "https://youtube.com/shorts/XXN71vjzmgQ"
-   },
-   "notes": [],
-   "match": [
-    "theme:signs/short-3"
-   ]
-  },
-  {
-   "id": "theme/2026-12-05-tiktok",
-   "kind": "theme",
-   "key": "theme:2026-12-05-tiktok",
-   "day": "2026-12-05",
-   "time": "11:00",
-   "created": "2026-12-05T09:43:58+00:00",
-   "title": "Who said this in the Quran? · Qui a dit cela dans le Coran ?",
-   "passage": "Le quiz « Who said it? » : « Who said this in the Quran? » (« معاك 5 ثواني » en anglais)",
-   "label": "Who said this in the Quran? · Qui a dit cela dans le Coran ?",
-   "reciter": "",
-   "results": [
-    {
-     "name": "TikTok",
-     "url": null,
-     "label": "brouillon, non publié"
-    }
-   ],
-   "tiktok": "Who said this in the Quran?\nQui a dit cela dans le Coran ?\n\nQuran 5:28, 59:16 · Tawfiq As-Sayegh · Saheeh International · Muhammad Hamidullah\nAl-Tafsir al-Muyassar · Tafsir Ibn Kathir · Tafsir as-Sa'di\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#QuranQuiz #Quran #Islam #Muslim #QuranRecitation\n",
-   "video": {
-    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-6-qalaha-en-tiktok.mp4"
-   },
-   "youtube": null,
-   "notes": [],
-   "match": [
-    "theme:tiktok/short-6"
-   ]
-  },
-  {
-   "id": "daily/2026-12-05-morning",
-   "kind": "daily",
-   "key": "2026-12-05/morning",
-   "day": "2026-12-05",
-   "time": "10:00",
-   "created": "2026-12-05T08:55:00+00:00",
-   "title": "92:12-21 · Surah Al-Layl · سورة الليل",
-   "passage": "92:12-21",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/29567703719559009/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/Dgj4oAJIs1g/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/Xdfl2CTR3JM",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة الليل · Surah Al-Layl (92:12-21)\n\nإِنَّ عَلَيْنَا لَلْهُدَىٰ ﴿١٢﴾\nوَإِنَّ لَنَا لَلْـَٔاخِرَةَ وَٱلْأُولَىٰ ﴿١٣﴾\nفَأَنذَرْتُكُمْ نَارًا تَلَظَّىٰ ﴿١٤﴾\nلَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى ﴿١٥﴾\nٱلَّذِى كَذَّبَ وَتَوَلَّىٰ ﴿١٦﴾\nوَسَيُجَنَّبُهَا ٱلْأَتْقَى ﴿١٧﴾\nٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ ﴿١٨﴾\nوَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍ تُجْزَىٰٓ ﴿١٩﴾\nإِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ ﴿٢٠﴾\nوَلَسَوْفَ يَرْضَىٰ ﴿٢١﴾\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الليل #جزء_عم #QuranWordsDaily #Quran\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-05-morning-092_012-021.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-05-morning-092_012-021-youtube.mp4"
-   },
-   "youtube": {
-    "title": "سورة الليل · Surah Al-Layl (92:12-21)",
-    "description": "سورة الليل · Surah Al-Layl (92:12-21)\n\nإِنَّ عَلَيْنَا لَلْهُدَىٰ ﴿١٢﴾\n12. Indeed, [incumbent] upon Us is guidance.\n\nوَإِنَّ لَنَا لَلْـَٔاخِرَةَ وَٱلْأُولَىٰ ﴿١٣﴾\n13. And indeed, to us belongs the Hereafter and the first [life].\n\nفَأَنذَرْتُكُمْ نَارًا تَلَظَّىٰ ﴿١٤﴾\n14. So I have warned you of a Fire which is blazing.\n\nلَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى ﴿١٥﴾\n15. None will [enter to] burn therein except the most wretched one\n\nٱلَّذِى كَذَّبَ وَتَوَلَّىٰ ﴿١٦﴾\n16. Who had denied and turned away.\n\nوَسَيُجَنَّبُهَا ٱلْأَتْقَى ﴿١٧﴾\n17. But the righteous one will avoid it\n\nٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ ﴿١٨﴾\n18. [He] who gives [from] his wealth to purify himself\n\nوَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍ تُجْزَىٰٓ ﴿١٩﴾\n19. And not [giving] for anyone who has [done him] a favor to be rewarded\n\nإِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ ﴿٢٠﴾\n20. But only seeking the face [i.e., acceptance] of his Lord, Most High.\n\nوَلَسَوْفَ يَرْضَىٰ ﴿٢١﴾\n21. And he is going to be satisfied.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAlLayl #سورة_الليل #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-05-morning-092_012-021-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-12-05/morning"
    ]
   }
  ]

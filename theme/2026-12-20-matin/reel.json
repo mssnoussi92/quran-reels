@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-20-matin",
+ "created": "2026-12-20T08:51:28+00:00",
+ "key": "theme:2026-12-20-matin",
+ "day": "2026-12-20",
+ "time": "10:00",
+ "title": "Two-Faced!! · أبو وشّين!!",
+ "passage": "« فيه ناس كده » 6 : أبو وشّين!!",
+ "label": "Two-Faced!! · أبو وشّين!!",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/2406636816844318/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DhKgik7uUk2/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/BlHYqTJZxtU",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "أبو وشّين!! · Two-Faced!!",
+  "description": "أبو وشّين مع النعناع عند الجار… ومع السادة عند الحاج، وكل وش بكوباية شاي! بنهزّر، بس النبي ﷺ قال إن من شرّ الناس يوم القيامة اللي ليه وشّين (صحيح البخاري 6058). والآية 119 من سورة التوبة بتقول: كونوا مع الصادقين.\n\nTwo-Faced is all for mint with the neighbour… and all for plain tea with the Hajj, and each face earns him a glass! A joke, but the Prophet ﷺ said that among the worst people on the Day of Resurrection is the two-faced (Sahih al-Bukhari 6058). And verse 119 of Surah at-Tawbah says: be with those who are true.\n\nفيه ناس كده · 6 · Some People · 6\n\nأصوات الشخصيات والراوي مولَّدة بالذكاء الاصطناعي · Voices: AI-generated (Gemini TTS, Egyptian Arabic): the characters and the narrator\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih al-Bukhari 6058 · https://sunnah.com/bukhari:6058\n• Surah At-Tawbah (9:119) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/9/119\n• Meaning after Al-Tafsir al-Muyassar (9:119) · https://quran.com/9:119/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (9:119) · https://quran.com/9:119/tafsirs/ar-tafseer-al-saddi\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الصدق #القرآن_الكريم #فيه_ناس_كده #Quran #سورة_التوبة",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-6-wishshen.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-nas/nas-short-6-wishshen-cover.jpg",
+  "url": "https://youtube.com/shorts/BlHYqTJZxtU"
+ },
+ "match": [
+  "theme:nas/short-6"
+ ],
+ "notes": []
+}
