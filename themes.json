@@ -1755,6 +1755,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-20": {
+   "label": "« بس ربنا قال » 7 : دماغك مش بتبطل تفكير؟ (13:28)",
+   "videos": {
+    "facebook": "bonhomme/short-7",
+    "instagram": "bonhomme/short-7",
+    "youtube": "bonhomme/short-7"
+   },
+   "at": "2026-12-20T14:41:16+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "929308236876578",
+     "url": "https://www.facebook.com/reel/929308236876578/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.15606797800001004,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "17911694577601049",
+     "url": "https://www.instagram.com/reel/DhLJMxABOtp/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.065933984,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "7hr0BHsH3Zg",
+     "url": "https://youtube.com/shorts/7hr0BHsH3Zg",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
