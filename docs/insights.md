@@ -670,6 +670,12 @@ Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
   le propriétaire a vu dans « Voir les options » ; si c'est la lecture de Muslim 2664 (Ryadussalihin.org, archive.org),
   les dix autres lectures de ce lecteur dans le registre de quran-themes-demo sont à revoir avant leur sortie.
 - **TikTok** : plus de brouillon en double après un « still processing ».
+- **Le reel du du'a à 19:00** (son choix du 20 décembre, à partir du 21 ; `trials`) : les vidéos thématiques de 16:00
+  avant / après, par plateforme. Au 20 décembre, rien ne montrait que le reel de 18:00 les freinait (Instagram
+  1 399 vues à 48 h en médiane avec lui, 263 sans ; Facebook 177 contre 212, YouTube 410 contre 497, 4 vidéos sans) ; les
+  vidéos qui « ne circulent pas » tombent sur une seule plateforme à la fois (le 15 décembre : 18 vues sur Facebook,
+  4 098 sur YouTube). L'essai des clips filmés change le fond des reels la même semaine : il se lit d'abord sur ceux du
+  matin.
 
 ## À la revue du dimanche 20 décembre : TikTok, Instagram, YouTube
 
