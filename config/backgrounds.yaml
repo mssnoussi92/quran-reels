@@ -27,6 +27,17 @@ themes:                         # tag: [pattern, weight per match]; ties go to t
 
 default: [dawn, night, sea]     # when the passage mentions none of the themes
 
+# Only the filmed clips, never a generated scene, for the reels that go out on these days (both
+# included): the owner's trial chosen at the review of 2026-12-20 (question à choix : « Tous
+# les reels »). On Instagram since 2026-11-26, 14 reels out of 20 on a generated scene stayed
+# under 12 views (10 out of 10 over 35 s), 0 out of 7 on a clip; Facebook and YouTube make no
+# difference. Same choice among the clips: by theme, then among all of them (`default` names
+# scenes only). Judged at the review of 2027-01-03 (`trials`, config/insights.yaml); remove or
+# change `until` to stop or extend it.
+clips_only:
+  from: "2026-12-21"
+  until: "2026-12-27"
+
 pixabay:                        # search terms per theme: `quran-reels backgrounds search`
   mountains: ["mountains", "mountain peaks clouds"]
   sea: ["ocean waves", "calm sea", "sea waves rocks", "ocean sunset"]

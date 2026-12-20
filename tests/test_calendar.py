@@ -144,7 +144,8 @@ def world(monkeypatch, tmp_path):
         def __init__(self, key):
             self.video = tmp_path / f"{key}.mp4"
 
-    def render(cfg, key, label_ar="", label_en="", series_tags=()):
+    def render(cfg, key, label_ar="", label_en="", series_tags=(), day=None):
+        assert day is not None           # the slot's day: backgrounds.choose, clips_only
         calls["render"].append((key, label_en))
         calls.setdefault("tags", []).append(tuple(series_tags))
         return Rendered(key)
@@ -447,7 +448,7 @@ def youtube(world, two_reciters, monkeypatch, tmp_path):
     calls, _, _ = world
     outs, signed = [], []
 
-    def render(cfg, key, label_ar="", label_en="", series_tags=(), variants=True):
+    def render(cfg, key, label_ar="", label_en="", series_tags=(), variants=True, day=None):
         outs.append(cfg.out)
         signed.append(variants)
         calls["render"].append((key, label_en))
@@ -574,7 +575,7 @@ def test_a_reciter_whose_basmala_the_recording_contradicts_is_passed_over(
     wrong = {"rifai"}
     monkeypatch.setattr(reciters, "with_reciter", lambda cfg, name: name)
 
-    def render(cfg, key, label_ar="", label_en="", series_tags=()):
+    def render(cfg, key, label_ar="", label_en="", series_tags=(), day=None):
         calls["render"].append((key, cfg))
         if cfg in wrong:
             raise CutError(f"{cfg}: the basmala of surah 114 is cut wrong (0.69 s recited "

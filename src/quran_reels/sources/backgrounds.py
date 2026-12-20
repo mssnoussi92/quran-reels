@@ -28,6 +28,7 @@ import subprocess
 import sys
 from collections import Counter
 from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -94,9 +95,30 @@ def _stable(key: str) -> int:
     return int(hashlib.sha1(key.encode()).hexdigest(), 16)
 
 
-def choose(cfg: Config, passage: Passage) -> tuple[Background, str, Counter] | None:
-    """The background for a passage, the theme that chose it ("" for the default), scores."""
+def _day(value: object) -> date | None:
+    if value in (None, ""):
+        return None
+    return value if isinstance(value, date) else date.fromisoformat(str(value))
+
+
+def clips_only(cfg: Config, day: date | None) -> bool:
+    """Is `day` inside the `clips_only` period of config/backgrounds.yaml ({from, until}, both
+    days included)? A reel rendered on such a day takes a filmed clip, never a generated scene
+    (the owner's trial chosen at the review of 2026-12-20). No day: the usual rule."""
+    period = cfg.backgrounds.get("clips_only")
+    if day is None or not isinstance(period, dict):
+        return False
+    start, end = _day(period.get("from")), _day(period.get("until"))
+    return (start is None or day >= start) and (end is None or day <= end)
+
+
+def choose(cfg: Config, passage: Passage,
+           day: date | None = None) -> tuple[Background, str, Counter] | None:
+    """The background for a passage, the theme that chose it ("" for the default), scores.
+    day: the day the reel goes out; in a `clips_only` period only the clips are chosen from."""
     bgs, themes, default = catalogue(cfg)
+    if clips_only(cfg, day):
+        bgs = [b for b in bgs if not b.scene] or bgs
     if not bgs:
         return None
     scores = theme_scores(passage, themes)
@@ -326,10 +348,11 @@ def scene_size(cfg: Config) -> dict[str, int]:
 
 
 def pick(cfg: Config, passage: Passage, http: Http | None = None,
-         force: str | None = None) -> tuple[Path, dict[str, Any]]:
+         force: str | None = None, day: date | None = None) -> tuple[Path, dict[str, Any]]:
     """Background file for a passage, and what the manifest records about it.
-    force: the id of a background chosen by the owner (on-demand reels) instead of the theme."""
-    chosen = choose(cfg, passage)
+    force: the id of a background chosen by the owner (on-demand reels) instead of the theme;
+    day: the day the reel goes out (choose: a `clips_only` period)."""
+    chosen = choose(cfg, passage, day)
     if force:
         chosen = (by_id(cfg, force), CHOSEN, chosen[2] if chosen else Counter())
     if chosen is None:
@@ -353,6 +376,8 @@ def pick(cfg: Config, passage: Passage, http: Http | None = None,
             path = scenes.render(cfg, bg.scene, **size)
     info = {"id": bg.id, "source": bg.source, "theme": theme or "default",
             "scores": dict(scores)}
+    if not force and clips_only(cfg, day):
+        info["clips_only"] = True
     for key in ("page", "author", "pixabay_id"):
         if getattr(bg, key):
             info[key] = getattr(bg, key)

@@ -210,6 +210,17 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       3 vidéos ou 12 points d'écart, pas de différence"
     platforms: [youtube, facebook, instagram]
     kinds: [Reels, Shorts thématiques]
+  - what: "Un clip filmé pour tous les reels (une semaine)"
+    since: 2026-12-21
+    days: 7
+    where: "les reels du 21 au 27 décembre, matin et soir, partout (choix du propriétaire à la revue du 2026-12-20,
+      question à choix : « Tous les reels ») : jamais de scène générée, un clip choisi par thème parmi les clips, sinon
+      parmi tous (clips_only de config/backgrounds.yaml)"
+    judge: "à la revue du 3 janvier, les reels Instagram sous 12 vues : depuis le 26 novembre, 14 sur 20 sur une scène
+      générée (10 sur 10 au-delà de 35 s, 4 sur 10 en deçà) contre 0 sur 7 sur un clip ; un reel sur clip sous 12 vues
+      fait douter de la cause ; Facebook et YouTube, où le fond ne changeait rien, ne doivent pas baisser"
+    platforms: [instagram, facebook, youtube]
+    kinds: [Reels]
   - what: "« تخيّل لو… » : des sketches très animés, un film et ses trois shorts"
     since: 2026-12-14
     where: "le film le lundi 14 décembre (YouTube en 16:9, Facebook en vertical), ses trois shorts du 15 au 17 (Facebook,

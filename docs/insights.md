@@ -589,7 +589,7 @@ La chaîne TikTok à part (quran-themes-demo, `docs/tiktok.md`) envoie un brouil
 - **La question à lui poser** (choix), avec les chiffres à âge égal : continuer (quelles vidéos en anglais, combien par
   semaine), changer la forme au vu du critère, ou rien après le 14 jusqu'à ce que les chiffres tranchent.
 
-## À la revue du dimanche 13 décembre : placer les séries sans date
+## Revue du dimanche 13 décembre (faite le 20) : placer les séries sans date
 
 Trois séries de quran-themes-demo sont validées et sans date ; son calendrier (`docs/retention/calendar.md`) est plein
 jusqu'au mardi 26 janvier, une vidéo par jour, les dimanches de janvier libres.
@@ -607,6 +607,10 @@ jusqu'au mardi 26 janvier, une vidéo par jour, les dimanches de janvier libres.
   pour un short thématique, à d'autres heures), lui proposer (choix) de garder le reel sur YouTube du 14 au 19.
 - **« فاهمينها غلط » · Got It Wrong** : quatre shorts, validés le 3 décembre ; date à cette revue (son choix).
 - **« الصاحب ساحب »** : trois shorts sans narration, validés le 19 novembre ; en réserve, placés à la revue (son choix).
+
+**Placées à la revue du 20 décembre** (choix du propriétaire, question à choix : « Ép. 7 le 3, Ghalat ensuite ») : « فيه ناس
+كده » 7 le dimanche 3 janvier à 16:00, « فاهمينها غلط » les dimanches 10, 17, 24 et 31 janvier à 16:00 (`calendar.md` de
+quran-themes-demo), sans retirer de reel ; « الصاحب ساحب » reste en réserve.
 
 Ce qu'il faut pour décider :
 
@@ -635,6 +639,37 @@ La première revue de 20:23 avec le dépôt stats (ci-dessus, « Le relevé du d
 page, TikTok sous chaque vidéo (« relevé du … ») et la ligne « Portée des reels Facebook » des données manquantes remplie.
 Puis les colonnes que le propriétaire ajoute à l'extraction : `viewed_pct` (YouTube), `hook_3s_pct` et `drop_at_s`
 (TikTok), `quality` (Meta), la légende exacte des vidéos TikTok ; celles qui manquent encore, le dire dans le ticket.
+
+## Revue du dimanche 20 décembre (faite) : les décisions
+
+Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
+
+- **Un clip filmé pour tous les reels, du 21 au 27 décembre** (« Tous les reels ») : sur Instagram depuis le 26 novembre,
+  14 reels sur 20 sur une scène générée sont restés sous 12 vues (10 sur 10 au-delà de 35 s), 0 sur 7 sur un clip ;
+  `clips_only` de config/backgrounds.yaml, `trials` ; jugé le 3 janvier.
+- **Les dimanches de janvier à 16:00** : « فيه ناس كده » 7 le 3, « فاهمينها غلط » du 10 au 31 (ci-dessus).
+- **La production après le 26 janvier : décidée le 3 janvier** (« Décider le 3 janvier »), contre la recommandation de
+  la session (des sketches en shorts, sans film 16:9 : 1 218 vues à 48 h en médiane sur YouTube pour les sketches,
+  n = 5, contre 410 pour les autres shorts de 16:00, n = 10 ; les cinq films du run, 31 vues au plus).
+- **La chaîne TikTok : les brouillons du du'a seulement**, rien de neuf en anglais (« Du'a seulement ») : les accroches
+  anglaises n'ont pas doublé le temps regardé (3,4 s contre 3,8 s, n = 4), environ 600 vues par vidéo quelle qu'en soit
+  la forme.
+- **Brouillons TikTok « still processing »** : du 15 au 17, TikTok traitait encore le fichier après 600 s ; 10/38 et
+  11/38 sont arrivés quand même (publiés par lui le 17 et le 18), et chaque run suivant les avait renvoyés. Depuis, un
+  fichier envoyé en entier et encore en traitement compte comme un brouillon (`publishers/tiktok.py`), sans autre envoi.
+
+## À la revue du dimanche 3 janvier
+
+- **L'essai du clip filmé** (`trials`) : les reels Instagram sous 12 vues du 21 au 27, contre 14 sur 20 sur une scène
+  générée depuis le 26 novembre ; Facebook et YouTube ne doivent pas baisser. Puis la question (choix) : garder les clips,
+  revenir aux scènes, ou les scènes seulement pour les reels courts.
+- **La production après le 26 janvier** (son choix du 20 décembre) : des sketches en shorts sans film 16:9, ou un film
+  chaque lundi ; avec deux films de plus mesurés (« وتحسبونه هيّنًا » le 21, « سؤال صعب » le 28).
+- **Les reels du matin à 10:00 et sans la question du mot**, de retour depuis le 21 (`trials`).
+- **La revendication YouTube du 10 décembre** (« A two-letter word the Prophet ﷺ warned against », gwtzNWZLpJI) : ce que
+  le propriétaire a vu dans « Voir les options » ; si c'est la lecture de Muslim 2664 (Ryadussalihin.org, archive.org),
+  les dix autres lectures de ce lecteur dans le registre de quran-themes-demo sont à revoir avant leur sortie.
+- **TikTok** : plus de brouillon en double après un « still processing ».
 
 ## À la revue du dimanche 20 décembre : TikTok, Instagram, YouTube
 

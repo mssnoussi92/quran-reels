@@ -453,7 +453,8 @@ def main(argv: list[str] | None = None) -> int:
         else:
             rcfg = _reciter_for(cfg, key)
         today = datetime.now(ZoneInfo("Europe/Paris")).date()
-        print(render_passage(rcfg, key, hook_day=today if args.hook else None).video)
+        print(render_passage(rcfg, key, hook_day=today if args.hook else None,
+                             day=today).video)
         return 0
 
     if args.command == "meta-check":
@@ -475,12 +476,16 @@ def main(argv: list[str] | None = None) -> int:
         checked = publish_mod.meta_check(cfg, meta) if meta else None  # before rendering
         video = Path(args.target)
         if video.suffix != ".mp4":
+            from datetime import datetime
+            from zoneinfo import ZoneInfo
+
             from quran_reels.render import render_passage
             from quran_reels.selector.plan import resolve
 
             key = resolve(cfg, args.target)
             cfg = _reciter_for(cfg, key)
-            video = render_passage(cfg, key).video
+            video = render_passage(cfg, key,
+                                   day=datetime.now(ZoneInfo("Europe/Paris")).date()).video
         elif not video.is_file():
             raise SystemExit(f"{video}: no such file")
         return publish_mod.run(cfg, video, platforms, dry_run=args.dry_run, checked=checked)

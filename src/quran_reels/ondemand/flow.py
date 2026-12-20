@@ -8,6 +8,7 @@ import os
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from quran_reels import feed
 from quran_reels import publish as publish_mod
@@ -150,7 +151,8 @@ def run_preview(cfg: Config, gh: GitHub, hosting: Hosting, number: int, state: d
     gh.react(number, "eyes")
     pcfg = rec.with_reciter(checked.config(cfg), checked.reciter)     # basmala or not
     result = render_passage(pcfg, checked.key, background=checked.background,
-                            glosses=checked.glosses)
+                            glosses=checked.glosses,
+                            day=datetime.now(ZoneInfo("Europe/Paris")).date())
     video = result.video
     reel = publish_mod.load_reel(video)
     manifest = json.loads((video.with_suffix("") / "manifest.json").read_text(encoding="utf-8"))
