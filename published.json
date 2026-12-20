@@ -55,7 +55,8 @@
     "dua/3:53-53",
     "dua/3:147-147",
     "dua/3:190-191",
-    "dua/3:192-194"
+    "dua/3:192-194",
+    "dua/5:83-83"
    ]
   },
   "kahf-first-ten": {
@@ -2031,6 +2032,44 @@
     "reciter": "sayegh",
     "video": "youtube/003_192-194.mp4"
    }
+  },
+  "2026-12-20/evening": {
+   "queue": "themes",
+   "item": "dua/5:83-83",
+   "passage": "5:83-83",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1488972806751234",
+     "url": "https://www.facebook.com/reel/1488972806751234/",
+     "error": null,
+     "at": "2026-12-20T16:47:23+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18158732713492858",
+     "url": "https://www.instagram.com/reel/DhLXLbGsyBC/",
+     "error": null,
+     "at": "2026-12-20T16:47:23+00:00"
+    },
+    "tiktok": {
+     "status": "draft",
+     "id": "v_inbox_file~v2.7721428477504751638",
+     "url": null,
+     "error": null,
+     "at": "2026-12-20T16:47:23+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "tbwwMCI8ZvA",
+     "url": "https://youtube.com/shorts/tbwwMCI8ZvA",
+     "error": null,
+     "at": "2026-12-20T16:47:55+00:00"
+    }
+   },
+   "reciter": "sayegh",
+   "background": "sea",
+   "seconds": 28.9
   }
  },
  "removed": [
