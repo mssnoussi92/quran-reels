@@ -615,6 +615,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-20": {
+   "label": "« فيه ناس كده » 6 : أبو وشّين!!",
+   "videos": {
+    "facebook": "nas/short-6",
+    "instagram": "nas/short-6",
+    "youtube": "nas/short-6"
+   },
+   "at": "2026-12-20T08:45:31+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2406636816844318",
+     "url": "https://www.facebook.com/reel/2406636816844318/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.12368698000000222,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18116088815240977",
+     "url": "https://www.instagram.com/reel/DhKgik7uUk2/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.994280360000005,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "BlHYqTJZxtU",
+     "url": "https://youtube.com/shorts/BlHYqTJZxtU",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
