@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-21T14:50:00+00:00",
+ "updated": "2026-12-21T17:52:16+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-21-evening",
+   "kind": "daily",
+   "key": "2026-12-21/evening",
+   "day": "2026-12-21",
+   "time": "19:00",
+   "created": "2026-12-21T17:52:14+00:00",
+   "title": "5:114-114 · Surah Al-Ma'idah · سورة المائدة",
+   "passage": "5:114-114",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1034456783055076/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhOC2jsww3B/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "brouillon, non publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/RwoRLviJ1kk",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 16/38\nسورة المائدة · Surah Al-Ma'idah (5:114)\n\nقَالَ عِيسَى ٱبْنُ مَرْيَمَ ٱللَّهُمَّ رَبَّنَآ أَنزِلْ عَلَيْنَا مَآئِدَةً مِّنَ ٱلسَّمَآءِ تَكُونُ لَنَا عِيدًا لِّأَوَّلِنَا وَءَاخِرِنَا وَءَايَةً مِّنكَ ۖ وَٱرْزُقْنَا وَأَنتَ خَيْرُ ٱلرَّٰزِقِينَ ﴿١١٤﴾\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_المائدة #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-21-evening-005_114-114.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-21-evening-005_114-114-youtube.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 16/38 · سورة المائدة · Surah Al-Ma'idah (5:114)",
+    "description": "آيات الدعاء · Supplications from the Quran · 16/38\nسورة المائدة · Surah Al-Ma'idah (5:114)\n\nقَالَ عِيسَى ٱبْنُ مَرْيَمَ ٱللَّهُمَّ رَبَّنَآ أَنزِلْ عَلَيْنَا مَآئِدَةً مِّنَ ٱلسَّمَآءِ تَكُونُ لَنَا عِيدًا لِّأَوَّلِنَا وَءَاخِرِنَا وَءَايَةً مِّنكَ ۖ وَٱرْزُقْنَا وَأَنتَ خَيْرُ ٱلرَّٰزِقِينَ ﴿١١٤﴾\n114. Said Jesus, the son of Mary, \"O Allāh, our Lord, send down to us a table [spread with food] from the heaven to be for us a festival for the first of us and the last of us and a sign from You. And provide for us, and You are the best of providers.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahAlMaidah #سورة_المائدة #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-21-evening-005_114-114-youtube.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-21/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-21",
    "kind": "theme",
