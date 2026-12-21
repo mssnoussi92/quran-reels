@@ -1811,6 +1811,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-21": {
+   "label": "« وتحسبونه هيّنًا » : le film (à produire : ses trois shorts, 24:15, Bukhari 6478)",
+   "videos": {
+    "facebook": "hayyin-9x16/film",
+    "youtube": "hayyin/film",
+    "instagram": "quiz/short-7"
+   },
+   "at": "2026-12-21T14:41:37+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1134232752999888",
+     "url": "https://www.facebook.com/reel/1134232752999888/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.12846413700003723,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "G7UpXgD5s0U",
+     "url": "https://www.youtube.com/watch?v=G7UpXgD5s0U",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18083459507425371",
+     "url": "https://www.instagram.com/reel/DhNuoIrgdXW/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.518886920999876,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    }
+   }
   }
  }
 }
