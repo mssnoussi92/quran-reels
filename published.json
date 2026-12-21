@@ -28,7 +28,8 @@
     "juz-amma/94:1-8",
     "juz-amma/92:1-11",
     "juz-amma/92:12-21",
-    "juz-amma/91:1-15"
+    "juz-amma/91:1-15",
+    "juz-amma/90:1-10"
    ]
   },
   "themes": {
@@ -2070,6 +2071,41 @@
    "reciter": "sayegh",
    "background": "sea",
    "seconds": 28.9
+  },
+  "2026-12-21/morning": {
+   "queue": "reading",
+   "item": "juz-amma/90:1-10",
+   "passage": "90:1-10",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1683580743464433",
+     "url": "https://www.facebook.com/reel/1683580743464433/",
+     "error": null,
+     "at": "2026-12-21T08:50:21+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18364161505171065",
+     "url": "https://www.instagram.com/reel/DhNFasNh_HN/",
+     "error": null,
+     "at": "2026-12-21T08:50:21+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "yQxK2BRRfAA",
+     "url": "https://youtube.com/shorts/yQxK2BRRfAA",
+     "error": null,
+     "at": "2026-12-21T08:54:06+00:00"
+    }
+   },
+   "reciter": "fares_abbad",
+   "background": "river",
+   "seconds": 41.4,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/090_001-010.mp4"
+   }
   }
  },
  "removed": [
