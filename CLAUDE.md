@@ -373,7 +373,10 @@ minutage. Le cache se remplit à la demande : `render` télécharge ce qui manqu
   14 décembre ; à la revue du 2026-12-06, +37 % de temps regardé au lieu du double de son critère : rien de neuf en anglais
   après le 14, les accroches anglaises jugées à la revue du 20 ; demande du
   propriétaire, 2026-11-29 ; à partir du 2026-11-30) : `themes.yml` avec `page: tiktok`, `config/themes-tiktok.yaml`,
-  `calendar-tiktok.md` de quran-themes-demo, **directement, sans la vérification de Meta** (sa décision du même jour : voir
+  `calendar-tiktok.md` de quran-themes-demo, **directement, sans la vérification de Meta** ; **les 23, 24 et 25 décembre, un
+  essai : les trois shorts de « تخيّل لو… » tels quels, en arabe** (choix du propriétaire, 2026-12-20 : TikTok donne
+  ≈ 600 vues à chaque vidéo quelle qu'en soit la forme ; les sketches, en tête partout ailleurs, n'y avaient jamais été
+  essayés ; `trials`, jugé le 3 janvier) (sa décision du même jour : voir
   la règle 6) ; il les publie depuis l'application (docs/themes.md, « La chaîne TikTok »).
 - YouTube : **le run `daily` met en ligne le Short du calendrier** (2026-11-21, choix du
   propriétaire ; `publishers/youtube.py`, `daily.to_youtube`) : plus de verrouillage en privé

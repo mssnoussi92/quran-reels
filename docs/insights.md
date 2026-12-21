@@ -670,6 +670,10 @@ Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
   le propriétaire a vu dans « Voir les options » ; si c'est la lecture de Muslim 2664 (Ryadussalihin.org, archive.org),
   les dix autres lectures de ce lecteur dans le registre de quran-themes-demo sont à revoir avant leur sortie.
 - **TikTok** : plus de brouillon en double après un « still processing ».
+- **TikTok : trois sketches en arabe** (« تخيّل لو… » 1 à 3, brouillons des 23, 24 et 25 décembre ; son choix du
+  20 décembre, `trials`) : dans le relevé du dimanche, à âge égal, contre les ≈ 600 vues de chaque vidéo de la chaîne en
+  anglais et les 522 du du'a. Le double ou plus : la question (choix) de versions anglaises des sketches ; sinon le du'a
+  seul.
 - **Le reel du du'a à 19:00** (son choix du 20 décembre, à partir du 21 ; `trials`) : les vidéos thématiques de 16:00
   avant / après, par plateforme. Au 20 décembre, rien ne montrait que le reel de 18:00 les freinait (Instagram
   1 399 vues à 48 h en médiane avec lui, 263 sans ; Facebook 177 contre 212, YouTube 410 contre 497, 4 vidéos sans) ; les
