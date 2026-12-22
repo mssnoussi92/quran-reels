@@ -29,7 +29,8 @@
     "juz-amma/92:1-11",
     "juz-amma/92:12-21",
     "juz-amma/91:1-15",
-    "juz-amma/90:1-10"
+    "juz-amma/90:1-10",
+    "juz-amma/90:11-20"
    ]
   },
   "themes": {
@@ -2148,6 +2149,41 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/005_114-114.mp4"
+   }
+  },
+  "2026-12-22/morning": {
+   "queue": "reading",
+   "item": "juz-amma/90:11-20",
+   "passage": "90:11-20",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "2367958314004543",
+     "url": "https://www.facebook.com/reel/2367958314004543/",
+     "error": null,
+     "at": "2026-12-22T08:49:40+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18158074603549590",
+     "url": "https://www.instagram.com/reel/DhPqIeuTuMc/",
+     "error": null,
+     "at": "2026-12-22T08:49:40+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "Rc_jm9u4vrg",
+     "url": "https://youtube.com/shorts/Rc_jm9u4vrg",
+     "error": null,
+     "at": "2026-12-22T08:53:33+00:00"
+    }
+   },
+   "reciter": "budair",
+   "background": "pb-autumn-birches",
+   "seconds": 52.2,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/090_011-020.mp4"
    }
   }
  },
