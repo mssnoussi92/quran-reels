@@ -1867,6 +1867,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-22": {
+   "label": "« وتحسبونه هيّنًا » 1 : «هو فعلاً كده!»… وحسناتك ممكن تروح له (la ghiba, Bukhari 2449, 49:12)",
+   "videos": {
+    "facebook": "hayyin/short-1",
+    "instagram": "hayyin/short-1",
+    "youtube": "hayyin/short-1"
+   },
+   "at": "2026-12-22T14:41:26+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1823998459734111",
+     "url": "https://www.facebook.com/reel/1823998459734111/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.15479736899999352,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18449425627198433",
+     "url": "https://www.instagram.com/reel/DhQS-r4Bu6W/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.899633590999997,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "DkGBfYMSasg",
+     "url": "https://youtube.com/shorts/DkGBfYMSasg",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
