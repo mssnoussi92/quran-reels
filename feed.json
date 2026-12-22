@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-22T14:48:10+00:00",
+ "updated": "2026-12-22T17:47:31+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-22-evening",
+   "kind": "daily",
+   "key": "2026-12-22/evening",
+   "day": "2026-12-22",
+   "time": "19:00",
+   "created": "2026-12-22T17:47:30+00:00",
+   "title": "7:23-23 · Surah Al-A'raf · سورة الأعراف",
+   "passage": "7:23-23",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1179074557907527/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhQnnTvhhG0/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "brouillon, non publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/mJIKf-tiZbU",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 17/38\nسورة الأعراف · Surah Al-A'raf (7:23)\n\nقَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ ﴿٢٣﴾\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الأعراف #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-22-evening-007_023-023.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-22-evening-007_023-023.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 17/38 · سورة الأعراف · Surah Al-A'raf (7:23)",
+    "description": "آيات الدعاء · Supplications from the Quran · 17/38\nسورة الأعراف · Surah Al-A'raf (7:23)\n\nقَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ ﴿٢٣﴾\n23. They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahAlAraf #سورة_الأعراف #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-22-evening-007_023-023.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-22/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-22",
    "kind": "theme",
