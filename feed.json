@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-23T08:55:28+00:00",
+ "updated": "2026-12-23T09:43:48+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-23-tiktok",
+   "kind": "theme",
+   "key": "theme:2026-12-23-tiktok",
+   "day": "2026-12-23",
+   "time": "11:00",
+   "created": "2026-12-23T09:43:47+00:00",
+   "title": "What if you woke up rich? · لو صحيت لقيت نفسك غني؟",
+   "passage": "« تخيّل لو… » 1 : « لو صحيت لقيت نفسك غني؟ » (arabe, sous-titres anglais ; essai)",
+   "label": "What if you woke up rich? · لو صحيت لقيت نفسك غني؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "TikTok",
+     "url": null,
+     "label": "brouillon, non publié"
+    }
+   ],
+   "tiktok": "لو صحيت لقيت نفسك غني؟\nWhat if you woke up rich?\n\nلو صحيت لقيت نفسك غني… هتفضل زي ما إنت؟\nIf you woke up rich… would you still be the same?\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n#الرزق #القرآن_الكريم #تخيل_لو #Quran #سورة_الشورى\n",
+   "video": {
+    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-short-1-tharwa-tiktok.mp4"
+   },
+   "youtube": null,
+   "notes": [],
+   "match": [
+    "theme:takhayyal/short-1"
+   ]
+  },
   {
    "id": "daily/2026-12-23-morning",
    "kind": "daily",
