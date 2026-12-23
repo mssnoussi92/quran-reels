@@ -269,6 +269,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-23": {
+   "label": "« تخيّل لو… » 1 : « لو صحيت لقيت نفسك غني؟ » (arabe, sous-titres anglais ; essai)",
+   "videos": {
+    "tiktok": "takhayyal/short-1"
+   },
+   "at": "2026-12-23T09:43:04+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7722432470079391747",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
