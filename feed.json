@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-23T09:43:48+00:00",
+ "updated": "2026-12-23T14:46:30+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-23",
+   "kind": "theme",
+   "key": "theme:2026-12-23",
+   "day": "2026-12-23",
+   "time": "16:00",
+   "created": "2026-12-23T14:46:29+00:00",
+   "title": "“Look what he said about you”: the Quran has a name for it · «شوف فلان قال عليك إيه»… القرآن سمّاها",
+   "passage": "« وتحسبونه هيّنًا » 2 : «شوف فلان قال عليك إيه»… القرآن سمّاها (la namima, 68:10-11, Bukhari 216)",
+   "label": "“Look what he said about you”: the Quran has a name for it · «شوف فلان قال عليك إيه»… القرآن سمّاها",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1714513576723403/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhS3oLuOjCx/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/BcI0SRJM3BI",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "«شوف فلان قال عليك إيه»… القرآن سمّاها · “Look what he said about you”: the Quran has a name for it",
+    "description": "سكرين شوت… وبعدين تحويل. القرآن سمّى اللي بيعمل كده: «مشّاء بنميم» (القلم 11). والنبي صلى الله عليه وسلم قال نفس الكلمة لما عدّى على قبرين. ومش كل كلام بيتنقل نميمة: النميمة إنك تنقله عشان توقّع بين الناس.\n\nA screenshot, then “forward”. The Quran names the one who does it: a walker with tale-bearing (68:11). The Prophet ﷺ used the same word when he passed by two graves. Not every word passed on is namima: namima is passing it on to set people against each other.\n\nوتحسبونه هيّنًا · 2 · You Think It Is Small · 2\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah Al-Qalam (68:10-11) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/68/10-11\n• Meaning after Tafsir as-Sa'di (68:11) · https://quran.com/68:11/tafsirs/ar-tafseer-al-saddi\n• Meaning after Al-Tafsir al-Muyassar (68:10) · https://quran.com/68:10/tafsirs/ar-tafsir-muyassar\n• Sahih al-Bukhari 216 (told in the narration's own words) · https://sunnah.com/bukhari:216\n• Sahih al-Bukhari 216 · Reading: Abu Malik Ibn Abd'Azeez as-Salafi al-Asqalane · https://sunnah.com/bukhari:216\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#النميمة #القرآن_الكريم #وتحسبونه_هينا #Quran #تزكية_النفس",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-hayyin/hayyin-short-2-namima.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-hayyin/hayyin-short-2-namima-cover.jpg",
+    "url": "https://youtube.com/shorts/BcI0SRJM3BI"
+   },
+   "notes": [],
+   "match": [
+    "theme:hayyin/short-2"
+   ]
+  },
   {
    "id": "theme/2026-12-23-tiktok",
    "kind": "theme",
