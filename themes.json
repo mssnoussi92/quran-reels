@@ -1923,6 +1923,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-23": {
+   "label": "« وتحسبونه هيّنًا » 2 : «شوف فلان قال عليك إيه»… القرآن سمّاها (la namima, 68:10-11, Bukhari 216)",
+   "videos": {
+    "facebook": "hayyin/short-2",
+    "instagram": "hayyin/short-2",
+    "youtube": "hayyin/short-2"
+   },
+   "at": "2026-12-23T14:41:25+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1714513576723403",
+     "url": "https://www.facebook.com/reel/1714513576723403/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.10780119600002536,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18080675483479732",
+     "url": "https://www.instagram.com/reel/DhS3oLuOjCx/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.68792847200001,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "BcI0SRJM3BI",
+     "url": "https://youtube.com/shorts/BcI0SRJM3BI",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
