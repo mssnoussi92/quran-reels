@@ -63,7 +63,8 @@
     "dua/5:83-83",
     "dua/5:114-114",
     "dua/7:23-23",
-    "dua/7:47-47"
+    "dua/7:47-47",
+    "dua/7:126-126"
    ]
   },
   "kahf-first-ten": {
@@ -2335,6 +2336,48 @@
    "reciter": "sayegh",
    "background": "pb-ama-dablam",
    "seconds": 52.9
+  },
+  "2026-12-24/evening": {
+   "queue": "themes",
+   "item": "dua/7:126-126",
+   "passage": "7:126-126",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1558715996313386",
+     "url": "https://www.facebook.com/reel/1558715996313386/",
+     "error": null,
+     "at": "2026-12-24T17:46:30+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "17874624081659694",
+     "url": "https://www.instagram.com/reel/DhVxJABz-by/",
+     "error": null,
+     "at": "2026-12-24T17:46:30+00:00"
+    },
+    "tiktok": {
+     "status": "draft",
+     "id": "v_inbox_file~v2.7722928127931942934",
+     "url": null,
+     "error": null,
+     "at": "2026-12-24T17:46:30+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "oi2QQthZoiY",
+     "url": "https://youtube.com/shorts/oi2QQthZoiY",
+     "error": null,
+     "at": "2026-12-24T17:50:21+00:00"
+    }
+   },
+   "reciter": "minshawi",
+   "background": "pb-alpine-peak",
+   "seconds": 27.3,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/007_126-126.mp4"
+   }
   }
  },
  "removed": [
