@@ -31,7 +31,8 @@
     "juz-amma/91:1-15",
     "juz-amma/90:1-10",
     "juz-amma/90:11-20",
-    "juz-amma/89:1-14"
+    "juz-amma/89:1-14",
+    "juz-amma/89:15-20"
    ]
   },
   "themes": {
@@ -2303,6 +2304,37 @@
     "reciter": "sayegh",
     "video": "youtube/007_047-047.mp4"
    }
+  },
+  "2026-12-24/morning": {
+   "queue": "reading",
+   "item": "juz-amma/89:15-20",
+   "passage": "89:15-20",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "2133136300723323",
+     "url": "https://www.facebook.com/reel/2133136300723323/",
+     "error": null,
+     "at": "2026-12-24T08:49:15+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18027643163723756",
+     "url": "https://www.instagram.com/reel/DhUzplPIKEC/",
+     "error": null,
+     "at": "2026-12-24T08:49:15+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "yDIiB6iXd1s",
+     "url": "https://youtube.com/shorts/yDIiB6iXd1s",
+     "error": null,
+     "at": "2026-12-24T08:49:47+00:00"
+    }
+   },
+   "reciter": "sayegh",
+   "background": "pb-ama-dablam",
+   "seconds": 52.9
   }
  },
  "removed": [
