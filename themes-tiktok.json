@@ -287,6 +287,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-24": {
+   "label": "« تخيّل لو… » 2 : « لو دعوة الغضب اتحققت؟ » (arabe, sous-titres anglais ; essai)",
+   "videos": {
+    "tiktok": "takhayyal/short-2"
+   },
+   "at": "2026-12-24T09:43:15+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7722803658769008662",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
