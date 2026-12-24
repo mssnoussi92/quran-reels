@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-23T17:49:00+00:00",
+ "updated": "2026-12-24T08:50:04+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-24-morning",
+   "kind": "daily",
+   "key": "2026-12-24/morning",
+   "day": "2026-12-24",
+   "time": "10:00",
+   "created": "2026-12-24T08:50:03+00:00",
+   "title": "89:15-20 · Surah Al-Fajr · سورة الفجر",
+   "passage": "89:15-20",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/2133136300723323/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhUzplPIKEC/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/yDIiB6iXd1s",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "سورة الفجر · Surah Al-Fajr (89:15-20)\n\nفَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ فَأَكْرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ رَبِّىٓ أَكْرَمَنِ ﴿١٥﴾\nوَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ رَبِّىٓ أَهَـٰنَنِ ﴿١٦﴾\nكَلَّا ۖ بَل لَّا تُكْرِمُونَ ٱلْيَتِيمَ ﴿١٧﴾\nوَلَا تَحَـٰٓضُّونَ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ ﴿١٨﴾\nوَتَأْكُلُونَ ٱلتُّرَاثَ أَكْلًا لَّمًّا ﴿١٩﴾\nوَتُحِبُّونَ ٱلْمَالَ حُبًّا جَمًّا ﴿٢٠﴾\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الفجر #جزء_عم #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-24-morning-089_015-020.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-24-morning-089_015-020.mp4"
+   },
+   "youtube": {
+    "title": "سورة الفجر · Surah Al-Fajr (89:15-20)",
+    "description": "سورة الفجر · Surah Al-Fajr (89:15-20)\n\nفَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ فَأَكْرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ رَبِّىٓ أَكْرَمَنِ ﴿١٥﴾\n15. And as for man, when his Lord tries him and [thus] is generous to him and favors him, he says, \"My Lord has honored me.\"\n\nوَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ رَبِّىٓ أَهَـٰنَنِ ﴿١٦﴾\n16. But when He tries him and restricts his provision, he says, \"My Lord has humiliated me.\"\n\nكَلَّا ۖ بَل لَّا تُكْرِمُونَ ٱلْيَتِيمَ ﴿١٧﴾\n17. No! But you do not honor the orphan\n\nوَلَا تَحَـٰٓضُّونَ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ ﴿١٨﴾\n18. And you do not encourage one another to feed the poor.\n\nوَتَأْكُلُونَ ٱلتُّرَاثَ أَكْلًا لَّمًّا ﴿١٩﴾\n19. And you consume inheritance, devouring [it] altogether,\n\nوَتُحِبُّونَ ٱلْمَالَ حُبًّا جَمًّا ﴿٢٠﴾\n20. And you love wealth with immense love.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAlFajr #سورة_الفجر #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-24-morning-089_015-020.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-24/morning"
+   ]
+  },
   {
    "id": "daily/2026-12-23-evening",
    "kind": "daily",
@@ -2190,177 +2236,6 @@
    "notes": [],
    "match": [
     "theme:accroches/short-4"
-   ]
-  },
-  {
-   "id": "daily/2026-12-09-evening",
-   "kind": "daily",
-   "key": "2026-12-09/evening",
-   "day": "2026-12-09",
-   "time": "18:00",
-   "created": "2026-12-09T16:51:11+00:00",
-   "title": "2:201-201 · Surah Al-Baqarah · سورة البقرة",
-   "passage": "2:201-201",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/2051115472249953/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DgvCmzot4-p/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok (brouillon)",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/KJi-AXFMKfk",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "آيات الدعاء · Supplications from the Quran · 4/38\nسورة البقرة · Surah Al-Baqarah (2:201)\n\nوَمِنْهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ٱلنَّارِ ﴿٢٠١﴾\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_البقرة #أدعية_قرآنية #QuranWordsDaily #Quran\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-09-evening-002_201-201.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-09-evening-002_201-201-youtube.mp4"
-   },
-   "youtube": {
-    "title": "آيات الدعاء · Supplications from the Quran · 4/38 · سورة البقرة · Surah Al-Baqarah (2:201)",
-    "description": "آيات الدعاء · Supplications from the Quran · 4/38\nسورة البقرة · Surah Al-Baqarah (2:201)\n\nوَمِنْهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ٱلنَّارِ ﴿٢٠١﴾\n201. But among them is he who says, \"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahAlBaqarah #سورة_البقرة #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-09-evening-002_201-201-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-12-09/evening"
-   ]
-  },
-  {
-   "id": "theme/2026-12-09",
-   "kind": "theme",
-   "key": "theme:2026-12-09",
-   "day": "2026-12-09",
-   "time": "16:00",
-   "created": "2026-12-09T14:46:40+00:00",
-   "title": "“When God guides me…” Two verses answer it · «لما ربنا يهديني»… آيتين بيردّوا عليها",
-   "passage": "« مخيّر ولا مسيّر؟ », short 2 : «لما ربنا يهديني»",
-   "label": "“When God guides me…” Two verses answer it · «لما ربنا يهديني»… آيتين بيردّوا عليها",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/903416932834054/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/Dgu0jWAh35F/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/mL4pM9S0hic",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": {
-    "title": "«لما ربنا يهديني»… آيتين بيردّوا عليها · “When God guides me…” Two verses answer it",
-    "description": "«لما ربنا يهديني… هبقى أصلّي.» في آيتين ورا بعض، كلمة «شاء» جت مرتين: مرة ليك ومرة لربنا. ليك مشيئة حقيقية وفعل حقيقي، ومشيئتك ماشية تحت مشيئة ربنا: لا إنت مجبور، ولا مشيئتك برّه مشيئته.\n\n“When God guides me, I'll start praying.” In two verses in a row, the word “wills” comes twice: once for you, once for God. You have a real will and real deeds, and your will runs under God's will: you are not forced, and your will is not outside His.\n\nمخيّر ولا مسيّر؟ · الجزء ٢ من ٣ · Free will or fate? · part 2/3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Surah At-Takwir (81:28-29) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/81/28-29\n• Meaning after Tafsir as-Sa'di (81:29) · https://quran.com/81:29/tafsirs/ar-tafseer-al-saddi\n• Meaning after Al-Tafsir al-Muyassar (81:29) · https://quran.com/81:29/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#القضاء_والقدر #القرآن_الكريم #Quran #مخير_ولا_مسير",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-short-2-shaa.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-qadar/qadar-short-2-shaa-cover.jpg",
-    "url": "https://youtube.com/shorts/mL4pM9S0hic"
-   },
-   "notes": [],
-   "match": [
-    "theme:qadar/short-2"
-   ]
-  },
-  {
-   "id": "theme/2026-12-09-tiktok",
-   "kind": "theme",
-   "key": "theme:2026-12-09-tiktok",
-   "day": "2026-12-09",
-   "time": "11:00",
-   "created": "2026-12-09T09:43:43+00:00",
-   "title": "Try this: think of a mistake you made… twice. · Essaie : pense à une erreur que tu as faite… deux fois.",
-   "passage": "Le pilote des accroches : « Try this: think of a mistake you made… twice. » (« والنبي ﷺ علّمنا » 1 en anglais)",
-   "label": "Try this: think of a mistake you made… twice. · Essaie : pense à une erreur que tu as faite… deux fois.",
-   "reciter": "",
-   "results": [
-    {
-     "name": "TikTok",
-     "url": null,
-     "label": "brouillon, non publié"
-    }
-   ],
-   "tiktok": "Try this: think of a mistake you made… twice.\nEssaie : pense à une erreur que tu as faite… deux fois.\n\nal-Bukhari 6133\n\n🎙️ AI-generated voice (Gemini TTS, English) · Voix du narrateur générée par IA\n\n#Quran #Islam #Muslim #QuranRecitation\n",
-   "video": {
-    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-tiktok/tiktok-short-10-juhr-en-tiktok.mp4"
-   },
-   "youtube": null,
-   "notes": [],
-   "match": [
-    "theme:tiktok/short-10"
-   ]
-  },
-  {
-   "id": "theme/2026-12-09-matin",
-   "kind": "theme",
-   "key": "theme:2026-12-09-matin",
-   "day": "2026-12-09",
-   "time": "10:00",
-   "created": "2026-12-09T08:47:31+00:00",
-   "title": "Every day I say: I'll start tomorrow… · أنا كل يوم بقول: بكرة هبدأ…",
-   "passage": "« بس ربنا قال » 3 : أنا كل يوم بقول: بكرة هبدأ… (l'aveu, bonhomme)",
-   "label": "Every day I say: I'll start tomorrow… · أنا كل يوم بقول: بكرة هبدأ…",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1054053951058232/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DguLiznzoAz/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/JNelBxZR444",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": {
-    "title": "أنا كل يوم بقول: بكرة هبدأ… · Every day I say: I'll start tomorrow…",
-    "description": "بكرة هبدأ… كل يوم. وربنا قال في سورة البلد (90:4): التعب جزء من الدنيا… فاتعب في حاجة تستاهل.\n\nI'll start tomorrow… every day. In Surah Al-Balad (90:4), toil is part of this life (as-Sa'di): so toil for something worth it.\n\nبس ربنا قال · 3 · But Allah Said · 3\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Surah Al-Balad (90:4) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/90/4\n• Meaning after Tafsir as-Sa'di (90:4) · https://quran.com/90:4/tafsirs/ar-tafseer-al-saddi\n• Meaning after Al-Tafsir al-Muyassar (90:4) · https://quran.com/90:4/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#بكرة_هبدأ #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_البلد",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-3-kabad.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-accroches/accroches-short-3-kabad-cover.jpg",
-    "url": "https://youtube.com/shorts/JNelBxZR444"
-   },
-   "notes": [],
-   "match": [
-    "theme:accroches/short-3"
    ]
   }
  ]
