@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-24",
+ "created": "2026-12-24T14:47:34+00:00",
+ "key": "theme:2026-12-24",
+ "day": "2026-12-24",
+ "time": "16:00",
+ "title": "You did it so they would say it… and they did · عملتها عشان يتقال… واتقال",
+ "passage": "« وتحسبونه هيّنًا » 3 : عملتها عشان يتقال… واتقال (le riya', Muslim 1905, 2:264)",
+ "label": "You did it so they would say it… and they did · عملتها عشان يتقال… واتقال",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1684661846468042/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DhVcgskIxKi/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/1PlF3CJIDAs",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "عملتها عشان يتقال… واتقال · You did it so they would say it… and they did",
+  "description": "النبي صلى الله عليه وسلم حكى عن واحد صرف فلوسه في كل باب خير… واتقال له يوم القيامة: عملت كده عشان يتقال كريم… واتقال. والقرآن رسمها: تراب على صخرة ناعمة… ونزل مطر جامد (البقرة 264). المشكلة مش إن الناس شافوك… المشكلة إنك عملتها عشان يشوفوك.\n\nThe Prophet ﷺ told of a man who spent on every door of good, and was told on the Day of Resurrection: you did it so that people would say “generous”… and they said it. The Quran paints it: dust on a smooth rock, then heavy rain (2:264). The problem is not that people saw you; it is doing it so that they see you.\n\nوتحسبونه هيّنًا · 3 · You Think It Is Small · 3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Sahih Muslim 1905a (told in the narration's own words) · https://sunnah.com/muslim:1905a\n• Surah Al-Baqarah (2:264) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/2/264\n• Meaning after Al-Tafsir al-Muyassar (2:264) · https://quran.com/2:264/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir Ibn Kathir (2:264) · https://quran.com/2:264/tafsirs/ar-tafsir-ibn-kathir\n• Meaning after Tafsir as-Sa'di (2:264) · https://quran.com/2:264/tafsirs/ar-tafseer-al-saddi\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#الرياء #القرآن_الكريم #وتحسبونه_هينا #Quran #تزكية_النفس",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-hayyin/hayyin-short-3-riya.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-hayyin/hayyin-short-3-riya-cover.jpg",
+  "url": "https://youtube.com/shorts/1PlF3CJIDAs"
+ },
+ "match": [
+  "theme:hayyin/short-3"
+ ],
+ "notes": []
+}
