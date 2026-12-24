@@ -1979,6 +1979,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-24": {
+   "label": "« وتحسبونه هيّنًا » 3 : عملتها عشان يتقال… واتقال (le riya', Muslim 1905, 2:264)",
+   "videos": {
+    "facebook": "hayyin/short-3",
+    "instagram": "hayyin/short-3",
+    "youtube": "hayyin/short-3"
+   },
+   "at": "2026-12-24T14:41:30+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1684661846468042",
+     "url": "https://www.facebook.com/reel/1684661846468042/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.14650435699996933,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18122087351134821",
+     "url": "https://www.instagram.com/reel/DhVcgskIxKi/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.53495185899999,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "1PlF3CJIDAs",
+     "url": "https://youtube.com/shorts/1PlF3CJIDAs",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
