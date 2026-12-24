@@ -1,0 +1,27 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-24-tiktok",
+ "created": "2026-12-24T09:44:04+00:00",
+ "key": "theme:2026-12-24-tiktok",
+ "day": "2026-12-24",
+ "time": "11:00",
+ "title": "What if your angry prayer came true? · لو دعوة الغضب اتحققت؟",
+ "passage": "« تخيّل لو… » 2 : « لو دعوة الغضب اتحققت؟ » (arabe, sous-titres anglais ; essai)",
+ "label": "What if your angry prayer came true? · لو دعوة الغضب اتحققت؟",
+ "results": [
+  {
+   "name": "TikTok",
+   "url": null,
+   "label": "brouillon, non publié"
+  }
+ ],
+ "tiktok": "لو دعوة الغضب اتحققت؟\nWhat if your angry prayer came true?\n\nلو كل دعوة بتقولها وإنت متعصّب اتحققت… كان زمانك فين؟\nIf every prayer you said in anger came true… where would you be now?\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n#الدعاء #القرآن_الكريم #تخيل_لو #Quran #سورة_يونس\n",
+ "video": {
+  "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-short-2-daawa-tiktok.mp4"
+ },
+ "youtube": null,
+ "match": [
+  "theme:takhayyal/short-2"
+ ],
+ "notes": []
+}
