@@ -2035,6 +2035,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-25": {
+   "label": "« لاحظت الفرق؟ » 2 : l'adab (18:79 et 18:82)",
+   "videos": {
+    "facebook": "farq/short-2",
+    "instagram": "farq/short-2",
+    "youtube": "farq/short-2"
+   },
+   "at": "2026-12-25T14:53:55+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2424490698316107",
+     "url": "https://www.facebook.com/reel/2424490698316107/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.12116005100000393,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18115494791289523",
+     "url": "https://www.instagram.com/reel/DhYCqQJPuMB/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.827331316999988,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "n8QVgIQ41oY",
+     "url": "https://youtube.com/shorts/n8QVgIQ41oY",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
