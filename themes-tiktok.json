@@ -305,6 +305,24 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-25": {
+   "label": "« تخيّل لو… » 3 : « لو الليل ما خلصش؟ » (arabe, sous-titres anglais ; essai)",
+   "videos": {
+    "tiktok": "takhayyal/short-3"
+   },
+   "at": "2026-12-25T11:37:17+00:00",
+   "results": {
+    "tiktok": {
+     "platform": "tiktok",
+     "status": "draft",
+     "remote_id": "v_inbox_file~v2.7723204096051873814",
+     "url": null,
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
