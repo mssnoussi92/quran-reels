@@ -445,7 +445,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "facebook",
    "id": "1153480673829898",
    "url": "https://www.facebook.com/reel/1153480673829898/",
@@ -574,7 +574,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "instagram",
    "id": "18023724101941774",
    "url": "https://www.instagram.com/reel/Df-H5WqAhCK/",
@@ -638,7 +638,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "facebook",
    "id": "2196235264587615",
    "url": "https://www.facebook.com/reel/2196235264587615/",
@@ -767,7 +767,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "instagram",
    "id": "18276556963307081",
    "url": "https://www.instagram.com/reel/DgAsqVkGTzR/",
@@ -835,7 +835,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "facebook",
    "id": "1364713212342819",
    "url": "https://www.facebook.com/reel/1364713212342819/",
@@ -964,7 +964,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "instagram",
    "id": "18006263232009380",
    "url": "https://www.instagram.com/reel/DgDR0y5iJVY/",
@@ -1032,7 +1032,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "facebook",
    "id": "987668027292417",
    "url": "https://www.facebook.com/reel/987668027292417/",
@@ -1161,7 +1161,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "instagram",
    "id": "18102270359536058",
    "url": "https://www.instagram.com/reel/DgF2xCNgSYb/",
@@ -1233,7 +1233,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "facebook",
    "id": "28816270594721578",
    "url": "https://www.facebook.com/reel/28816270594721578/",
@@ -1362,7 +1362,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "instagram",
    "id": "18651240013058407",
    "url": "https://www.instagram.com/reel/DgIbByRAVrO/",
@@ -1430,7 +1430,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "facebook",
    "id": "1667770361418631",
    "url": "https://www.facebook.com/reel/1667770361418631/",
@@ -1559,7 +1559,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "instagram",
    "id": "18132444337868070",
    "url": "https://www.instagram.com/reel/DgLADNeBqme/",
@@ -1579,8 +1579,8 @@
   "facebook:1171922492007893": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-04T01:53:23+00:00",
-     "age_h": 177.0,
+     "at": "2026-12-25T02:19:37+00:00",
+     "age_h": 681.5,
      "m": {
       "views": 211,
       "replays": 18,
@@ -1613,9 +1613,21 @@
       "avg_watch": 4.8,
       "watch_pct": 8.2
      }
+    },
+    "28d": {
+     "at": "2026-12-25T02:19:37+00:00",
+     "age_h": 681.5,
+     "m": {
+      "views": 211,
+      "replays": 18,
+      "follows": 0,
+      "likes": 5,
+      "avg_watch": 4.8,
+      "watch_pct": 8.2
+     }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "facebook",
    "id": "1171922492007893",
    "url": "https://www.facebook.com/reel/1171922492007893/",
@@ -1684,18 +1696,18 @@
   "instagram:17942108844402378": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-04T01:53:23+00:00",
-     "age_h": 177.0,
+     "at": "2026-12-25T02:19:37+00:00",
+     "age_h": 681.5,
      "m": {
-      "views": 118,
+      "views": 121,
       "reach": 115,
       "likes": 27,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "hook": 9.2,
-      "avg_watch": 2.0,
-      "watch_pct": 3.4
+      "hook": 10.0,
+      "avg_watch": 2.5,
+      "watch_pct": 4.3
      }
     },
     "48h": {
@@ -1727,9 +1739,24 @@
       "avg_watch": 2.0,
       "watch_pct": 3.4
      }
+    },
+    "28d": {
+     "at": "2026-12-25T02:19:37+00:00",
+     "age_h": 681.5,
+     "m": {
+      "views": 121,
+      "reach": 115,
+      "likes": 27,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "hook": 10.0,
+      "avg_watch": 2.5,
+      "watch_pct": 4.3
+     }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "instagram",
    "id": "17942108844402378",
    "url": "https://www.instagram.com/reel/DgNkoLThl8N/",
@@ -1782,7 +1809,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "facebook",
    "id": "1784222743710097",
    "url": "https://www.facebook.com/reel/1784222743710097/",
@@ -1896,7 +1923,7 @@
      }
     }
    },
-   "seen": "2026-12-24T02:21:16+00:00",
+   "seen": "2026-12-25T02:19:37+00:00",
    "platform": "instagram",
    "id": "18121059301998574",
    "url": "https://www.instagram.com/reel/DgQI6pmNhPW/",
@@ -2055,6 +2082,10 @@
    "2026-12-24": {
     "followers_count": 31,
     "fan_count": 31
+   },
+   "2026-12-25": {
+    "followers_count": 36,
+    "fan_count": 36
    }
   },
   "instagram": {
@@ -2197,6 +2228,10 @@
    "2026-12-24": {
     "followers_count": 3,
     "media_count": 10
+   },
+   "2026-12-25": {
+    "followers_count": 3,
+    "media_count": 10
    }
   }
  },
@@ -2207,15 +2242,6 @@
  },
  "manual": [],
  "runs": [
-  {
-   "at": "2026-11-25T02:09:02+00:00",
-   "calls": 19,
-   "usage": 0,
-   "read": 14,
-   "stopped": "",
-   "errors": [],
-   "notes": []
-  },
   {
    "at": "2026-11-26T02:10:33+00:00",
    "calls": 21,
@@ -2476,9 +2502,18 @@
    "stopped": "",
    "errors": [],
    "notes": []
+  },
+  {
+   "at": "2026-12-25T02:19:37+00:00",
+   "calls": 7,
+   "usage": 0,
+   "read": 2,
+   "stopped": "",
+   "errors": [],
+   "notes": []
   }
  ],
  "version": 2,
- "listed": "2026-12-24T02:21:16+00:00",
- "updated": "2026-12-24T02:21:16+00:00"
+ "listed": "2026-12-25T02:19:37+00:00",
+ "updated": "2026-12-25T02:19:37+00:00"
 }
