@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-25T14:58:51+00:00",
+ "updated": "2026-12-25T17:46:51+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-25-evening",
+   "kind": "daily",
+   "key": "2026-12-25/evening",
+   "day": "2026-12-25",
+   "time": "19:00",
+   "created": "2026-12-25T17:46:50+00:00",
+   "title": "10:85-86 · Surah Yunus · سورة يونس",
+   "passage": "10:85-86",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1470568821895864/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhYV3z_IrB0/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "brouillon, non publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/Wt1xj2QTrtE",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 20/38\nسورة يونس · Surah Yunus (10:85-86)\n\nفَقَالُوا۟ عَلَى ٱللَّهِ تَوَكَّلْنَا رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ ٱلظَّـٰلِمِينَ ﴿٨٥﴾\nوَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَـٰفِرِينَ ﴿٨٦﴾\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_يونس #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-25-evening-010_085-086.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-25-evening-010_085-086.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 20/38 · سورة يونس · Surah Yunus (10:85-86)",
+    "description": "آيات الدعاء · Supplications from the Quran · 20/38\nسورة يونس · Surah Yunus (10:85-86)\n\nفَقَالُوا۟ عَلَى ٱللَّهِ تَوَكَّلْنَا رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ ٱلظَّـٰلِمِينَ ﴿٨٥﴾\n85. So they said, \"Upon Allāh do we rely. Our Lord, make us not [objects of] trial for the wrongdoing people\n\nوَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَـٰفِرِينَ ﴿٨٦﴾\n86. And save us by Your mercy from the disbelieving people.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahYunus #سورة_يونس #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-25-evening-010_085-086.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-25/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-25",
    "kind": "theme",
