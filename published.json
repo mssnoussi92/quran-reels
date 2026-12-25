@@ -81,7 +81,8 @@
     "al-kahf/18:17-18",
     "al-kahf/18:19-20",
     "al-kahf/18:21-21",
-    "al-kahf/18:22-22"
+    "al-kahf/18:22-22",
+    "al-kahf/18:23-26"
    ]
   }
  },
@@ -2377,6 +2378,41 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/007_126-126.mp4"
+   }
+  },
+  "2026-12-25/morning": {
+   "queue": "kahf",
+   "item": "al-kahf/18:23-26",
+   "passage": "18:23-26",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1725749255826280",
+     "url": "https://www.facebook.com/reel/1725749255826280/",
+     "error": null,
+     "at": "2026-12-25T08:48:54+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18105307997653851",
+     "url": "https://www.instagram.com/reel/DhXYdJ2CG-m/",
+     "error": null,
+     "at": "2026-12-25T08:48:54+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "0hVjRvgxCbs",
+     "url": "https://youtube.com/shorts/0hVjRvgxCbs",
+     "error": null,
+     "at": "2026-12-25T08:52:41+00:00"
+    }
+   },
+   "reciter": "fares_abbad",
+   "background": "pb-sunset-clouds",
+   "seconds": 51.9,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/018_023-026.mp4"
    }
   }
  },
