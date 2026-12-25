@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-25T08:52:51+00:00",
+ "updated": "2026-12-25T11:38:01+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-25-tiktok",
+   "kind": "theme",
+   "key": "theme:2026-12-25-tiktok",
+   "day": "2026-12-25",
+   "time": "11:00",
+   "created": "2026-12-25T11:38:00+00:00",
+   "title": "What if the night never ended? · لو الليل ما خلصش؟",
+   "passage": "« تخيّل لو… » 3 : « لو الليل ما خلصش؟ » (arabe, sous-titres anglais ; essai)",
+   "label": "What if the night never ended? · لو الليل ما خلصش؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "TikTok",
+     "url": null,
+     "label": "brouillon, non publié"
+    }
+   ],
+   "tiktok": "لو الليل ما خلصش؟\nWhat if the night never ended?\n\nكل يوم بنتمنى الليل يطول… طب لو طال وما خلصش؟\nEvery day we wish the night were longer… what if it never ended?\n\n🎙️ صوت مولَّد بالذكاء الاصطناعي · AI-generated voice\n\n#نعمة_الصبح #القرآن_الكريم #تخيل_لو #Quran #سورة_القصص\n",
+   "video": {
+    "tiktok": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-takhayyal/takhayyal-short-3-sarmad-tiktok.mp4"
+   },
+   "youtube": null,
+   "notes": [],
+   "match": [
+    "theme:takhayyal/short-3"
+   ]
+  },
   {
    "id": "daily/2026-12-25-morning",
    "kind": "daily",
