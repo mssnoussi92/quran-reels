@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-26T14:47:01+00:00",
+ "updated": "2026-12-26T17:48:45+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-26-evening",
+   "kind": "daily",
+   "key": "2026-12-26/evening",
+   "day": "2026-12-26",
+   "time": "19:00",
+   "created": "2026-12-26T17:48:45+00:00",
+   "title": "14:40-41 · Surah Ibrahim · سورة ابراهيم",
+   "passage": "14:40-41",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1198919146419442/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dha6rT8BdQk/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "brouillon, non publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/WAdLjMOhaxw",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 21/38\nسورة ابراهيم · Surah Ibrahim (14:40-41)\n\nرَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ ﴿٤٠﴾\nرَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ ﴿٤١﴾\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_ابراهيم #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-26-evening-014_040-041.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-26-evening-014_040-041-youtube.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 21/38 · سورة ابراهيم · Surah Ibrahim (14:40-41)",
+    "description": "آيات الدعاء · Supplications from the Quran · 21/38\nسورة ابراهيم · Surah Ibrahim (14:40-41)\n\nرَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ ﴿٤٠﴾\n40. My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication.\n\nرَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ ﴿٤١﴾\n41. Our Lord, forgive me and my parents and the believers the Day the account is established.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahIbrahim #سورة_ابراهيم #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-26-evening-014_040-041-youtube.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-26/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-26",
    "kind": "theme",
