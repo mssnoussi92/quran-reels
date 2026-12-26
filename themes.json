@@ -2091,6 +2091,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-26": {
+   "label": "« كلمة من القرآن » 1 : الكنود (100:1-8)",
+   "videos": {
+    "facebook": "kalima/short-1",
+    "instagram": "kalima/short-1",
+    "youtube": "kalima/short-1"
+   },
+   "at": "2026-12-26T14:41:18+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "4568233826784390",
+     "url": "https://www.facebook.com/reel/4568233826784390/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.18537753800001155,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18030171503953041",
+     "url": "https://www.instagram.com/reel/DhamG9LtOyD/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.73781140699998,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "Nc-m67ZaJkk",
+     "url": "https://youtube.com/shorts/Nc-m67ZaJkk",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
