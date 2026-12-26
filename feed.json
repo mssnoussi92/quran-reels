@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-26T08:57:52+00:00",
+ "updated": "2026-12-26T14:47:01+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-26",
+   "kind": "theme",
+   "key": "theme:2026-12-26",
+   "day": "2026-12-26",
+   "time": "16:00",
+   "created": "2026-12-26T14:46:59+00:00",
+   "title": "A word in the Quran… that might describe you · كلمة في القرآن… يمكن توصفك",
+   "passage": "« كلمة من القرآن » 1 : الكنود (100:1-8)",
+   "label": "A word in the Quran… that might describe you · كلمة في القرآن… يمكن توصفك",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/4568233826784390/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhamG9LtOyD/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/Nc-m67ZaJkk",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "كلمة في القرآن… يمكن توصفك · A word in the Quran… that might describe you",
+    "description": "ربنا أقسم بالخيل وهي بتجري عشان يقول كلمة واحدة عن الإنسان. والحسن البصري فسّرها: اللي بيعدّ المصايب، وينسى نعم ربه.\n\nGod swore by charging horses to say one word about man. Al-Hasan al-Basri explained it: the one who counts his misfortunes, and forgets his Lord's blessings.\n\nكلمة من القرآن · ١ · A Word of the Quran · 1\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Meaning after Tafsir Ibn Kathir (100:6) · https://quran.com/100:6/tafsirs/ar-tafsir-ibn-kathir\n• Surah Al-'Adiyat (100:1-8) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/100/1-8\n• Meaning after Al-Tafsir al-Muyassar (100:6) · https://quran.com/100:6/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir as-Sa'di (100:7) · https://quran.com/100:7/tafsirs/ar-tafseer-al-saddi\n\nFootage: Pixabay (TeeFarm) · Ambience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#سورة_العاديات #القرآن_الكريم #كلمة_من_القرآن #Quran #الشكر",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kalima/kalima-short-1-kanud.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-kalima/kalima-short-1-kanud-cover.jpg",
+    "url": "https://youtube.com/shorts/Nc-m67ZaJkk"
+   },
+   "notes": [],
+   "match": [
+    "theme:kalima/short-1"
+   ]
+  },
   {
    "id": "daily/2026-12-26-morning",
    "kind": "daily",
