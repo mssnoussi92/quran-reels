@@ -644,7 +644,9 @@ Puis les colonnes que le propriétaire ajoute à l'extraction : `viewed_pct` (Yo
 
 Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
 
-- **Un clip filmé pour tous les reels, du 21 au 27 décembre** (« Tous les reels ») : sur Instagram depuis le 26 novembre,
+- **Un clip filmé pour tous les reels, du 21 décembre au 3 janvier** (« Tous les reels » ; une semaine d'abord, **prolongée
+  jusqu'au 3 janvier** à la revue du 27, ticket #171 : sur Instagram, 8 reels sur 8 entre 122 et 178 vues à 48 h, 15 sur 21
+  sous 12 vues sur une scène générée) : sur Instagram depuis le 26 novembre,
   14 reels sur 20 sur une scène générée sont restés sous 12 vues (10 sur 10 au-delà de 35 s), 0 sur 7 sur un clip ;
   `clips_only` de config/backgrounds.yaml, `trials` ; jugé le 3 janvier.
 - **Les dimanches de janvier à 16:00** : « فيه ناس كده » 7 le 3, « فاهمينها غلط » du 10 au 31 (ci-dessus).
@@ -660,7 +662,8 @@ Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
 
 ## À la revue du dimanche 3 janvier
 
-- **L'essai du clip filmé** (`trials`) : les reels Instagram sous 12 vues du 21 au 27, contre 14 sur 20 sur une scène
+- **L'essai du clip filmé** (`trials`) : les reels Instagram sous 12 vues du 21 décembre au 3 janvier (au 27 : 0 sur 8 à
+  48 h ; le du'a 20/38 du 25 à 6 vues à suivre), contre 14 sur 20 sur une scène
   générée depuis le 26 novembre ; Facebook et YouTube ne doivent pas baisser. Puis la question (choix) : garder les clips,
   revenir aux scènes, ou les scènes seulement pour les reels courts.
 - **La production après le 26 janvier** (son choix du 20 décembre) : des sketches en shorts sans film 16:9, ou un film

@@ -210,10 +210,11 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
       3 vidéos ou 12 points d'écart, pas de différence"
     platforms: [youtube, facebook, instagram]
     kinds: [Reels, Shorts thématiques]
-  - what: "Un clip filmé pour tous les reels (une semaine)"
+  - what: "Un clip filmé pour tous les reels (deux semaines)"
     since: 2026-12-21
-    days: 7
-    where: "les reels du 21 au 27 décembre, matin et soir, partout (choix du propriétaire à la revue du 2026-12-20,
+    days: 14
+    where: "les reels du 21 décembre au 3 janvier (prolongé à la revue du 2026-12-27, ticket #171 : sa réponse « prolonger
+      jusqu'au 3 janvier »), matin et soir, partout (choix du propriétaire à la revue du 2026-12-20,
       question à choix : « Tous les reels ») : jamais de scène générée, un clip choisi par thème parmi les clips, sinon
       parmi tous (clips_only de config/backgrounds.yaml)"
     judge: "à la revue du 3 janvier, les reels Instagram sous 12 vues : depuis le 26 novembre, 14 sur 20 sur une scène
