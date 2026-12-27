@@ -668,7 +668,11 @@ Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
 - **book-vs-science reprend** (son choix du 27 décembre, question à choix : « book-vs-science élargie », une seule chaîne
   de savoir plutôt que cinq chaînes par niche ; `docs/conception.md` §11 de ce dépôt-là) : son temps de validation et la
   voix (10 requêtes par jour partagées, 3 au plus pour cette chaîne tant que la clé est la même) comptent dans la
-  décision de production après le 26 janvier.
+  décision de production après le 26 janvier. **Deux questions à lui reposer à cette revue** (ses réponses du
+  27 décembre : « Décider le 3 janvier », « Après la revue du 3 janvier ») : qui enregistre le narrateur, une voix
+  humaine avant la première publication (lui au téléphone, un proche, ou garder la voix de synthèse ; 54 répliques,
+  environ 4 minutes pour les 7 vidéos) ; et quand la session commence à préparer leur publication (noms proposés pour
+  la chaîne, textes à valider, outil pour importer la voix). Rien ne bouge dans ce dépôt-là avant sa réponse.
 - **Les reels du matin à 10:00 et sans la question du mot**, de retour depuis le 21 (`trials`).
 - **La revendication YouTube du 10 décembre** (« A two-letter word the Prophet ﷺ warned against », gwtzNWZLpJI) : ce que
   le propriétaire a vu dans « Voir les options » ; si c'est la lecture de Muslim 2664 (Ryadussalihin.org, archive.org),
