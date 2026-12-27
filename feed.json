@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-27T08:52:19+00:00",
+ "updated": "2026-12-27T14:45:08+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-27",
+   "kind": "theme",
+   "key": "theme:2026-12-27",
+   "day": "2026-12-27",
+   "time": "16:00",
+   "created": "2026-12-27T14:45:06+00:00",
+   "title": "Worked hard and nobody sees it? · تعبت ومحدش شايف تعبك؟",
+   "passage": "« بس ربنا قال » 8 : تعبت ومحدش شايف تعبك؟ (53:39-40)",
+   "label": "Worked hard and nobody sees it? · تعبت ومحدش شايف تعبك؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1164745123096528/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhdKuC0O7CE/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/ratc5UHCwxE",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "تعبت ومحدش شايف تعبك؟ · Worked hard and nobody sees it?",
+    "description": "سهر على الشغل لوحده… والشكر راح لغيره… ومحدش سأله. وربنا قال في سورة النجم (53:39-40): مفيش تعب بيضيع… سعيك محسوب، وهيتشاف قدامك يوم القيامة.\n\nHe stayed up working alone, the thanks went to someone else, and nobody asked at home. In Surah An-Najm (53:39-40), al-Muyassar explains that a person's effort will be seen in the Hereafter, an honour for whoever did good.\n\nبس ربنا قال · 8 · But Allah Said · 8\n\nصوت الراوي والخلفيات مولَّدة بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic) and AI-painted backgrounds (FLUX.1-schnell)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah An-Najm (53:39-40) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/53/39-40\n• Meaning after Al-Tafsir al-Muyassar (53:39) · https://quran.com/53:39/tafsirs/ar-tafsir-muyassar\n• Meaning after Al-Tafsir al-Muyassar (53:40) · https://quran.com/53:40/tafsirs/ar-tafsir-muyassar\n\nAmbience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#وأن_سعيه_سوف_يرى #القرآن_الكريم #بس_ربنا_قال #Quran #سورة_النجم",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-bonhomme/bonhomme-short-8-saay.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-bonhomme/bonhomme-short-8-saay-cover.jpg",
+    "url": "https://youtube.com/shorts/ratc5UHCwxE"
+   },
+   "notes": [],
+   "match": [
+    "theme:bonhomme/short-8"
+   ]
+  },
   {
    "id": "daily/2026-12-27-morning",
    "kind": "daily",
