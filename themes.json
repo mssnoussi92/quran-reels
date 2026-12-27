@@ -2147,6 +2147,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-27": {
+   "label": "« بس ربنا قال » 8 : تعبت ومحدش شايف تعبك؟ (53:39-40)",
+   "videos": {
+    "facebook": "bonhomme/short-8",
+    "instagram": "bonhomme/short-8",
+    "youtube": "bonhomme/short-8"
+   },
+   "at": "2026-12-27T14:41:22+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1164745123096528",
+     "url": "https://www.facebook.com/reel/1164745123096528/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.24078441899999348,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18063469865810589",
+     "url": "https://www.instagram.com/reel/DhdKuC0O7CE/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.922012036999988,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "ratc5UHCwxE",
+     "url": "https://youtube.com/shorts/ratc5UHCwxE",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
