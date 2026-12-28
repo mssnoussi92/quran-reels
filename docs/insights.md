@@ -681,11 +681,13 @@ Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
   environ 4 minutes pour les 7 vidéos) ; et quand la session commence à préparer leur publication (noms proposés pour
   la chaîne, textes à valider, outil pour importer la voix). Rien ne bouge dans ce dépôt-là avant sa réponse.
 - **Les reels du matin à 10:00 et sans la question du mot**, de retour depuis le 21 (`trials`).
-- **La revendication YouTube du 10 décembre** (« A two-letter word the Prophet ﷺ warned against », gwtzNWZLpJI) : ce que
-  le propriétaire a vu dans « Voir les options » ; si c'est la lecture de Muslim 2664 (Ryadussalihin.org, archive.org),
-  les dix autres lectures de ce lecteur dans le registre de quran-themes-demo sont à revoir avant leur sortie. **Les dates que cela
-  touche** : « سجود السهو », le film du lundi 4 janvier et ses shorts 2 et 4 (les 6 et 8 : Muslim 572a et 571a), puis
-  « ذكر وحكايته » 1 et 3 (les 4 et 6 février : Muslim 2709a et 595a). Aucune des autres vidéos datées n'a cette voix.
+- **La revendication YouTube du 10 décembre** (« A two-letter word the Prophet ﷺ warned against », gwtzNWZLpJI) :
+  **répondu par le propriétaire le 2026-12-28**. Elle porte sur la récitation d'al-Hadid (57:22, Tawfiq As-Sayegh), pas sur la
+  lecture du hadith ; il a coupé le son de cette partie dans Studio. C'est la première revendication vue sur ce récitateur
+  (docs/plateformes.md). « سجود السهو » (4 au 8 janvier) et « ذكر وحكايته » 1 (4 février) ne sont donc pas touchés. **Une seule
+  vidéo datée récite encore cette sourate** : « ذكر وحكايته » 3, le 6 février (57:21, plus d'une minute, donc bloquée partout si
+  elle est revendiquée) : ce que donne son essai en privé dans Studio, ou la récitation à changer. Déjà en ligne avec elle :
+  « بس ربنا قال » 1 (57:23, zQQ5YQgQmdU) et le film « مخيّر ولا مسيّر؟ » (57:22-23, URT-fUrzQZY), sans alerte signalée.
 - **TikTok** : plus de brouillon en double après un « still processing ».
 - **TikTok : trois sketches en arabe** (« تخيّل لو… » 1 à 3, brouillons des 23, 24 et 25 décembre ; son choix du
   20 décembre, `trials`) : dans le relevé du dimanche, à âge égal, contre les ≈ 600 vues de chaque vidéo de la chaîne en
