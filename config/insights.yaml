@@ -306,6 +306,12 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
     judge: "à la revue du 14 février, l'audit par série : « الصاحب ساحب » contre les autres vidéos à bonshommes (l'accroche à 3 s
       sur Instagram) ; les adhkar sur les enregistrements et les partages plutôt que sur les vues, puisqu'ils demandent
       d'être gardés ; le ramadan change le public la même semaine : une piste, pas une preuve"
+  - what: "Deux vidéos sur le ramadan au moment où il commence : « رمضان داخل!! » et « الكوتش ولعة » 4"
+    since: 2027-02-07
+    where: "le dimanche 7 février, la veille (« فيه ناس كده » 8, les courses vues comme un siège), et le jeudi 11 (la page du Coran
+      manquée au troisième jour), à 16:00 (Facebook, Instagram, YouTube ; choix du propriétaire, 2026-12-28)"
+    judge: "à la revue du 14 février : chacune contre les épisodes de sa propre série (vues à 48 h, l'accroche à 3 s sur
+      Instagram, les partages) ; un sujet de saison contre le même format sans la saison ; une vidéo de chaque : une piste"
 
 missing:                   # « Données manquantes »: what the page lacks and how it comes; `look`
                            # finds the last manual entry that brought it (none: not done yet).

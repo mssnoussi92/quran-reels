@@ -668,9 +668,11 @@ Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
   revenir aux scènes, ou les scènes seulement pour les reels courts.
 - **La production après le 26 janvier** (son choix du 20 décembre) : des sketches en shorts sans film 16:9, ou un film
   chaque lundi ; avec deux films de plus mesurés (« وتحسبونه هيّنًا » le 21, « سؤال صعب » le 28). Depuis le 28 décembre, le
-  stock va jusqu'au mercredi 10 février (« الصاحب ساحب » du 1er au 3, « ذكر وحكايته » du 4 au 6, les adhkar à lire du 8 au 10 ;
-  ses choix du 28). À lui dire à ce moment : **le ramadan commence vers le 8 février 2027** et rien n'est produit pour lui
-  après le 10 ; plus aucune vidéo validée n'attend de date.
+  stock va jusqu'au jeudi 11 février (« الصاحب ساحب » du 1er au 3, « ذكر وحكايته » du 4 au 6, « رمضان داخل!! » le dimanche 7,
+  les adhkar à lire du 8 au 10, « الكوتش ولعة » 4 le 11 ; ses choix du 28) ; plus aucune vidéo validée n'attend de date.
+- **Le reste du ramadan, à décider avec lui ce jour-là** (sa réponse du 28 décembre : « on le fait 3 janvier ») : il commence
+  vers le lundi 8 février 2027 (selon l'annonce) et finit vers le 9 mars ; rien n'est produit après le 11 février. Une idée déjà
+  écrite et mise de côté : « أنا صايم!! », un sketch de « فيه ناس كده » sur la colère du jeûneur (Bukhari 1904, 2:183).
 - **L'abeille en 3D**, sortie la veille (2 janvier) : trop tôt pour la juger, elle l'est à la revue du 10.
 - **book-vs-science reprend** (son choix du 27 décembre, question à choix : « book-vs-science élargie », une seule chaîne
   de savoir plutôt que cinq chaînes par niche ; `docs/conception.md` §11 de ce dépôt-là) : son temps de validation et la
