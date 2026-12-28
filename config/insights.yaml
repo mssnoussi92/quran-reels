@@ -106,7 +106,7 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
     kinds: [Shorts thématiques]
   - what: "Écran du mot avant 3 shorts thématiques (« سنريهم آياتنا » 4, « كلمة من القرآن » 1 et 3)"
     since: 2026-12-12
-    where: "toutes les plateformes : womb le 12 décembre, kanud le 26, haluu le 5 janvier ; le mot du verset en grand, la
+    where: "toutes les plateformes : womb le 12 décembre, kanud le 26, haluu le 30 janvier ; le mot du verset en grand, la
       question du narrateur, 3,2 s (décision du propriétaire à la revue du 2026-11-29, quran-themes-demo PR #93)"
     judge: "le début de la courbe Facebook (4e point : 40 % pour les vidéos thématiques, 82 % pour les reels), « passent 3 s »
       sur Instagram, le premier quart et les vues engagées sur YouTube ; womb contre universe et sky (même série, même
@@ -254,6 +254,22 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
     judge: "l'audit par série, à la revue du 20 décembre : le film contre les films du lundi d'avant (vues à 48 h, durée
       regardée et premier quart sur YouTube, début de la courbe sur Facebook), les trois shorts contre les shorts
       thématiques d'avant sur chaque plateforme ; un film et trois shorts donnent une piste, pas une preuve"
+  - what: "« أعطى كل شيء خلقه » 1 : l'abeille, notre première vidéo en vraie 3D (argile)"
+    since: 2027-01-02
+    where: "le samedi 2 janvier à 16:00 (Facebook, Instagram, YouTube) ; Blender, 12 images par seconde, une mouche qui parle
+      et une abeille qui se tait, le titre sur la première image (choix du propriétaire, 2026-12-28 ; quran-themes-demo,
+      PR #138) ; à la place d'un short sur clip filmé"
+    judge: "à la revue du 10 janvier : l'accroche à 3 s sur Instagram contre les sketches (67 %) et les clips filmés (28 %), le
+      début de la courbe sur Facebook, le premier quart et les vues à 48 h sur YouTube ; une seule vidéo ne prouve rien : au
+      niveau des sketches ou au-dessus, l'épisode 2 (l'éléphant sans sa trompe) vaut son temps de rendu"
+  - what: "« الكوتش ولعة » : la satire racontée, trois shorts"
+    since: 2027-01-09
+    where: "les 9, 15 et 22 janvier à 16:00 (Facebook, Instagram, YouTube) ; un conteur seul, un slogan énorme, le mot dit en
+      jaune ; l'épisode 1 sur l'amitié, les 2 et 3 sur le couple (choix du propriétaire, 2026-12-28 ; quran-themes-demo,
+      PR #138) ; à la place de shorts sur clip filmé ou à dessin simple"
+    judge: "l'audit par série, à la revue du 24 janvier : les trois contre « فيه ناس كده » (sketches à plusieurs voix, quatre
+      requêtes de voix par épisode contre une ici) : l'accroche à 3 s sur Instagram, le début de la courbe sur Facebook, le
+      premier quart sur YouTube, les partages ; et le couple (2 et 3) contre l'amitié (1) : une piste, pas une preuve"
   - what: "« تلات قمصان » : Yusuf en trois chemises, un film et ses trois shorts"
     since: 2027-01-11
     where: "le film le lundi 11 janvier (YouTube en 16:9, Facebook en vertical), ses trois shorts du 12 au 14 (Facebook,
