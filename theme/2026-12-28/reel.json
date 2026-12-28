@@ -1,0 +1,41 @@
+{
+ "kind": "theme",
+ "id": "theme/2026-12-28",
+ "created": "2026-12-28T14:53:00+00:00",
+ "key": "theme:2026-12-28",
+ "day": "2026-12-28",
+ "time": "16:00",
+ "title": "3 hard questions… and the Quran's answer · تلات أسئلة صعبة… والقرآن ردّ عليها",
+ "passage": "« سؤال صعب » : le film (à produire : ses trois questions, 13:28 en conclusion)",
+ "label": "3 hard questions… and the Quran's answer · تلات أسئلة صعبة… والقرآن ردّ عليها",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1169234582377724/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/watch?v=-TXdCsYFros",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "تلات أسئلة صعبة… والقرآن ردّ عليها · 3 hard questions… and the Quran's answer",
+  "description": "تلات أسئلة صعبة بتطلع من آيات القرآن نفسه: اللي بعيد عن ربنا وعايش مرتاح، والمؤمن اللي حياته صعبة، واللي بيقول ربنا غفور رحيم يبقى أعمل اللي أنا عايزه. لكل سؤال: الرد في الآية نفسها، بالتفسير، وفي آية تانية.\n\nThree hard questions that come from the Quran's own verses: the one far from God who lives in comfort, the believer whose life is hard, and the one who says God is forgiving, so I can do as I like. For each one: the answer in the verse itself, with its tafsir, and in another verse.\n\nChapters:\n0:00 تلات أسئلة · Three questions\n0:19 بعيد عن ربنا… وعايش مرتاح؟ · Far from God… and living in comfort?\n1:57 مؤمن… وحياته صعبة؟ · A believer… with a hard life?\n3:36 ربنا غفور رحيم… أعمل اللي أنا عايزه؟ · God is forgiving… so can I do what I want?\n4:31 الراحة فين؟ · Where is comfort?\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Surah Taha (20:124) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/20/124\n• Surah Al-An'am (6:44) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/6/44\n• Surah An-Nahl (16:97) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/16/97\n• Surah Al-'Ankabut (29:2) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/29/2\n• Surah Al-Hijr (15:49-50) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/15/49-50\n• Meaning after Al-Tafsir al-Muyassar (20:124) · https://quran.com/20:124/tafsirs/ar-tafsir-muyassar\n• Surah Ar-Ra'd (13:28) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/13/28\n• Meaning after Al-Tafsir al-Muyassar (13:28) · https://quran.com/13:28/tafsirs/ar-tafsir-muyassar\n\nFootage: Pixabay (engrahmad2653, Iconikmg, adege) · Ambience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#القرآن_الكريم #سؤال_صعب #Quran #تفسير_القرآن",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-sual/sual-film-16x9.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-sual/sual-film-thumbnail-bed-art.jpg",
+  "url": "https://www.youtube.com/watch?v=-TXdCsYFros"
+ },
+ "match": [
+  "theme:sual/film",
+  "theme:sual-9x16/film"
+ ],
+ "notes": []
+}
