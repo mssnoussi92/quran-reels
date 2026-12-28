@@ -289,6 +289,23 @@ trials:                    # « Essais en cours »; with `platforms`, a before /
     judge: "l'audit par série, à la revue du 24 janvier : les trois shorts contre ceux de « تخيّل لو… » (même moteur, sans
       la ligne de première image : l'accroche à 3 s sur Instagram, le début de la courbe sur Facebook, le premier quart
       sur YouTube ; le sujet change aussi : une piste, pas une preuve) ; le film contre les films du lundi d'avant"
+  - what: "Les quiz 4 à 6 sur l'Instagram de la Page, les lundis d'un film"
+    since: 2027-01-04
+    where: "Instagram seul, les lundis 4, 11 et 18 janvier à 16:00 (choix du propriétaire, 2026-12-28 ; aucune production) ;
+      ces trois quiz étaient sortis sur la page test les 18, 19 et 20 novembre, jamais sur la Page"
+    judge: "à la revue du 24 janvier : les vues à 48 h et la part encore là à 3 s contre les quiz 1, 2, 3, 7 et 8 de la Page (30 %
+      à 3 s) et contre les sketches (67 %) ; si le quiz reste vers 30 % à 3 s, la question (choix) d'un autre format
+      pour Instagram les lundis d'un film"
+    platforms: [instagram]
+    kinds: [Shorts thématiques]
+  - what: "« الصاحب ساحب », « ذكر وحكايته » et les adhkar à lire : la réserve de novembre"
+    since: 2027-02-01
+    where: "du 1er au 3, du 4 au 6 et du 8 au 10 février à 16:00 (Facebook, Instagram, YouTube ; choix du propriétaire,
+      2026-12-28) ; des bonshommes sans narration, un récit de hadith sur clip filmé, puis trois vidéos sans voix à garder,
+      au moment où le ramadan commence (vers le 8 février)"
+    judge: "à la revue du 14 février, l'audit par série : « الصاحب ساحب » contre les autres vidéos à bonshommes (l'accroche à 3 s
+      sur Instagram) ; les adhkar sur les enregistrements et les partages plutôt que sur les vues, puisqu'ils demandent
+      d'être gardés ; le ramadan change le public la même semaine : une piste, pas une preuve"
 
 missing:                   # « Données manquantes »: what the page lacks and how it comes; `look`
                            # finds the last manual entry that brought it (none: not done yet).
