@@ -34,7 +34,8 @@
     "juz-amma/89:1-14",
     "juz-amma/89:15-20",
     "juz-amma/89:21-30",
-    "juz-amma/88:1-16"
+    "juz-amma/88:1-16",
+    "juz-amma/88:17-26"
    ]
   },
   "themes": {
@@ -2606,6 +2607,41 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/017_024-024.mp4"
+   }
+  },
+  "2026-12-28/morning": {
+   "queue": "reading",
+   "item": "juz-amma/88:17-26",
+   "passage": "88:17-26",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "30211226978482571",
+     "url": "https://www.facebook.com/reel/30211226978482571/",
+     "error": null,
+     "at": "2026-12-28T08:51:03+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "17894342040479431",
+     "url": "https://www.instagram.com/reel/DhfHCbaxNGH/",
+     "error": null,
+     "at": "2026-12-28T08:51:03+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "yRrTENkniDI",
+     "url": "https://youtube.com/shorts/yRrTENkniDI",
+     "error": null,
+     "at": "2026-12-28T08:55:41+00:00"
+    }
+   },
+   "reciter": "minshawi",
+   "background": "mountains-clouds",
+   "seconds": 64.2,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/088_017-026.mp4"
    }
   }
  },
