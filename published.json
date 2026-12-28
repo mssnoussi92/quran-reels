@@ -70,7 +70,8 @@
     "dua/7:126-126",
     "dua/10:85-86",
     "dua/14:40-41",
-    "dua/17:24-24"
+    "dua/17:24-24",
+    "dua/18:10-10"
    ]
   },
   "kahf-first-ten": {
@@ -2643,6 +2644,44 @@
     "reciter": "sayegh",
     "video": "youtube/088_017-026.mp4"
    }
+  },
+  "2026-12-28/evening": {
+   "queue": "themes",
+   "item": "dua/18:10-10",
+   "passage": "18:10-10",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "2133826483922489",
+     "url": "https://www.facebook.com/reel/2133826483922489/",
+     "error": null,
+     "at": "2026-12-28T17:45:50+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18115874486222139",
+     "url": "https://www.instagram.com/reel/DhgERp0Suwb/",
+     "error": null,
+     "at": "2026-12-28T17:45:50+00:00"
+    },
+    "tiktok": {
+     "status": "draft",
+     "id": "v_inbox_file~v2.7724412365156190230",
+     "url": null,
+     "error": null,
+     "at": "2026-12-28T17:45:50+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "gkdi1Kz12dE",
+     "url": "https://youtube.com/shorts/gkdi1Kz12dE",
+     "error": null,
+     "at": "2026-12-28T17:46:22+00:00"
+    }
+   },
+   "reciter": "sayegh",
+   "background": "pb-forest-waterfall",
+   "seconds": 15.8
   }
  },
  "removed": [
