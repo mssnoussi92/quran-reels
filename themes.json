@@ -2203,6 +2203,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-28": {
+   "label": "« سؤال صعب » : le film (à produire : ses trois questions, 13:28 en conclusion)",
+   "videos": {
+    "facebook": "sual-9x16/film",
+    "youtube": "sual/film",
+    "instagram": "quiz/short-8"
+   },
+   "at": "2026-12-28T14:41:13+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1169234582377724",
+     "url": "https://www.facebook.com/reel/1169234582377724/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.16630095699997582,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "-TXdCsYFros",
+     "url": "https://www.youtube.com/watch?v=-TXdCsYFros",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18154855630561314",
+     "url": "https://www.instagram.com/reel/DhfwmbrAQtn/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.89482654400001,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    }
+   }
   }
  }
 }
