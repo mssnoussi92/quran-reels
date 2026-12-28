@@ -11408,15 +11408,11 @@
    "kind_meta": "youtube-short",
    "first_line": "السبع آيات المنجيات · The seven munjiyat verses · 6/7 · سورة فاطر · Surah Fatir (35:2)",
    "seconds": 20.0,
-   "key": "slot:2026-11-22/evening",
-   "kind": "reel-series",
+   "key": "hand:35:2-2",
+   "kind": "reel-hand",
    "label": "35:2-2",
    "ref": {
-    "slot": "2026-11-22/evening",
-    "queue": "themes",
-    "item": "munjiyat/35:2-2",
-    "passage": "35:2-2",
-    "reciter": "sayegh"
+    "passage": "35:2-2"
    }
   },
   "youtube:7yx4e_YioXU": {
@@ -11499,7 +11495,7 @@
    "kind_meta": "youtube-short",
    "first_line": "القرآن كل صباح… آية تفهمها · The Quran every morning, a verse you understand",
    "seconds": 50.0,
-   "key": "theme:trailer-9x16/film",
+   "key": "theme:trailer/film",
    "kind": "theme-film",
    "label": "The channel's trailer · إعلان القناة",
    "ref": {
@@ -11588,15 +11584,11 @@
    "kind_meta": "youtube-short",
    "first_line": "سورة القارعة · Surah Al-Qari'ah (101:1-11)",
    "seconds": 48.0,
-   "key": "slot:2026-11-22/morning",
-   "kind": "reel-morning",
+   "key": "hand:101:1-11",
+   "kind": "reel-hand",
    "label": "101:1-11",
    "ref": {
-    "slot": "2026-11-22/morning",
-    "queue": "reading",
-    "item": "juz-amma/101:1-11",
-    "passage": "101:1-11",
-    "reciter": "omar_hisham"
+    "passage": "101:1-11"
    }
   },
   "facebook:1473209314776855": {
@@ -11650,12 +11642,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1473209314776855",
    "url": "https://www.facebook.com/reel/1473209314776855/",
    "published": "2026-11-23T06:39:13+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة العاديات · Surah Al-'Adiyat (100:1-11)",
    "seconds": 62.2,
    "fb_status": {
@@ -11781,7 +11773,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17889008256690974",
    "url": "https://www.instagram.com/reel/DgEw6VrjOOa/",
@@ -11851,12 +11843,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1147023474431186",
    "url": "https://www.facebook.com/reel/1147023474431186/",
    "published": "2026-11-23T16:44:16+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "ذو القرنين: ٣ اختبارات للقوة",
    "seconds": 505.1,
    "fb_status": {
@@ -11980,7 +11972,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17912755239571073",
    "url": "https://www.instagram.com/reel/DgF2W9dlEt9/",
@@ -12000,8 +11992,8 @@
   "youtube:R4LGH8IIyeI": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 801.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 825.2,
      "m": {
       "views": 35,
       "likes": 3,
@@ -12015,7 +12007,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-23",
       "2026-11-25"
@@ -12033,7 +12025,7 @@
      "age_h": 63.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-23",
       "2026-11-30"
@@ -12051,7 +12043,7 @@
      "age_h": 183.2
     },
     "28d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-23",
       "2026-12-21"
@@ -12071,7 +12063,7 @@
    },
    "platform": "youtube",
    "id": "R4LGH8IIyeI",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/watch?v=R4LGH8IIyeI",
    "published": "2026-11-23T16:49:42+00:00",
    "kind_meta": "youtube-video",
@@ -12089,22 +12081,22 @@
   "youtube:ujIP-T6vG80": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 811.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 835.2,
      "m": {
       "views": 286,
       "likes": 14,
       "comments": 0,
-      "avg_watch": 121.0,
-      "watch_pct": 270.7,
+      "avg_watch": 37.0,
+      "watch_pct": 83.7,
       "shares": 0,
-      "follows": 3,
-      "engaged": 63,
+      "follows": 2,
+      "engaged": 55,
       "search_pct": 25.2
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-22",
       "2026-11-24"
@@ -12122,7 +12114,7 @@
      "age_h": 49.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-22",
       "2026-11-29"
@@ -12140,7 +12132,7 @@
      "age_h": 169.2
     },
     "28d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-22",
       "2026-12-20"
@@ -12160,7 +12152,7 @@
    },
    "platform": "youtube",
    "id": "ujIP-T6vG80",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/ujIP-T6vG80",
    "published": "2026-11-23T06:49:04+00:00",
    "kind_meta": "youtube-short",
@@ -12228,12 +12220,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1677594073730883",
    "url": "https://www.facebook.com/reel/1677594073730883/",
    "published": "2026-11-24T06:23:21+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الزلزلة · Surah Az-Zalzalah (99:1-8)",
    "seconds": 46.4,
    "fb_status": {
@@ -12359,7 +12351,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18113181613923101",
    "url": "https://www.instagram.com/reel/DgHTSAMFS_N/",
@@ -12429,12 +12421,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1209350478327210",
    "url": "https://www.facebook.com/reel/1209350478327210/",
    "published": "2026-11-24T16:44:25+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "مصير قوم كاملين… بكلمة منه!",
    "seconds": 81.6,
    "fb_status": {
@@ -12559,7 +12551,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18085622762393445",
    "url": "https://www.instagram.com/reel/DgIaSuXCr44/",
@@ -12580,8 +12572,8 @@
   "youtube:l7U4yAUjbk4": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 777.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 801.3,
      "m": {
       "views": 401,
       "likes": 17,
@@ -12595,7 +12587,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-24",
       "2026-11-26"
@@ -12613,7 +12605,7 @@
      "age_h": 63.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-24",
       "2026-12-01"
@@ -12631,7 +12623,7 @@
      "age_h": 183.2
     },
     "28d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-24",
       "2026-12-22"
@@ -12651,7 +12643,7 @@
    },
    "platform": "youtube",
    "id": "l7U4yAUjbk4",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/l7U4yAUjbk4",
    "published": "2026-11-24T16:46:29+00:00",
    "kind_meta": "youtube-short",
@@ -12670,8 +12662,8 @@
   "youtube:2ZTghWCkvow": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 787.7,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 811.5,
      "m": {
       "views": 997,
       "likes": 60,
@@ -12685,7 +12677,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-23",
       "2026-11-25"
@@ -12703,7 +12695,7 @@
      "age_h": 49.5
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-23",
       "2026-11-30"
@@ -12721,7 +12713,7 @@
      "age_h": 169.5
     },
     "28d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-23",
       "2026-12-21"
@@ -12741,7 +12733,7 @@
    },
    "platform": "youtube",
    "id": "2ZTghWCkvow",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/2ZTghWCkvow",
    "published": "2026-11-24T06:32:08+00:00",
    "kind_meta": "youtube-short",
@@ -12809,12 +12801,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "29352074384449212",
    "url": "https://www.facebook.com/reel/29352074384449212/",
    "published": "2026-11-25T06:22:05+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة البينة · Surah Al-Bayyinah (98:1-5)",
    "seconds": 53.7,
    "fb_status": {
@@ -12940,7 +12932,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17932195554181977",
    "url": "https://www.instagram.com/reel/DgJ37jNp_Z1/",
@@ -13010,12 +13002,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1820639179245155",
    "url": "https://www.facebook.com/reel/1820639179245155/",
    "published": "2026-11-25T16:46:36+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "عرضوا عليه فلوس… ورفض!",
    "seconds": 81.6,
    "fb_status": {
@@ -13140,7 +13132,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18110832923289193",
    "url": "https://www.instagram.com/reel/DgK_VGcBTGq/",
@@ -13161,8 +13153,8 @@
   "youtube:xhGOrAO-Cjo": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 753.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 777.2,
      "m": {
       "views": 510,
       "likes": 13,
@@ -13176,7 +13168,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-25",
       "2026-11-27"
@@ -13194,7 +13186,7 @@
      "age_h": 63.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-25",
       "2026-12-02"
@@ -13212,7 +13204,7 @@
      "age_h": 183.2
     },
     "28d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-25",
       "2026-12-23"
@@ -13232,7 +13224,7 @@
    },
    "platform": "youtube",
    "id": "xhGOrAO-Cjo",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/xhGOrAO-Cjo",
    "published": "2026-11-25T16:49:00+00:00",
    "kind_meta": "youtube-short",
@@ -13251,8 +13243,8 @@
   "youtube:JLivAXBQyuQ": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 761.1,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 784.9,
      "m": {
       "views": 814,
       "likes": 22,
@@ -13266,7 +13258,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-25",
       "2026-11-27"
@@ -13284,7 +13276,7 @@
      "age_h": 70.8
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-25",
       "2026-12-02"
@@ -13302,7 +13294,7 @@
      "age_h": 190.8
     },
     "28d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-25",
       "2026-12-23"
@@ -13322,7 +13314,7 @@
    },
    "platform": "youtube",
    "id": "JLivAXBQyuQ",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/JLivAXBQyuQ",
    "published": "2026-11-25T09:09:03+00:00",
    "kind_meta": "youtube-short",
@@ -13390,12 +13382,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1699743921701875",
    "url": "https://www.facebook.com/reel/1699743921701875/",
    "published": "2026-11-26T06:33:29+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة البينة · Surah Al-Bayyinah (98:6-8)",
    "seconds": 78.0,
    "fb_status": {
@@ -13521,7 +13513,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18119159033042587",
    "url": "https://www.instagram.com/reel/DgMueIrAvJH/",
@@ -13595,12 +13587,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1681822340262974",
    "url": "https://www.facebook.com/reel/1681822340262974/",
    "published": "2026-11-26T16:44:09+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "بنى السد… وقال: مش مني!",
    "seconds": 86.8,
    "fb_status": {
@@ -13725,7 +13717,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18198923245393968",
    "url": "https://www.instagram.com/reel/DgNj2U4Ktam/",
@@ -13746,8 +13738,8 @@
   "youtube:EbRv-YmRLZM": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 729.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 753.3,
      "m": {
       "views": 1027,
       "likes": 77,
@@ -13761,7 +13753,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-26",
       "2026-11-28"
@@ -13779,7 +13771,7 @@
      "age_h": 63.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-26",
       "2026-12-03"
@@ -13797,7 +13789,7 @@
      "age_h": 183.2
     },
     "28d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-26",
       "2026-12-24"
@@ -13817,7 +13809,7 @@
    },
    "platform": "youtube",
    "id": "EbRv-YmRLZM",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/EbRv-YmRLZM",
    "published": "2026-11-26T16:46:47+00:00",
    "kind_meta": "youtube-short",
@@ -13836,8 +13828,8 @@
   "youtube:nfu-wJWBn6I": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 739.0,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 762.8,
      "m": {
       "views": 347,
       "likes": 23,
@@ -13851,7 +13843,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-25",
       "2026-11-27"
@@ -13869,7 +13861,7 @@
      "age_h": 48.8
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-25",
       "2026-12-02"
@@ -13887,7 +13879,7 @@
      "age_h": 168.8
     },
     "28d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-25",
       "2026-12-23"
@@ -13907,7 +13899,7 @@
    },
    "platform": "youtube",
    "id": "nfu-wJWBn6I",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/nfu-wJWBn6I",
    "published": "2026-11-26T07:14:45+00:00",
    "kind_meta": "youtube-short",
@@ -13975,12 +13967,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "28422446494027556",
    "url": "https://www.facebook.com/reel/28422446494027556/",
    "published": "2026-11-27T06:18:51+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 4/36",
    "seconds": 54.7,
    "fb_status": {
@@ -14095,12 +14087,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "4426367764174531",
    "url": "https://www.facebook.com/reel/4426367764174531/",
    "published": "2026-11-27T11:45:25+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "قالتله: سابك… فنزل الرد",
    "seconds": 96.2,
    "fb_status": {
@@ -14224,7 +14216,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17869703301679576",
    "url": "https://www.instagram.com/reel/DgPmcGkqbXG/",
@@ -14244,22 +14236,22 @@
   "youtube:MSgc53c2684": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 707.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 731.2,
      "m": {
       "views": 82,
       "likes": 2,
       "comments": 0,
-      "avg_watch": 409.0,
-      "watch_pct": 23.5,
+      "avg_watch": 403.0,
+      "watch_pct": 23.1,
       "shares": 0,
       "follows": 0,
-      "engaged": 65,
+      "engaged": 66,
       "search_pct": 2.5
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-27",
       "2026-11-29"
@@ -14277,7 +14269,7 @@
      "age_h": 65.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-27",
       "2026-12-04"
@@ -14293,11 +14285,29 @@
       "watch_pct": 19.6
      },
      "age_h": 185.1
+    },
+    "28d": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "days": [
+      "2026-11-27",
+      "2026-12-25"
+     ],
+     "m": {
+      "views": 80,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "follows": 0,
+      "engaged": 66,
+      "avg_watch": 392.9,
+      "watch_pct": 22.5
+     },
+     "age_h": 689.1
     }
    },
    "platform": "youtube",
    "id": "MSgc53c2684",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/watch?v=MSgc53c2684",
    "published": "2026-11-27T14:52:56+00:00",
    "kind_meta": "youtube-video",
@@ -14311,22 +14321,22 @@
   "youtube:xTnhF-CsHy0": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 710.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 734.3,
      "m": {
       "views": 419,
       "likes": 24,
       "comments": 1,
-      "avg_watch": 53.0,
-      "watch_pct": 55.0,
+      "avg_watch": 52.0,
+      "watch_pct": 54.5,
       "shares": 0,
       "follows": 2,
-      "engaged": 107,
-      "search_pct": 3.8
+      "engaged": 108,
+      "search_pct": 4.1
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-27",
       "2026-11-29"
@@ -14344,7 +14354,7 @@
      "age_h": 68.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-27",
       "2026-12-04"
@@ -14360,11 +14370,29 @@
       "watch_pct": 54.5
      },
      "age_h": 188.2
+    },
+    "28d": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "days": [
+      "2026-11-27",
+      "2026-12-25"
+     ],
+     "m": {
+      "views": 419,
+      "likes": 24,
+      "comments": 1,
+      "shares": 0,
+      "follows": 2,
+      "engaged": 108,
+      "avg_watch": 52.1,
+      "watch_pct": 54.0
+     },
+     "age_h": 692.2
     }
    },
    "platform": "youtube",
    "id": "xTnhF-CsHy0",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/xTnhF-CsHy0",
    "published": "2026-11-27T11:47:35+00:00",
    "kind_meta": "youtube-short",
@@ -14416,12 +14444,12 @@
      "m": {}
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1829802838230679",
    "url": "https://www.facebook.com/reel/1829802838230679/",
    "published": "2026-11-28T06:18:04+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة القدر · Surah Al-Qadr (97:1-5)",
    "seconds": 34.9,
    "fb_status": {
@@ -14543,7 +14571,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17936196123422235",
    "url": "https://www.instagram.com/reel/DgRl2FAzbnL/",
@@ -14599,12 +14627,12 @@
      "m": {}
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2363242284436545",
    "url": "https://www.facebook.com/reel/2363242284436545/",
    "published": "2026-11-28T11:44:35+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "حتى أينشتاين غلط فيها",
    "seconds": 95.0,
    "fb_status": {
@@ -14728,7 +14756,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17964587334249064",
    "url": "https://www.instagram.com/reel/DgSLLXlBuxf/",
@@ -14748,10 +14776,10 @@
   "youtube:M0OXqSSC4Vo": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 686.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 710.3,
      "m": {
-      "views": 1007,
+      "views": 1009,
       "likes": 53,
       "comments": 1,
       "avg_watch": 53.0,
@@ -14763,7 +14791,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-28",
       "2026-11-30"
@@ -14781,7 +14809,7 @@
      "age_h": 68.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-28",
       "2026-12-05"
@@ -14801,7 +14829,7 @@
    },
    "platform": "youtube",
    "id": "M0OXqSSC4Vo",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/M0OXqSSC4Vo",
    "published": "2026-11-28T11:47:17+00:00",
    "kind_meta": "youtube-short",
@@ -14819,8 +14847,8 @@
   "youtube:n7HbmAcPD2w": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 691.8,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 715.7,
      "m": {
       "views": 655,
       "likes": 46,
@@ -14834,7 +14862,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-27",
       "2026-11-29"
@@ -14852,7 +14880,7 @@
      "age_h": 49.6
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-27",
       "2026-12-04"
@@ -14868,11 +14896,29 @@
       "watch_pct": 120.0
      },
      "age_h": 169.6
+    },
+    "28d": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "days": [
+      "2026-11-27",
+      "2026-12-25"
+     ],
+     "m": {
+      "views": 655,
+      "likes": 46,
+      "comments": 0,
+      "shares": 4,
+      "follows": 3,
+      "engaged": 185,
+      "avg_watch": 41.2,
+      "watch_pct": 119.6
+     },
+     "age_h": 673.6
     }
    },
    "platform": "youtube",
    "id": "n7HbmAcPD2w",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/n7HbmAcPD2w",
    "published": "2026-11-28T06:22:03+00:00",
    "kind_meta": "youtube-short",
@@ -14892,10 +14938,10 @@
   "facebook:2399832427419141": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-07T02:03:54+00:00",
-     "age_h": 187.7,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 691.7,
      "m": {
-      "views": 240,
+      "views": 242,
       "replays": 38,
       "follows": 1,
       "likes": 7,
@@ -14926,14 +14972,26 @@
       "avg_watch": 5.3,
       "watch_pct": 22.9
      }
+    },
+    "28d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 691.7,
+     "m": {
+      "views": 242,
+      "replays": 38,
+      "follows": 1,
+      "likes": 7,
+      "avg_watch": 5.3,
+      "watch_pct": 22.9
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2399832427419141",
    "url": "https://www.facebook.com/reel/2399832427419141/",
    "published": "2026-11-29T06:21:39+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة العلق · Surah Al-'Alaq (96:1-5)",
    "seconds": 23.1,
    "fb_status": {
@@ -14983,8 +15041,8 @@
   "instagram:18030295004917641": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-07T02:03:54+00:00",
-     "age_h": 187.7,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 691.7,
      "m": {
       "views": 4,
       "reach": 2,
@@ -15026,9 +15084,24 @@
       "avg_watch": 23.1,
       "watch_pct": 100.0
      }
+    },
+    "28d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 691.7,
+     "m": {
+      "views": 4,
+      "reach": 2,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "hook": 50.0,
+      "avg_watch": 23.1,
+      "watch_pct": 100.0
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18030295004917641",
    "url": "https://www.instagram.com/reel/DgULAztARHg/",
@@ -15050,15 +15123,15 @@
   "facebook:966653532995462": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-07T02:03:54+00:00",
-     "age_h": 177.3,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 681.2,
      "m": {
-      "views": 231,
+      "views": 233,
       "replays": 30,
       "follows": 2,
       "likes": 13,
-      "avg_watch": 4.7,
-      "watch_pct": 24.9
+      "avg_watch": 4.6,
+      "watch_pct": 24.3
      }
     },
     "48h": {
@@ -15084,14 +15157,26 @@
       "avg_watch": 4.7,
       "watch_pct": 24.9
      }
+    },
+    "28d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 681.2,
+     "m": {
+      "views": 233,
+      "replays": 30,
+      "follows": 2,
+      "likes": 13,
+      "avg_watch": 4.6,
+      "watch_pct": 24.3
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "966653532995462",
    "url": "https://www.facebook.com/reel/966653532995462/",
    "published": "2026-11-29T16:48:32+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "السبع آيات المنجيات · The seven munjiyat verses · 7/7",
    "seconds": 18.9,
    "fb_status": {
@@ -15137,16 +15222,16 @@
   "instagram:17982892212140167": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-07T02:03:54+00:00",
-     "age_h": 177.2,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 681.2,
      "m": {
-      "views": 141,
-      "reach": 127,
-      "likes": 37,
+      "views": 142,
+      "reach": 128,
+      "likes": 36,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "hook": 15.8,
+      "hook": 16.5,
       "avg_watch": 3.2,
       "watch_pct": 16.9
      }
@@ -15180,9 +15265,24 @@
       "avg_watch": 3.2,
       "watch_pct": 16.9
      }
+    },
+    "28d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 681.2,
+     "m": {
+      "views": 142,
+      "reach": 128,
+      "likes": 36,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "hook": 16.5,
+      "avg_watch": 3.2,
+      "watch_pct": 16.9
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17982892212140167",
    "url": "https://www.instagram.com/reel/DgVSyqlz0vG/",
@@ -15204,8 +15304,8 @@
   "youtube:0vsKzuTFlJA": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 657.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 681.2,
      "m": {
       "views": 778,
       "likes": 85,
@@ -15215,11 +15315,11 @@
       "shares": 2,
       "follows": 12,
       "engaged": 118,
-      "search_pct": 15.1
+      "search_pct": 15.3
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-29",
       "2026-12-01"
@@ -15237,7 +15337,7 @@
      "age_h": 63.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-29",
       "2026-12-06"
@@ -15257,7 +15357,7 @@
    },
    "platform": "youtube",
    "id": "0vsKzuTFlJA",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/0vsKzuTFlJA",
    "published": "2026-11-29T16:51:30+00:00",
    "kind_meta": "youtube-short",
@@ -15277,8 +15377,8 @@
   "youtube:taSIy2kkqT8": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 667.8,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 691.6,
      "m": {
       "views": 1030,
       "likes": 92,
@@ -15292,7 +15392,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-28",
       "2026-11-30"
@@ -15310,7 +15410,7 @@
      "age_h": 49.6
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-28",
       "2026-12-05"
@@ -15330,7 +15430,7 @@
    },
    "platform": "youtube",
    "id": "taSIy2kkqT8",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/taSIy2kkqT8",
    "published": "2026-11-29T06:26:43+00:00",
    "kind_meta": "youtube-short",
@@ -15388,12 +15488,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1664409614610115",
    "url": "https://www.facebook.com/reel/1664409614610115/",
    "published": "2026-11-30T06:22:21+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة العلق · Surah Al-'Alaq (96:6-19)",
    "seconds": 61.1,
    "fb_status": {
@@ -15504,7 +15604,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17901988980397132",
    "url": "https://www.instagram.com/reel/DgWv3lLhJgO/",
@@ -15562,12 +15662,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2252726132337478",
    "url": "https://www.facebook.com/reel/2252726132337478/",
    "published": "2026-11-30T12:19:52+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "أصحاب الكهف: ٣ مواقف",
    "seconds": 370.9,
    "fb_status": {
@@ -15676,7 +15776,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18349221853285482",
    "url": "https://www.instagram.com/reel/DgXZWk-Bxfv/",
@@ -15696,8 +15796,8 @@
   "youtube:vaJodaxvBCw": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 637.8,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 661.7,
      "m": {
       "views": 4,
       "likes": 1,
@@ -15711,7 +15811,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-30",
       "2026-12-02"
@@ -15729,7 +15829,7 @@
      "age_h": 67.6
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-30",
       "2026-12-07"
@@ -15749,7 +15849,7 @@
    },
    "platform": "youtube",
    "id": "vaJodaxvBCw",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/watch?v=vaJodaxvBCw",
    "published": "2026-11-30T12:22:43+00:00",
    "kind_meta": "youtube-video",
@@ -15767,8 +15867,8 @@
   "youtube:1_v-W82NPUg": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 643.8,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 667.6,
      "m": {
       "views": 115,
       "likes": 6,
@@ -15782,7 +15882,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-29",
       "2026-12-01"
@@ -15800,7 +15900,7 @@
      "age_h": 49.5
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-29",
       "2026-12-06"
@@ -15820,7 +15920,7 @@
    },
    "platform": "youtube",
    "id": "1_v-W82NPUg",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/1_v-W82NPUg",
    "published": "2026-11-30T06:27:08+00:00",
    "kind_meta": "youtube-short",
@@ -15876,12 +15976,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1506652851388478",
    "url": "https://www.facebook.com/reel/1506652851388478/",
    "published": "2026-12-01T06:19:47+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة التين · Surah At-Tin (95:1-8)",
    "seconds": 43.3,
    "fb_status": {
@@ -15992,7 +16092,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18190005247419674",
    "url": "https://www.instagram.com/reel/DgZUaRACyCA/",
@@ -16050,12 +16150,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1660153578849439",
    "url": "https://www.facebook.com/reel/1660153578849439/",
    "published": "2026-12-01T11:44:28+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سابوا مدينتهم… واستخبّوا في كهف!",
    "seconds": 70.6,
    "fb_status": {
@@ -16164,7 +16264,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18141649789728755",
    "url": "https://www.instagram.com/reel/DgZ5hboMJ58/",
@@ -16184,8 +16284,8 @@
   "youtube:t280K2R8T34": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 614.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 638.3,
      "m": {
       "views": 537,
       "likes": 26,
@@ -16199,7 +16299,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-01",
       "2026-12-03"
@@ -16217,7 +16317,7 @@
      "age_h": 68.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-01",
       "2026-12-08"
@@ -16237,7 +16337,7 @@
    },
    "platform": "youtube",
    "id": "t280K2R8T34",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/t280K2R8T34",
    "published": "2026-12-01T11:45:56+00:00",
    "kind_meta": "youtube-short",
@@ -16255,8 +16355,8 @@
   "youtube:u6izOeiHT0I": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 619.8,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 643.7,
      "m": {
       "views": 522,
       "likes": 62,
@@ -16270,7 +16370,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-30",
       "2026-12-02"
@@ -16288,7 +16388,7 @@
      "age_h": 49.6
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-11-30",
       "2026-12-07"
@@ -16308,7 +16408,7 @@
    },
    "platform": "youtube",
    "id": "u6izOeiHT0I",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/u6izOeiHT0I",
    "published": "2026-12-01T06:23:53+00:00",
    "kind_meta": "youtube-short",
@@ -16364,12 +16464,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1884514272968450",
    "url": "https://www.facebook.com/reel/1884514272968450/",
    "published": "2026-12-02T06:18:33+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الشرح · Surah Ash-Sharh (94:1-8)",
    "seconds": 43.1,
    "fb_status": {
@@ -16480,7 +16580,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17912508564334302",
    "url": "https://www.instagram.com/reel/Dgb49Vthatp/",
@@ -16538,12 +16638,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1201262705794656",
    "url": "https://www.facebook.com/reel/1201262705794656/",
    "published": "2026-12-02T11:45:03+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "الشمس كانت بتميل عنهم!",
    "seconds": 72.6,
    "fb_status": {
@@ -16652,7 +16752,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18151276084592149",
    "url": "https://www.instagram.com/reel/DgceaBWMxzf/",
@@ -16672,8 +16772,8 @@
   "youtube:zQZNIoVI_vU": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 585.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 609.1,
      "m": {
       "views": 809,
       "likes": 182,
@@ -16683,11 +16783,11 @@
       "shares": 4,
       "follows": 18,
       "engaged": 232,
-      "search_pct": 8.4
+      "search_pct": 8.5
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-02",
       "2026-12-04"
@@ -16705,7 +16805,7 @@
      "age_h": 63.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-02",
       "2026-12-09"
@@ -16725,7 +16825,7 @@
    },
    "platform": "youtube",
    "id": "zQZNIoVI_vU",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/zQZNIoVI_vU",
    "published": "2026-12-02T16:56:25+00:00",
    "kind_meta": "youtube-short",
@@ -16745,22 +16845,22 @@
   "youtube:fzvmjy5rQ5I": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 590.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 614.3,
      "m": {
       "views": 677,
       "likes": 37,
       "comments": 0,
       "avg_watch": 25.0,
-      "watch_pct": 35.5,
+      "watch_pct": 35.3,
       "shares": 0,
       "follows": 2,
-      "engaged": 158,
-      "search_pct": 4.7
+      "engaged": 159,
+      "search_pct": 4.9
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-02",
       "2026-12-04"
@@ -16778,7 +16878,7 @@
      "age_h": 68.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-02",
       "2026-12-09"
@@ -16798,7 +16898,7 @@
    },
    "platform": "youtube",
    "id": "fzvmjy5rQ5I",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/fzvmjy5rQ5I",
    "published": "2026-12-02T11:46:30+00:00",
    "kind_meta": "youtube-short",
@@ -16855,12 +16955,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1173901952244019",
    "url": "https://www.facebook.com/reel/1173901952244019/",
    "published": "2026-12-03T08:49:06+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الليل · Surah Al-Layl (92:1-11)",
    "seconds": 44.5,
    "fb_status": {
@@ -16971,7 +17071,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18119868008038621",
    "url": "https://www.instagram.com/reel/DgevGdVSFCY/",
@@ -17032,12 +17132,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1986883038961406",
    "url": "https://www.facebook.com/reel/1986883038961406/",
    "published": "2026-12-03T14:45:49+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "٣٠٩ سنين… وفاكرينها يوم!",
    "seconds": 70.0,
    "fb_status": {
@@ -17146,7 +17246,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18122085820782464",
    "url": "https://www.instagram.com/reel/DgfX2QDJOVA/",
@@ -17166,8 +17266,8 @@
   "youtube:CBlvvWw_Ur8": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 563.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 587.3,
      "m": {
       "views": 261,
       "likes": 19,
@@ -17181,7 +17281,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-03",
       "2026-12-05"
@@ -17199,7 +17299,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-03",
       "2026-12-10"
@@ -17219,7 +17319,7 @@
    },
    "platform": "youtube",
    "id": "CBlvvWw_Ur8",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/CBlvvWw_Ur8",
    "published": "2026-12-03T14:47:28+00:00",
    "kind_meta": "youtube-short",
@@ -17237,8 +17337,8 @@
   "youtube:IWMPk3bFSEc": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 569.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 593.2,
      "m": {
       "views": 543,
       "likes": 60,
@@ -17252,7 +17352,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-03",
       "2026-12-05"
@@ -17270,7 +17370,7 @@
      "age_h": 71.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-03",
       "2026-12-10"
@@ -17290,7 +17390,7 @@
    },
    "platform": "youtube",
    "id": "IWMPk3bFSEc",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/IWMPk3bFSEc",
    "published": "2026-12-03T08:53:32+00:00",
    "kind_meta": "youtube-short",
@@ -17346,12 +17446,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1788519582222416",
    "url": "https://www.facebook.com/reel/1788519582222416/",
    "published": "2026-12-04T08:48:12+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 4/36",
    "seconds": 53.6,
    "fb_status": {
@@ -17462,7 +17562,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18030559838875761",
    "url": "https://www.instagram.com/reel/DghTzHAz2mU/",
@@ -17520,12 +17620,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1029132703580021",
    "url": "https://www.facebook.com/reel/1029132703580021/",
    "published": "2026-12-04T14:44:33+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "عملوا ذنوب كبيرة… وجم يسألوا!",
    "seconds": 79.8,
    "fb_status": {
@@ -17634,7 +17734,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18105132671652941",
    "url": "https://www.instagram.com/reel/Dgh8iKLhB9R/",
@@ -17654,8 +17754,8 @@
   "youtube:bNgWygLTrGQ": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 539.5,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 563.3,
      "m": {
       "views": 406,
       "likes": 36,
@@ -17669,7 +17769,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-04",
       "2026-12-06"
@@ -17687,7 +17787,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-04",
       "2026-12-11"
@@ -17707,7 +17807,7 @@
    },
    "platform": "youtube",
    "id": "bNgWygLTrGQ",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/bNgWygLTrGQ",
    "published": "2026-12-04T14:45:48+00:00",
    "kind_meta": "youtube-short",
@@ -17725,8 +17825,8 @@
   "youtube:WDn5zZceQqU": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 545.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 569.2,
      "m": {
       "views": 940,
       "likes": 47,
@@ -17740,7 +17840,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-04",
       "2026-12-06"
@@ -17758,7 +17858,7 @@
      "age_h": 71.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-04",
       "2026-12-11"
@@ -17778,7 +17878,7 @@
    },
    "platform": "youtube",
    "id": "WDn5zZceQqU",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/WDn5zZceQqU",
    "published": "2026-12-04T08:53:43+00:00",
    "kind_meta": "youtube-short",
@@ -17838,12 +17938,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "29567703719559009",
    "url": "https://www.facebook.com/reel/29567703719559009/",
    "published": "2026-12-05T08:49:22+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الليل · Surah Al-Layl (92:12-21)",
    "seconds": 67.6,
    "fb_status": {
@@ -17954,7 +18054,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18038294978908041",
    "url": "https://www.instagram.com/reel/Dgj4oAJIs1g/",
@@ -18012,12 +18112,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1509821254359095",
    "url": "https://www.facebook.com/reel/1509821254359095/",
    "published": "2026-12-05T14:45:41+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "اللي بيحصل فوق ٨ كيلو… القرآن وصفه",
    "seconds": 123.5,
    "fb_status": {
@@ -18126,7 +18226,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17881030734573339",
    "url": "https://www.instagram.com/reel/DgkhbBKs_8L/",
@@ -18146,8 +18246,8 @@
   "youtube:XXN71vjzmgQ": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 515.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 539.3,
      "m": {
       "views": 610,
       "likes": 43,
@@ -18161,7 +18261,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-05",
       "2026-12-07"
@@ -18179,7 +18279,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-05",
       "2026-12-12"
@@ -18199,7 +18299,7 @@
    },
    "platform": "youtube",
    "id": "XXN71vjzmgQ",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/XXN71vjzmgQ",
    "published": "2026-12-05T14:47:29+00:00",
    "kind_meta": "youtube-short",
@@ -18217,8 +18317,8 @@
   "youtube:Xdfl2CTR3JM": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 521.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 545.1,
      "m": {
       "views": 465,
       "likes": 29,
@@ -18232,7 +18332,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-05",
       "2026-12-07"
@@ -18250,7 +18350,7 @@
      "age_h": 71.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-05",
       "2026-12-12"
@@ -18270,7 +18370,7 @@
    },
    "platform": "youtube",
    "id": "Xdfl2CTR3JM",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/Xdfl2CTR3JM",
    "published": "2026-12-05T08:54:47+00:00",
    "kind_meta": "youtube-short",
@@ -18326,12 +18426,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "3940989869411337",
    "url": "https://www.facebook.com/reel/3940989869411337/",
    "published": "2026-12-06T08:49:37+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الشمس · Surah Ash-Shams (91:1-15)",
    "seconds": 71.7,
    "fb_status": {
@@ -18442,7 +18542,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18145141018615136",
    "url": "https://www.instagram.com/reel/DgmdfMwMqa6/",
@@ -18500,12 +18600,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1154496064162575",
    "url": "https://www.facebook.com/reel/1154496064162575/",
    "published": "2026-12-06T14:44:09+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "حسّيت إن الفرصة راحت منك؟",
    "seconds": 36.9,
    "fb_status": {
@@ -18614,7 +18714,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18197095534401117",
    "url": "https://www.instagram.com/reel/DgnGHs5BJki/",
@@ -18670,12 +18770,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1545748780730020",
    "url": "https://www.facebook.com/reel/1545748780730020/",
    "published": "2026-12-06T16:51:36+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 1/38",
    "seconds": 32.0,
    "fb_status": {
@@ -18778,7 +18878,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18031457096877846",
    "url": "https://www.instagram.com/reel/DgnUtIshyf3/",
@@ -18800,8 +18900,8 @@
   "youtube:8sv9iqfsJlU": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 489.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 513.1,
      "m": {
       "views": 496,
       "likes": 45,
@@ -18815,7 +18915,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-06",
       "2026-12-08"
@@ -18833,7 +18933,7 @@
      "age_h": 63.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-06",
       "2026-12-13"
@@ -18853,7 +18953,7 @@
    },
    "platform": "youtube",
    "id": "8sv9iqfsJlU",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/8sv9iqfsJlU",
    "published": "2026-12-06T16:55:14+00:00",
    "kind_meta": "youtube-short",
@@ -18873,8 +18973,8 @@
   "youtube:zQQ5YQgQmdU": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 491.5,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 515.3,
      "m": {
       "views": 847,
       "likes": 6,
@@ -18888,7 +18988,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-06",
       "2026-12-08"
@@ -18906,7 +19006,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-06",
       "2026-12-13"
@@ -18926,7 +19026,7 @@
    },
    "platform": "youtube",
    "id": "zQQ5YQgQmdU",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/zQQ5YQgQmdU",
    "published": "2026-12-06T14:45:34+00:00",
    "kind_meta": "youtube-short",
@@ -18944,8 +19044,8 @@
   "youtube:UmTqFkS-u3I": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 497.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 521.1,
      "m": {
       "views": 454,
       "likes": 29,
@@ -18959,7 +19059,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-06",
       "2026-12-08"
@@ -18977,7 +19077,7 @@
      "age_h": 71.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-06",
       "2026-12-13"
@@ -18997,7 +19097,7 @@
    },
    "platform": "youtube",
    "id": "UmTqFkS-u3I",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/UmTqFkS-u3I",
    "published": "2026-12-06T08:56:27+00:00",
    "kind_meta": "youtube-short",
@@ -19053,12 +19153,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2634112237033167",
    "url": "https://www.facebook.com/reel/2634112237033167/",
    "published": "2026-12-07T08:46:24+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "جرّب: افتكر غلطة وقعت فيها… مرتين.",
    "seconds": 29.5,
    "fb_status": {
@@ -19159,7 +19259,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18117997115522453",
    "url": "https://www.instagram.com/reel/DgpB-R0zvh6/",
@@ -19215,12 +19315,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2065351134316057",
    "url": "https://www.facebook.com/reel/2065351134316057/",
    "published": "2026-12-07T14:43:22+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "مخيّر ولا مسيّر؟ تلات جمل بنقولها كلنا",
    "seconds": 418.9,
    "fb_status": {
@@ -19329,7 +19429,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17959721178297281",
    "url": "https://www.instagram.com/reel/Dgprav7TrIT/",
@@ -19388,12 +19488,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2679877609120321",
    "url": "https://www.facebook.com/reel/2679877609120321/",
    "published": "2026-12-07T16:51:16+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 2/38",
    "seconds": 15.8,
    "fb_status": {
@@ -19480,7 +19580,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18156687361534910",
    "url": "https://www.instagram.com/reel/Dgp5doToIMS/",
@@ -19502,8 +19602,8 @@
   "youtube:6zonAcLE42g": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 465.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 489.1,
      "m": {
       "views": 357,
       "likes": 58,
@@ -19517,7 +19617,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-07",
       "2026-12-09"
@@ -19535,7 +19635,7 @@
      "age_h": 63.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-07",
       "2026-12-14"
@@ -19555,7 +19655,7 @@
    },
    "platform": "youtube",
    "id": "6zonAcLE42g",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/6zonAcLE42g",
    "published": "2026-12-07T16:56:16+00:00",
    "kind_meta": "youtube-short",
@@ -19575,8 +19675,8 @@
   "youtube:URT-fUrzQZY": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 467.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 491.3,
      "m": {
       "views": 31,
       "likes": 1,
@@ -19590,7 +19690,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-07",
       "2026-12-09"
@@ -19608,7 +19708,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-07",
       "2026-12-14"
@@ -19628,7 +19728,7 @@
    },
    "platform": "youtube",
    "id": "URT-fUrzQZY",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/watch?v=URT-fUrzQZY",
    "published": "2026-12-07T14:45:51+00:00",
    "kind_meta": "youtube-video",
@@ -19646,8 +19746,8 @@
   "youtube:IG_0dc7URq0": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 473.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 497.3,
      "m": {
       "views": 332,
       "likes": 20,
@@ -19661,7 +19761,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-07",
       "2026-12-09"
@@ -19679,7 +19779,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-07",
       "2026-12-14"
@@ -19699,7 +19799,7 @@
    },
    "platform": "youtube",
    "id": "IG_0dc7URq0",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/IG_0dc7URq0",
    "published": "2026-12-07T08:47:35+00:00",
    "kind_meta": "youtube-short",
@@ -19753,12 +19853,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1710658420766175",
    "url": "https://www.facebook.com/reel/1710658420766175/",
    "published": "2026-12-08T08:46:10+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "بيقولوا: الفلوس ما بتجيبش سعادة… بجد؟",
    "seconds": 35.3,
    "fb_status": {
@@ -19863,7 +19963,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17958326787320389",
    "url": "https://www.instagram.com/reel/DgrmvirTLjH/",
@@ -19919,12 +20019,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2408402896578181",
    "url": "https://www.facebook.com/reel/2408402896578181/",
    "published": "2026-12-08T15:31:30+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "«كله مكتوب… أتعب ليه؟» الصحابة سألوها",
    "seconds": 90.5,
    "fb_status": {
@@ -20033,7 +20133,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17964102987337846",
    "url": "https://www.instagram.com/reel/DgsVElnSh6w/",
@@ -20089,12 +20189,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1458779052641189",
    "url": "https://www.facebook.com/reel/1458779052641189/",
    "published": "2026-12-08T16:48:34+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 3/38",
    "seconds": 58.9,
    "fb_status": {
@@ -20205,7 +20305,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18133159816882304",
    "url": "https://www.instagram.com/reel/Dgsd41Jha1X/",
@@ -20227,8 +20327,8 @@
   "youtube:zw1NOSmwaQ0": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 441.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 465.2,
      "m": {
       "views": 418,
       "likes": 34,
@@ -20242,7 +20342,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-08",
       "2026-12-10"
@@ -20260,7 +20360,7 @@
      "age_h": 63.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-08",
       "2026-12-15"
@@ -20280,7 +20380,7 @@
    },
    "platform": "youtube",
    "id": "zw1NOSmwaQ0",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/zw1NOSmwaQ0",
    "published": "2026-12-08T16:50:38+00:00",
    "kind_meta": "youtube-short",
@@ -20300,10 +20400,10 @@
   "youtube:0dRa_LkKHik": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 442.7,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 466.5,
      "m": {
-      "views": 389,
+      "views": 390,
       "likes": 23,
       "comments": 0,
       "avg_watch": 39.0,
@@ -20315,7 +20415,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-08",
       "2026-12-10"
@@ -20333,7 +20433,7 @@
      "age_h": 64.4
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-08",
       "2026-12-15"
@@ -20353,7 +20453,7 @@
    },
    "platform": "youtube",
    "id": "0dRa_LkKHik",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/0dRa_LkKHik",
    "published": "2026-12-08T15:33:13+00:00",
    "kind_meta": "youtube-short",
@@ -20371,8 +20471,8 @@
   "youtube:oDa0DE7n_ak": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 449.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 473.3,
      "m": {
       "views": 775,
       "likes": 23,
@@ -20386,7 +20486,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-08",
       "2026-12-10"
@@ -20404,7 +20504,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-08",
       "2026-12-15"
@@ -20424,7 +20524,7 @@
    },
    "platform": "youtube",
    "id": "oDa0DE7n_ak",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/oDa0DE7n_ak",
    "published": "2026-12-08T08:47:15+00:00",
    "kind_meta": "youtube-short",
@@ -20478,12 +20578,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1054053951058232",
    "url": "https://www.facebook.com/reel/1054053951058232/",
    "published": "2026-12-09T08:46:11+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "أنا كل يوم بقول: بكرة هبدأ…",
    "seconds": 22.7,
    "fb_status": {
@@ -20576,7 +20676,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17875673925646894",
    "url": "https://www.instagram.com/reel/DguLiznzoAz/",
@@ -20632,12 +20732,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "903416932834054",
    "url": "https://www.facebook.com/reel/903416932834054/",
    "published": "2026-12-09T14:45:06+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "«لما ربنا يهديني»… آيتين بيردّوا عليها",
    "seconds": 80.9,
    "fb_status": {
@@ -20746,7 +20846,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18173880457458471",
    "url": "https://www.instagram.com/reel/Dgu0jWAh35F/",
@@ -20805,12 +20905,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2051115472249953",
    "url": "https://www.facebook.com/reel/2051115472249953/",
    "published": "2026-12-09T16:47:23+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 4/38",
    "seconds": 17.3,
    "fb_status": {
@@ -20901,7 +21001,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18038084258905786",
    "url": "https://www.instagram.com/reel/DgvCmzot4-p/",
@@ -20923,8 +21023,8 @@
   "youtube:KJi-AXFMKfk": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 417.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 441.2,
      "m": {
       "views": 452,
       "likes": 58,
@@ -20938,7 +21038,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-09",
       "2026-12-11"
@@ -20956,7 +21056,7 @@
      "age_h": 63.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-09",
       "2026-12-16"
@@ -20976,7 +21076,7 @@
    },
    "platform": "youtube",
    "id": "KJi-AXFMKfk",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/KJi-AXFMKfk",
    "published": "2026-12-09T16:50:58+00:00",
    "kind_meta": "youtube-short",
@@ -20996,8 +21096,8 @@
   "youtube:mL4pM9S0hic": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 419.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 443.3,
      "m": {
       "views": 411,
       "likes": 15,
@@ -21011,7 +21111,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-09",
       "2026-12-11"
@@ -21029,7 +21129,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-09",
       "2026-12-16"
@@ -21049,7 +21149,7 @@
    },
    "platform": "youtube",
    "id": "mL4pM9S0hic",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/mL4pM9S0hic",
    "published": "2026-12-09T14:46:19+00:00",
    "kind_meta": "youtube-short",
@@ -21067,8 +21167,8 @@
   "youtube:JNelBxZR444": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 425.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 449.3,
      "m": {
       "views": 918,
       "likes": 45,
@@ -21082,7 +21182,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-09",
       "2026-12-11"
@@ -21100,7 +21200,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-09",
       "2026-12-16"
@@ -21120,7 +21220,7 @@
    },
    "platform": "youtube",
    "id": "JNelBxZR444",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/JNelBxZR444",
    "published": "2026-12-09T08:47:18+00:00",
    "kind_meta": "youtube-short",
@@ -21177,12 +21277,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1822562216307997",
    "url": "https://www.facebook.com/reel/1822562216307997/",
    "published": "2026-12-10T08:46:25+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "بيقولوا: المؤمن ما يزعلش… بجد؟",
    "seconds": 42.5,
    "fb_status": {
@@ -21291,7 +21391,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18131354257897940",
    "url": "https://www.instagram.com/reel/DgwwXL-TKII/",
@@ -21350,12 +21450,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1204065212290875",
    "url": "https://www.facebook.com/reel/1204065212290875/",
    "published": "2026-12-10T14:44:01+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "كلمة من حرفين… النبي ﷺ حذّر منها",
    "seconds": 85.4,
    "fb_status": {
@@ -21464,7 +21564,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17943906789400291",
    "url": "https://www.instagram.com/reel/DgxZOhhB__b/",
@@ -21520,12 +21620,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "29230414316659516",
    "url": "https://www.facebook.com/reel/29230414316659516/",
    "published": "2026-12-10T16:50:46+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 5/38",
    "seconds": 20.1,
    "fb_status": {
@@ -21620,7 +21720,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18129215786300783",
    "url": "https://www.instagram.com/reel/DgxnwhrTvxu/",
@@ -21642,8 +21742,8 @@
   "youtube:LqAg9Ml2FI0": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 393.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 417.2,
      "m": {
       "views": 368,
       "likes": 72,
@@ -21657,7 +21757,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-10",
       "2026-12-12"
@@ -21675,7 +21775,7 @@
      "age_h": 63.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-10",
       "2026-12-17"
@@ -21695,7 +21795,7 @@
    },
    "platform": "youtube",
    "id": "LqAg9Ml2FI0",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/LqAg9Ml2FI0",
    "published": "2026-12-10T16:54:32+00:00",
    "kind_meta": "youtube-short",
@@ -21715,8 +21815,8 @@
   "youtube:gwtzNWZLpJI": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 395.5,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 419.3,
      "m": {
       "views": 424,
       "likes": 19,
@@ -21730,7 +21830,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-10",
       "2026-12-12"
@@ -21748,7 +21848,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-10",
       "2026-12-17"
@@ -21768,7 +21868,7 @@
    },
    "platform": "youtube",
    "id": "gwtzNWZLpJI",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/gwtzNWZLpJI",
    "published": "2026-12-10T14:45:30+00:00",
    "kind_meta": "youtube-short",
@@ -21786,8 +21886,8 @@
   "youtube:5nAd827Wupo": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 401.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 425.3,
      "m": {
       "views": 671,
       "likes": 37,
@@ -21801,7 +21901,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-10",
       "2026-12-12"
@@ -21819,7 +21919,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-10",
       "2026-12-17"
@@ -21839,7 +21939,7 @@
    },
    "platform": "youtube",
    "id": "5nAd827Wupo",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/5nAd827Wupo",
    "published": "2026-12-10T08:47:54+00:00",
    "kind_meta": "youtube-short",
@@ -21893,12 +21993,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1167840512609910",
    "url": "https://www.facebook.com/reel/1167840512609910/",
    "published": "2026-12-11T08:48:38+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 5/36",
    "seconds": 37.0,
    "fb_status": {
@@ -22009,7 +22109,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18108426869341022",
    "url": "https://www.instagram.com/reel/DgzVWXuB7oj/",
@@ -22073,12 +22173,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1951692786192849",
    "url": "https://www.facebook.com/reel/1951692786192849/",
    "published": "2026-12-11T14:45:55+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "حلف يقطع قريبه… فنزلت آية",
    "seconds": 98.7,
    "fb_status": {
@@ -22187,7 +22287,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18022196939975912",
    "url": "https://www.instagram.com/reel/Dgz-NGzsOKM/",
@@ -22246,12 +22346,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1683431029859767",
    "url": "https://www.facebook.com/reel/1683431029859767/",
    "published": "2026-12-11T16:46:07+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 6/38",
    "seconds": 39.0,
    "fb_status": {
@@ -22362,7 +22462,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18126174521467868",
    "url": "https://www.instagram.com/reel/Dg0MBWXJgji/",
@@ -22384,8 +22484,8 @@
   "youtube:1MZBsheIE0Y": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 369.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 393.2,
      "m": {
       "views": 512,
       "likes": 83,
@@ -22399,7 +22499,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-11",
       "2026-12-13"
@@ -22417,7 +22517,7 @@
      "age_h": 63.1
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-11",
       "2026-12-18"
@@ -22437,7 +22537,7 @@
    },
    "platform": "youtube",
    "id": "1MZBsheIE0Y",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/1MZBsheIE0Y",
    "published": "2026-12-11T16:51:13+00:00",
    "kind_meta": "youtube-short",
@@ -22457,21 +22557,22 @@
   "youtube:jOO4V53gR3A": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 371.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 395.3,
      "m": {
       "views": 456,
       "likes": 33,
       "comments": 1,
       "avg_watch": 43.0,
-      "watch_pct": 44.4,
+      "watch_pct": 44.1,
       "shares": 2,
       "follows": 5,
-      "engaged": 191
+      "engaged": 192,
+      "search_pct": 4.8
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-11",
       "2026-12-13"
@@ -22489,7 +22590,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-11",
       "2026-12-18"
@@ -22509,7 +22610,7 @@
    },
    "platform": "youtube",
    "id": "jOO4V53gR3A",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/jOO4V53gR3A",
    "published": "2026-12-11T14:47:33+00:00",
    "kind_meta": "youtube-short",
@@ -22527,8 +22628,8 @@
   "youtube:JRdxaeY0N24": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 377.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 401.2,
      "m": {
       "views": 555,
       "likes": 67,
@@ -22542,7 +22643,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-11",
       "2026-12-13"
@@ -22560,7 +22661,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-11",
       "2026-12-18"
@@ -22580,7 +22681,7 @@
    },
    "platform": "youtube",
    "id": "JRdxaeY0N24",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/JRdxaeY0N24",
    "published": "2026-12-11T08:49:49+00:00",
    "kind_meta": "youtube-short",
@@ -22636,12 +22737,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1595304855696070",
    "url": "https://www.facebook.com/reel/1595304855696070/",
    "published": "2026-12-12T08:46:48+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "افتكر آخر خبر بعته… كنت متأكد منه؟",
    "seconds": 55.7,
    "fb_status": {
@@ -22750,7 +22851,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18349064197260530",
    "url": "https://www.instagram.com/reel/Dg158BMui1l/",
@@ -22806,12 +22907,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1686474563176066",
    "url": "https://www.facebook.com/reel/1686474563176066/",
    "published": "2026-12-12T14:44:31+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "قبل الميكروسكوب بألف سنة… القرآن وصف شكلك",
    "seconds": 126.0,
    "fb_status": {
@@ -22920,7 +23021,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17911049322670679",
    "url": "https://www.instagram.com/reel/Dg2i32YO56S/",
@@ -22976,12 +23077,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1719340733046514",
    "url": "https://www.facebook.com/reel/1719340733046514/",
    "published": "2026-12-12T18:28:25+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 7/38",
    "seconds": 56.8,
    "fb_status": {
@@ -23092,7 +23193,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18120982328583101",
    "url": "https://www.instagram.com/reel/Dg28fmFBd09/",
@@ -23114,8 +23215,8 @@
   "youtube:6c1I8EW5QXg": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 343.6,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 367.5,
      "m": {
       "views": 836,
       "likes": 88,
@@ -23129,7 +23230,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-12",
       "2026-12-14"
@@ -23147,7 +23248,7 @@
      "age_h": 61.4
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-12",
       "2026-12-19"
@@ -23167,7 +23268,7 @@
    },
    "platform": "youtube",
    "id": "6c1I8EW5QXg",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/6c1I8EW5QXg",
    "published": "2026-12-12T18:35:02+00:00",
    "kind_meta": "youtube-short",
@@ -23187,8 +23288,8 @@
   "youtube:ux9QFONrY9U": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 347.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 371.3,
      "m": {
       "views": 573,
       "likes": 34,
@@ -23202,7 +23303,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-12",
       "2026-12-14"
@@ -23220,7 +23321,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-12",
       "2026-12-19"
@@ -23240,7 +23341,7 @@
    },
    "platform": "youtube",
    "id": "ux9QFONrY9U",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/ux9QFONrY9U",
    "published": "2026-12-12T14:46:22+00:00",
    "kind_meta": "youtube-short",
@@ -23258,8 +23359,8 @@
   "youtube:Yfko9_PC398": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 353.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 377.3,
      "m": {
       "views": 371,
       "likes": 21,
@@ -23273,7 +23374,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-12",
       "2026-12-14"
@@ -23291,7 +23392,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-12",
       "2026-12-19"
@@ -23311,7 +23412,7 @@
    },
    "platform": "youtube",
    "id": "Yfko9_PC398",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/Yfko9_PC398",
    "published": "2026-12-12T08:48:12+00:00",
    "kind_meta": "youtube-short",
@@ -23365,12 +23466,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2697340154013671",
    "url": "https://www.facebook.com/reel/2697340154013671/",
    "published": "2026-12-13T08:47:29+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "بقالي أسبوعين بقارن… ولسه ما اخترتش",
    "seconds": 25.5,
    "fb_status": {
@@ -23467,7 +23568,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18232317445336704",
    "url": "https://www.instagram.com/reel/Dg4e3iLt3Q_/",
@@ -23526,12 +23627,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1859010892039311",
    "url": "https://www.facebook.com/reel/1859010892039311/",
    "published": "2026-12-13T14:43:04+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "كل حاجة جت فوق دماغك مرة واحدة؟",
    "seconds": 32.3,
    "fb_status": {
@@ -23636,7 +23737,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18164003611511236",
    "url": "https://www.instagram.com/reel/Dg5Hj-bP63m/",
@@ -23695,12 +23796,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1190954570054710",
    "url": "https://www.facebook.com/reel/1190954570054710/",
    "published": "2026-12-13T16:45:39+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 8/38",
    "seconds": 29.9,
    "fb_status": {
@@ -23803,7 +23904,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18145509745722810",
    "url": "https://www.instagram.com/reel/Dg5VhweuMs-/",
@@ -23825,8 +23926,8 @@
   "youtube:cNL3gZHi_KA": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 321.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 345.2,
      "m": {
       "views": 472,
       "likes": 58,
@@ -23840,7 +23941,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-13",
       "2026-12-15"
@@ -23858,7 +23959,7 @@
      "age_h": 63.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-13",
       "2026-12-20"
@@ -23878,7 +23979,7 @@
    },
    "platform": "youtube",
    "id": "cNL3gZHi_KA",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/cNL3gZHi_KA",
    "published": "2026-12-13T16:49:48+00:00",
    "kind_meta": "youtube-short",
@@ -23898,8 +23999,8 @@
   "youtube:1CgpklWW3-g": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 323.5,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 347.3,
      "m": {
       "views": 317,
       "likes": 12,
@@ -23913,7 +24014,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-13",
       "2026-12-15"
@@ -23931,7 +24032,7 @@
      "age_h": 65.3
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-13",
       "2026-12-20"
@@ -23951,7 +24052,7 @@
    },
    "platform": "youtube",
    "id": "1CgpklWW3-g",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/1CgpklWW3-g",
    "published": "2026-12-13T14:44:17+00:00",
    "kind_meta": "youtube-short",
@@ -23969,8 +24070,8 @@
   "youtube:c5cAfWrdY3U": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 329.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 353.3,
      "m": {
       "views": 421,
       "likes": 19,
@@ -23984,7 +24085,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-13",
       "2026-12-15"
@@ -24002,7 +24103,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-13",
       "2026-12-20"
@@ -24022,7 +24123,7 @@
    },
    "platform": "youtube",
    "id": "c5cAfWrdY3U",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/c5cAfWrdY3U",
    "published": "2026-12-13T08:48:37+00:00",
    "kind_meta": "youtube-short",
@@ -24079,12 +24180,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1154427413661407",
    "url": "https://www.facebook.com/reel/1154427413661407/",
    "published": "2026-12-14T08:48:01+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "الحسود وصل!!",
    "seconds": 119.0,
    "fb_status": {
@@ -24193,7 +24294,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18141283405636900",
    "url": "https://www.instagram.com/reel/Dg7Dm73hed_/",
@@ -24249,12 +24350,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2525126864680636",
    "url": "https://www.facebook.com/reel/2525126864680636/",
    "published": "2026-12-14T14:45:05+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "تخيّل لو كل أمنياتك اتحققت… القرآن جاوب",
    "seconds": 308.8,
    "fb_status": {
@@ -24354,12 +24455,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1893126881843904",
    "url": "https://www.facebook.com/reel/1893126881843904/",
    "published": "2026-12-14T16:47:33+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 9/38",
    "seconds": 66.8,
    "fb_status": {
@@ -24470,7 +24571,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18653941147047758",
    "url": "https://www.instagram.com/reel/Dg76i8gzU9E/",
@@ -24492,8 +24593,8 @@
   "youtube:_knDBS9wnAk": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 297.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 321.2,
      "m": {
       "views": 378,
       "likes": 28,
@@ -24507,7 +24608,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-14",
       "2026-12-16"
@@ -24525,7 +24626,7 @@
      "age_h": 63.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-14",
       "2026-12-21"
@@ -24545,7 +24646,7 @@
    },
    "platform": "youtube",
    "id": "_knDBS9wnAk",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/_knDBS9wnAk",
    "published": "2026-12-14T16:50:02+00:00",
    "kind_meta": "youtube-short",
@@ -24565,8 +24666,8 @@
   "youtube:wdEIF5LDyUE": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 299.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 323.3,
      "m": {
       "views": 20,
       "likes": 1,
@@ -24580,7 +24681,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-14",
       "2026-12-16"
@@ -24598,7 +24699,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-14",
       "2026-12-21"
@@ -24618,7 +24719,7 @@
    },
    "platform": "youtube",
    "id": "wdEIF5LDyUE",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/watch?v=wdEIF5LDyUE",
    "published": "2026-12-14T14:47:23+00:00",
    "kind_meta": "youtube-video",
@@ -24636,8 +24737,8 @@
   "youtube:2_A8JmAv1Uc": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 305.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 329.2,
      "m": {
       "views": 519,
       "likes": 11,
@@ -24651,7 +24752,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-14",
       "2026-12-16"
@@ -24669,7 +24770,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-14",
       "2026-12-21"
@@ -24689,7 +24790,7 @@
    },
    "platform": "youtube",
    "id": "2_A8JmAv1Uc",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/2_A8JmAv1Uc",
    "published": "2026-12-14T08:49:57+00:00",
    "kind_meta": "youtube-short",
@@ -24743,12 +24844,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1843945250269745",
    "url": "https://www.facebook.com/reel/1843945250269745/",
    "published": "2026-12-15T08:48:56+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "رايح فين؟!",
    "seconds": 75.9,
    "fb_status": {
@@ -24857,7 +24958,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18129553385286658",
    "url": "https://www.instagram.com/reel/Dg9okhkN368/",
@@ -24910,12 +25011,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1879497243383273",
    "url": "https://www.facebook.com/reel/1879497243383273/",
    "published": "2026-12-15T14:44:13+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "لو صحيت لقيت نفسك غني؟",
    "seconds": 63.5,
    "fb_status": {
@@ -25024,7 +25125,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17916566778592680",
    "url": "https://www.instagram.com/reel/Dg-ROUppXcP/",
@@ -25080,12 +25181,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1170287432530684",
    "url": "https://www.facebook.com/reel/1170287432530684/",
    "published": "2026-12-15T16:44:37+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 10/38",
    "seconds": 22.5,
    "fb_status": {
@@ -25180,7 +25281,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17952913380069512",
    "url": "https://www.instagram.com/reel/Dg-fDJyhdyz/",
@@ -25202,8 +25303,8 @@
   "youtube:gaFb6UwYHzU": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 273.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 297.1,
      "m": {
       "views": 314,
       "likes": 41,
@@ -25217,7 +25318,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-15",
       "2026-12-17"
@@ -25235,7 +25336,7 @@
      "age_h": 63.0
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-15",
       "2026-12-22"
@@ -25255,7 +25356,7 @@
    },
    "platform": "youtube",
    "id": "gaFb6UwYHzU",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/gaFb6UwYHzU",
    "published": "2026-12-15T16:57:48+00:00",
    "kind_meta": "youtube-short",
@@ -25275,12 +25376,12 @@
   "youtube:eI1YM4Ij6y4": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 275.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 299.3,
      "m": {
       "views": 4200,
       "likes": 100,
-      "comments": 1,
+      "comments": 2,
       "avg_watch": 30.0,
       "watch_pct": 47.6,
       "shares": 4,
@@ -25290,7 +25391,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-15",
       "2026-12-17"
@@ -25308,7 +25409,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-15",
       "2026-12-22"
@@ -25328,7 +25429,7 @@
    },
    "platform": "youtube",
    "id": "eI1YM4Ij6y4",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/eI1YM4Ij6y4",
    "published": "2026-12-15T14:46:01+00:00",
    "kind_meta": "youtube-short",
@@ -25346,8 +25447,8 @@
   "youtube:ZuwM4NkfK70": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 281.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 305.2,
      "m": {
       "views": 662,
       "likes": 7,
@@ -25361,7 +25462,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-15",
       "2026-12-17"
@@ -25379,7 +25480,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-15",
       "2026-12-22"
@@ -25399,7 +25500,7 @@
    },
    "platform": "youtube",
    "id": "ZuwM4NkfK70",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/ZuwM4NkfK70",
    "published": "2026-12-15T08:50:16+00:00",
    "kind_meta": "youtube-short",
@@ -25453,12 +25554,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2280115139570068",
    "url": "https://www.facebook.com/reel/2280115139570068/",
    "published": "2026-12-16T08:48:27+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "جاي حالًا!!",
    "seconds": 76.5,
    "fb_status": {
@@ -25567,7 +25668,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18001812980841002",
    "url": "https://www.instagram.com/reel/DhANTxJNK8g/",
@@ -25626,12 +25727,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1513747794191929",
    "url": "https://www.facebook.com/reel/1513747794191929/",
    "published": "2026-12-16T14:44:32+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "لو دعوة الغضب اتحققت؟",
    "seconds": 67.0,
    "fb_status": {
@@ -25740,7 +25841,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18003911613028410",
    "url": "https://www.instagram.com/reel/DhA2EaQtsz8/",
@@ -25796,12 +25897,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "3437822426408492",
    "url": "https://www.facebook.com/reel/3437822426408492/",
    "published": "2026-12-16T16:44:26+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 11/38",
    "seconds": 14.6,
    "fb_status": {
@@ -25888,7 +25989,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17915701182306658",
    "url": "https://www.instagram.com/reel/DhBD1lFhU2N/",
@@ -25910,8 +26011,8 @@
   "youtube:TZ3UEml-TOI": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 249.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 273.1,
      "m": {
       "views": 1026,
       "likes": 110,
@@ -25921,11 +26022,11 @@
       "shares": 2,
       "follows": 4,
       "engaged": 181,
-      "search_pct": 5.5
+      "search_pct": 5.6
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-16",
       "2026-12-18"
@@ -25943,7 +26044,7 @@
      "age_h": 63.0
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-16",
       "2026-12-23"
@@ -25963,7 +26064,7 @@
    },
    "platform": "youtube",
    "id": "TZ3UEml-TOI",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/TZ3UEml-TOI",
    "published": "2026-12-16T16:57:38+00:00",
    "kind_meta": "youtube-short",
@@ -25983,10 +26084,10 @@
   "youtube:K2ei7gJLyfI": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 251.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 275.3,
      "m": {
-      "views": 17,
+      "views": 18,
       "likes": 2,
       "comments": 0,
       "avg_watch": 33.0,
@@ -25998,7 +26099,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-16",
       "2026-12-18"
@@ -26016,7 +26117,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-16",
       "2026-12-23"
@@ -26036,7 +26137,7 @@
    },
    "platform": "youtube",
    "id": "K2ei7gJLyfI",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/K2ei7gJLyfI",
    "published": "2026-12-16T14:46:02+00:00",
    "kind_meta": "youtube-short",
@@ -26054,8 +26155,8 @@
   "youtube:N3eOPxlU0fA": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 257.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 281.2,
      "m": {
       "views": 1243,
       "likes": 27,
@@ -26069,7 +26170,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-16",
       "2026-12-18"
@@ -26087,7 +26188,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-16",
       "2026-12-23"
@@ -26107,7 +26208,7 @@
    },
    "platform": "youtube",
    "id": "N3eOPxlU0fA",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/N3eOPxlU0fA",
    "published": "2026-12-16T08:50:12+00:00",
    "kind_meta": "youtube-short",
@@ -26161,12 +26262,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2936219906765074",
    "url": "https://www.facebook.com/reel/2936219906765074/",
    "published": "2026-12-17T08:48:40+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "البخيل عازمنا!!",
    "seconds": 75.8,
    "fb_status": {
@@ -26275,7 +26376,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18094342466273731",
    "url": "https://www.instagram.com/reel/DhCyH8wvAks/",
@@ -26334,12 +26435,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1805998280656693",
    "url": "https://www.facebook.com/reel/1805998280656693/",
    "published": "2026-12-17T14:44:07+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "لو الليل ما خلصش؟",
    "seconds": 64.3,
    "fb_status": {
@@ -26448,7 +26549,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18192080665411441",
    "url": "https://www.instagram.com/reel/DhDazWOhNUG/",
@@ -26510,12 +26611,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1348965417355963",
    "url": "https://www.facebook.com/reel/1348965417355963/",
    "published": "2026-12-17T16:45:02+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 12/38",
    "seconds": 32.3,
    "fb_status": {
@@ -26622,7 +26723,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18658268305060293",
    "url": "https://www.instagram.com/reel/DhDosnLOh15/",
@@ -26644,8 +26745,8 @@
   "youtube:9fUTLlyeZ38": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 225.2,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 249.1,
      "m": {
       "views": 1035,
       "likes": 108,
@@ -26659,7 +26760,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-17",
       "2026-12-19"
@@ -26677,7 +26778,7 @@
      "age_h": 63.0
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-17",
       "2026-12-24"
@@ -26697,7 +26798,7 @@
    },
    "platform": "youtube",
    "id": "9fUTLlyeZ38",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/9fUTLlyeZ38",
    "published": "2026-12-17T16:59:57+00:00",
    "kind_meta": "youtube-short",
@@ -26717,8 +26818,8 @@
   "youtube:kotNl2RZnQw": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 227.5,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 251.3,
      "m": {
       "views": 1784,
       "likes": 37,
@@ -26732,7 +26833,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-17",
       "2026-12-19"
@@ -26750,7 +26851,7 @@
      "age_h": 65.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-17",
       "2026-12-24"
@@ -26770,7 +26871,7 @@
    },
    "platform": "youtube",
    "id": "kotNl2RZnQw",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/kotNl2RZnQw",
    "published": "2026-12-17T14:45:45+00:00",
    "kind_meta": "youtube-short",
@@ -26788,10 +26889,10 @@
   "youtube:T907cbrmUQo": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 233.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 257.2,
      "m": {
-      "views": 705,
+      "views": 706,
       "likes": 2,
       "comments": 0,
       "avg_watch": 33.0,
@@ -26803,7 +26904,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-17",
       "2026-12-19"
@@ -26821,7 +26922,7 @@
      "age_h": 71.2
     },
     "7d": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-17",
       "2026-12-24"
@@ -26841,7 +26942,7 @@
    },
    "platform": "youtube",
    "id": "T907cbrmUQo",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/T907cbrmUQo",
    "published": "2026-12-17T08:50:06+00:00",
    "kind_meta": "youtube-short",
@@ -26898,12 +26999,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2608522082926499",
    "url": "https://www.facebook.com/reel/2608522082926499/",
    "published": "2026-12-18T08:47:16+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 6/36",
    "seconds": 39.3,
    "fb_status": {
@@ -27014,7 +27115,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18180074221455831",
    "url": "https://www.instagram.com/reel/DhFW0PoyHv9/",
@@ -27072,12 +27173,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2179947733399438",
    "url": "https://www.facebook.com/reel/2179947733399438/",
    "published": "2026-12-18T14:44:36+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "كلمتين اتبدّلوا… ليه؟",
    "seconds": 89.6,
    "fb_status": {
@@ -27186,7 +27287,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18653904934023755",
    "url": "https://www.instagram.com/reel/DhF_qBMg5Ra/",
@@ -27245,12 +27346,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1623170509497850",
    "url": "https://www.facebook.com/reel/1623170509497850/",
    "published": "2026-12-18T16:45:23+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 13/38",
    "seconds": 39.3,
    "fb_status": {
@@ -27361,7 +27462,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18025038536734414",
    "url": "https://www.instagram.com/reel/DhGNiDTvaNO/",
@@ -27383,8 +27484,8 @@
   "youtube:EoSGQJ6fI8s": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 201.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 225.2,
      "m": {
       "views": 1043,
       "likes": 51,
@@ -27393,11 +27494,12 @@
       "watch_pct": 45.6,
       "shares": 0,
       "follows": 2,
-      "engaged": 141
+      "engaged": 141,
+      "search_pct": 3.4
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-18",
       "2026-12-20"
@@ -27413,11 +27515,29 @@
       "watch_pct": 45.8
      },
      "age_h": 63.1
+    },
+    "7d": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "days": [
+      "2026-12-18",
+      "2026-12-25"
+     ],
+     "m": {
+      "views": 1043,
+      "likes": 51,
+      "comments": 2,
+      "shares": 0,
+      "follows": 2,
+      "engaged": 141,
+      "avg_watch": 21.6,
+      "watch_pct": 45.4
+     },
+     "age_h": 183.1
     }
    },
    "platform": "youtube",
    "id": "EoSGQJ6fI8s",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/EoSGQJ6fI8s",
    "published": "2026-12-18T16:51:14+00:00",
    "kind_meta": "youtube-short",
@@ -27437,8 +27557,8 @@
   "youtube:98mBFlneihc": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 203.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 227.3,
      "m": {
       "views": 1025,
       "likes": 51,
@@ -27452,7 +27572,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-18",
       "2026-12-20"
@@ -27468,11 +27588,29 @@
       "watch_pct": 53.8
      },
      "age_h": 65.2
+    },
+    "7d": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "days": [
+      "2026-12-18",
+      "2026-12-25"
+     ],
+     "m": {
+      "views": 1025,
+      "likes": 51,
+      "comments": 2,
+      "shares": 5,
+      "follows": 6,
+      "engaged": 356,
+      "avg_watch": 47.9,
+      "watch_pct": 53.2
+     },
+     "age_h": 185.2
     }
    },
    "platform": "youtube",
    "id": "98mBFlneihc",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/98mBFlneihc",
    "published": "2026-12-18T14:46:07+00:00",
    "kind_meta": "youtube-short",
@@ -27490,8 +27628,8 @@
   "youtube:ZNsOPKDCrhU": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 209.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 233.2,
      "m": {
       "views": 1019,
       "likes": 69,
@@ -27505,7 +27643,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-18",
       "2026-12-20"
@@ -27521,11 +27659,29 @@
       "watch_pct": 93.7
      },
      "age_h": 71.2
+    },
+    "7d": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "days": [
+      "2026-12-18",
+      "2026-12-25"
+     ],
+     "m": {
+      "views": 1019,
+      "likes": 69,
+      "comments": 1,
+      "shares": 4,
+      "follows": 5,
+      "engaged": 286,
+      "avg_watch": 37.0,
+      "watch_pct": 93.0
+     },
+     "age_h": 191.2
     }
    },
    "platform": "youtube",
    "id": "ZNsOPKDCrhU",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/ZNsOPKDCrhU",
    "published": "2026-12-18T08:48:40+00:00",
    "kind_meta": "youtube-short",
@@ -27567,12 +27723,12 @@
      "m": {}
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1145763134942120",
    "url": "https://www.facebook.com/reel/1145763134942120/",
    "published": "2026-12-19T08:48:52+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "منفوخ على الفاضي!!",
    "seconds": 91.1,
    "fb_status": {
@@ -27681,7 +27837,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18062091845572722",
    "url": "https://www.instagram.com/reel/DhH7u-1p_NH/",
@@ -27723,12 +27879,12 @@
      "m": {}
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1714849430012355",
    "url": "https://www.facebook.com/reel/1714849430012355/",
    "published": "2026-12-19T14:45:38+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "بيقولوا 365… عدّيتها بنفسي",
    "seconds": 138.8,
    "fb_status": {
@@ -27837,7 +27993,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18042495650849339",
    "url": "https://www.instagram.com/reel/DhIkj0wixVz/",
@@ -27879,12 +28035,12 @@
      "m": {}
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "3136612736677989",
    "url": "https://www.facebook.com/reel/3136612736677989/",
    "published": "2026-12-19T16:49:41+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 14/38",
    "seconds": 67.1,
    "fb_status": {
@@ -27995,7 +28151,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18122948585021374",
    "url": "https://www.instagram.com/reel/DhIylpvgXw8/",
@@ -28017,8 +28173,8 @@
   "youtube:iYe3Lrr2F_8": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 177.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 201.1,
      "m": {
       "views": 777,
       "likes": 26,
@@ -28032,7 +28188,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-19",
       "2026-12-21"
@@ -28052,7 +28208,7 @@
    },
    "platform": "youtube",
    "id": "iYe3Lrr2F_8",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/iYe3Lrr2F_8",
    "published": "2026-12-19T16:55:52+00:00",
    "kind_meta": "youtube-short",
@@ -28072,8 +28228,8 @@
   "youtube:ohrUs1f3jag": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 179.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 203.3,
      "m": {
       "views": 4,
       "likes": 1,
@@ -28087,7 +28243,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-19",
       "2026-12-21"
@@ -28107,7 +28263,7 @@
    },
    "platform": "youtube",
    "id": "ohrUs1f3jag",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/ohrUs1f3jag",
    "published": "2026-12-19T14:47:32+00:00",
    "kind_meta": "youtube-short",
@@ -28125,8 +28281,8 @@
   "youtube:vBpsI_sTQPc": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 185.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 209.2,
      "m": {
       "views": 1129,
       "likes": 11,
@@ -28140,7 +28296,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-19",
       "2026-12-21"
@@ -28160,7 +28316,7 @@
    },
    "platform": "youtube",
    "id": "vBpsI_sTQPc",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/vBpsI_sTQPc",
    "published": "2026-12-19T08:50:53+00:00",
    "kind_meta": "youtube-short",
@@ -28178,9 +28334,16 @@
   "facebook:2406636816844318": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 161.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 185.2,
+     "m": {
+      "views": 200,
+      "replays": 14,
+      "follows": 2,
+      "likes": 2,
+      "avg_watch": 8.6,
+      "watch_pct": 10.8
+     }
     },
     "48h": {
      "at": "2026-12-23T02:29:36+00:00",
@@ -28193,14 +28356,26 @@
       "avg_watch": 8.6,
       "watch_pct": 10.8
      }
+    },
+    "7d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 185.2,
+     "m": {
+      "views": 200,
+      "replays": 14,
+      "follows": 2,
+      "likes": 2,
+      "avg_watch": 8.6,
+      "watch_pct": 10.8
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2406636816844318",
    "url": "https://www.facebook.com/reel/2406636816844318/",
    "published": "2026-12-20T08:48:56+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "أبو وشّين!!",
    "seconds": 79.6,
    "fb_status": {
@@ -28264,8 +28439,8 @@
   "instagram:18116088815240977": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 161.3,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 185.2,
      "m": {
       "views": 1369,
       "reach": 1232,
@@ -28292,9 +28467,24 @@
       "avg_watch": 26.4,
       "watch_pct": 33.4
      }
+    },
+    "7d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 185.2,
+     "m": {
+      "views": 1369,
+      "reach": 1232,
+      "likes": 39,
+      "comments": 0,
+      "shares": 2,
+      "saves": 5,
+      "hook": 66.6,
+      "avg_watch": 26.4,
+      "watch_pct": 33.4
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18116088815240977",
    "url": "https://www.instagram.com/reel/DhKgik7uUk2/",
@@ -28314,9 +28504,16 @@
   "facebook:929308236876578": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 155.5,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 179.3,
+     "m": {
+      "views": 203,
+      "replays": 28,
+      "follows": 0,
+      "likes": 5,
+      "avg_watch": 7.2,
+      "watch_pct": 19.6
+     }
     },
     "48h": {
      "at": "2026-12-23T02:29:36+00:00",
@@ -28329,14 +28526,26 @@
       "avg_watch": 7.2,
       "watch_pct": 19.6
      }
+    },
+    "7d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 179.3,
+     "m": {
+      "views": 203,
+      "replays": 28,
+      "follows": 0,
+      "likes": 5,
+      "avg_watch": 7.2,
+      "watch_pct": 19.6
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "929308236876578",
    "url": "https://www.facebook.com/reel/929308236876578/",
    "published": "2026-12-20T14:43:44+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "دماغك مش بتبطل تفكير؟",
    "seconds": 36.8,
    "fb_status": {
@@ -28400,8 +28609,8 @@
   "instagram:17911694577601049": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 155.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 179.3,
      "m": {
       "views": 438,
       "reach": 378,
@@ -28428,9 +28637,24 @@
       "avg_watch": 5.6,
       "watch_pct": 15.6
      }
+    },
+    "7d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 179.3,
+     "m": {
+      "views": 438,
+      "reach": 378,
+      "likes": 12,
+      "comments": 0,
+      "shares": 0,
+      "saves": 3,
+      "hook": 36.8,
+      "avg_watch": 5.6,
+      "watch_pct": 15.6
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17911694577601049",
    "url": "https://www.instagram.com/reel/DhLJMxABOtp/",
@@ -28450,9 +28674,16 @@
   "facebook:1488972806751234": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 153.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 177.3,
+     "m": {
+      "views": 191,
+      "replays": 26,
+      "follows": 0,
+      "likes": 7,
+      "avg_watch": 5.1,
+      "watch_pct": 17.6
+     }
     },
     "48h": {
      "at": "2026-12-23T02:29:36+00:00",
@@ -28465,14 +28696,26 @@
       "avg_watch": 5.2,
       "watch_pct": 18.0
      }
+    },
+    "7d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 177.3,
+     "m": {
+      "views": 191,
+      "replays": 26,
+      "follows": 0,
+      "likes": 7,
+      "avg_watch": 5.1,
+      "watch_pct": 17.6
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1488972806751234",
    "url": "https://www.facebook.com/reel/1488972806751234/",
    "published": "2026-12-20T16:45:51+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 15/38",
    "seconds": 28.9,
    "fb_status": {
@@ -28530,8 +28773,8 @@
   "instagram:18158732713492858": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 153.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 177.3,
      "m": {
       "views": 4,
       "reach": 3,
@@ -28558,9 +28801,24 @@
       "avg_watch": 2.9,
       "watch_pct": 10.0
      }
+    },
+    "7d": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 177.3,
+     "m": {
+      "views": 4,
+      "reach": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "hook": 33.3,
+      "avg_watch": 9.4,
+      "watch_pct": 32.5
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18158732713492858",
    "url": "https://www.instagram.com/reel/DhLXLbGsyBC/",
@@ -28582,8 +28840,8 @@
   "youtube:tbwwMCI8ZvA": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 153.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 177.3,
      "m": {
       "views": 997,
       "likes": 111,
@@ -28593,11 +28851,11 @@
       "shares": 0,
       "follows": 8,
       "engaged": 184,
-      "search_pct": 4.9
+      "search_pct": 5.0
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-20",
       "2026-12-22"
@@ -28617,7 +28875,7 @@
    },
    "platform": "youtube",
    "id": "tbwwMCI8ZvA",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/tbwwMCI8ZvA",
    "published": "2026-12-20T16:47:41+00:00",
    "kind_meta": "youtube-short",
@@ -28637,8 +28895,8 @@
   "youtube:7hr0BHsH3Zg": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 155.5,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 179.3,
      "m": {
       "views": 60,
       "likes": 2,
@@ -28652,7 +28910,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-20",
       "2026-12-22"
@@ -28672,7 +28930,7 @@
    },
    "platform": "youtube",
    "id": "7hr0BHsH3Zg",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/7hr0BHsH3Zg",
    "published": "2026-12-20T14:45:07+00:00",
    "kind_meta": "youtube-short",
@@ -28690,8 +28948,8 @@
   "youtube:BlHYqTJZxtU": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 161.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 185.2,
      "m": {
       "views": 780,
       "likes": 3,
@@ -28705,7 +28963,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-20",
       "2026-12-22"
@@ -28725,7 +28983,7 @@
    },
    "platform": "youtube",
    "id": "BlHYqTJZxtU",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/BlHYqTJZxtU",
    "published": "2026-12-20T08:51:21+00:00",
    "kind_meta": "youtube-short",
@@ -28743,9 +29001,16 @@
   "facebook:1683580743464433": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 137.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 161.2,
+     "m": {
+      "views": 423,
+      "replays": 39,
+      "follows": 0,
+      "likes": 5,
+      "avg_watch": 3.8,
+      "watch_pct": 9.2
+     }
     },
     "48h": {
      "at": "2026-12-24T02:21:31+00:00",
@@ -28760,12 +29025,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1683580743464433",
    "url": "https://www.facebook.com/reel/1683580743464433/",
    "published": "2026-12-21T08:49:40+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة البلد · Surah Al-Balad (90:1-10)",
    "seconds": 41.5,
    "fb_status": {
@@ -28788,51 +29053,51 @@
     "0": 1,
     "1": 1,
     "2": 1,
-    "3": 0.9773,
-    "4": 0.8182,
-    "5": 0.75,
-    "6": 0.7273,
-    "7": 0.6591,
-    "8": 0.6136,
-    "9": 0.6136,
-    "10": 0.5909,
-    "11": 0.5909,
-    "12": 0.5682,
-    "13": 0.5455,
-    "14": 0.5455,
-    "15": 0.5227,
-    "16": 0.5227,
-    "17": 0.5,
-    "18": 0.5,
-    "19": 0.5,
-    "20": 0.5,
-    "21": 0.5,
-    "22": 0.5,
-    "23": 0.5,
-    "24": 0.5,
-    "25": 0.4773,
-    "26": 0.4545,
-    "27": 0.4545,
-    "28": 0.4545,
-    "29": 0.4545,
-    "30": 0.4318,
-    "31": 0.4318,
-    "32": 0.4318,
-    "33": 0.4318,
-    "34": 0.4318,
-    "35": 0.4318,
-    "36": 0.4318,
-    "37": 0.4318,
-    "38": 0.4318,
-    "39": 0.3864,
-    "40": 0.2955
+    "3": 0.9778,
+    "4": 0.8222,
+    "5": 0.7556,
+    "6": 0.7333,
+    "7": 0.6667,
+    "8": 0.6222,
+    "9": 0.6222,
+    "10": 0.5778,
+    "11": 0.5778,
+    "12": 0.5556,
+    "13": 0.5333,
+    "14": 0.5333,
+    "15": 0.5111,
+    "16": 0.5111,
+    "17": 0.4889,
+    "18": 0.4889,
+    "19": 0.4889,
+    "20": 0.4889,
+    "21": 0.4889,
+    "22": 0.4889,
+    "23": 0.4889,
+    "24": 0.4889,
+    "25": 0.4667,
+    "26": 0.4444,
+    "27": 0.4444,
+    "28": 0.4444,
+    "29": 0.4444,
+    "30": 0.4222,
+    "31": 0.4222,
+    "32": 0.4222,
+    "33": 0.4222,
+    "34": 0.4222,
+    "35": 0.4222,
+    "36": 0.4222,
+    "37": 0.4222,
+    "38": 0.4222,
+    "39": 0.3778,
+    "40": 0.2889
    }
   },
   "instagram:18364161505171065": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 137.3,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 161.2,
      "m": {
       "views": 151,
       "reach": 141,
@@ -28861,7 +29126,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18364161505171065",
    "url": "https://www.instagram.com/reel/DhNFasNh_HN/",
@@ -28883,9 +29148,16 @@
   "facebook:1134232752999888": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 131.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 155.3,
+     "m": {
+      "views": 209,
+      "replays": 13,
+      "follows": 0,
+      "likes": 2,
+      "avg_watch": 8.9,
+      "watch_pct": 2.3
+     }
     },
     "48h": {
      "at": "2026-12-24T02:21:31+00:00",
@@ -28900,12 +29172,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1134232752999888",
    "url": "https://www.facebook.com/reel/1134232752999888/",
    "published": "2026-12-21T14:45:00+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "ذنوب بنحسبها صغيرة",
    "seconds": 393.4,
    "fb_status": {
@@ -28969,8 +29241,8 @@
   "instagram:18083459507425371": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 131.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 155.2,
      "m": {
       "views": 4,
       "reach": 3,
@@ -28999,7 +29271,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18083459507425371",
    "url": "https://www.instagram.com/reel/DhNuoIrgdXW/",
@@ -29019,9 +29291,16 @@
   "facebook:1034456783055076": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 128.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 152.3,
+     "m": {
+      "views": 227,
+      "replays": 32,
+      "follows": 0,
+      "likes": 7,
+      "avg_watch": 8.0,
+      "watch_pct": 23.9
+     }
     },
     "48h": {
      "at": "2026-12-24T02:21:31+00:00",
@@ -29036,12 +29315,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1034456783055076",
    "url": "https://www.facebook.com/reel/1034456783055076/",
    "published": "2026-12-21T17:45:59+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 16/38",
    "seconds": 33.5,
    "fb_status": {
@@ -29103,8 +29382,8 @@
   "instagram:18142070863649256": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 128.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 152.3,
      "m": {
       "views": 124,
       "reach": 109,
@@ -29133,7 +29412,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18142070863649256",
    "url": "https://www.instagram.com/reel/DhOC2jsww3B/",
@@ -29155,8 +29434,8 @@
   "youtube:RwoRLviJ1kk": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 128.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 152.2,
      "m": {
       "views": 1069,
       "likes": 116,
@@ -29164,13 +29443,13 @@
       "avg_watch": 24.0,
       "watch_pct": 75.1,
       "shares": 0,
-      "follows": 8,
+      "follows": 9,
       "engaged": 184,
       "search_pct": 6.6
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-21",
       "2026-12-23"
@@ -29190,7 +29469,7 @@
    },
    "platform": "youtube",
    "id": "RwoRLviJ1kk",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/RwoRLviJ1kk",
    "published": "2026-12-21T17:52:01+00:00",
    "kind_meta": "youtube-short",
@@ -29210,8 +29489,8 @@
   "youtube:G7UpXgD5s0U": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 131.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 155.3,
      "m": {
       "views": 48,
       "likes": 1,
@@ -29225,7 +29504,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-21",
       "2026-12-23"
@@ -29245,7 +29524,7 @@
    },
    "platform": "youtube",
    "id": "G7UpXgD5s0U",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/watch?v=G7UpXgD5s0U",
    "published": "2026-12-21T14:47:40+00:00",
    "kind_meta": "youtube-video",
@@ -29263,8 +29542,8 @@
   "youtube:yQxK2BRRfAA": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 137.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 161.2,
      "m": {
       "views": 1161,
       "likes": 116,
@@ -29278,7 +29557,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-21",
       "2026-12-23"
@@ -29298,7 +29577,7 @@
    },
    "platform": "youtube",
    "id": "yQxK2BRRfAA",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/yQxK2BRRfAA",
    "published": "2026-12-21T08:54:03+00:00",
    "kind_meta": "youtube-short",
@@ -29318,9 +29597,16 @@
   "facebook:2367958314004543": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 113.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 137.2,
+     "m": {
+      "views": 283,
+      "replays": 31,
+      "follows": 1,
+      "likes": 7,
+      "avg_watch": 7.2,
+      "watch_pct": 13.8
+     }
     },
     "48h": {
      "at": "2026-12-25T02:19:51+00:00",
@@ -29335,12 +29621,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2367958314004543",
    "url": "https://www.facebook.com/reel/2367958314004543/",
    "published": "2026-12-22T08:48:56+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة البلد · Surah Al-Balad (90:11-20)",
    "seconds": 52.2,
    "fb_status": {
@@ -29406,8 +29692,8 @@
   "instagram:18158074603549590": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 113.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 137.2,
      "m": {
       "views": 151,
       "reach": 114,
@@ -29436,7 +29722,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18158074603549590",
    "url": "https://www.instagram.com/reel/DhPqIeuTuMc/",
@@ -29458,9 +29744,16 @@
   "facebook:1823998459734111": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 107.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 131.3,
+     "m": {
+      "views": 238,
+      "replays": 12,
+      "follows": 1,
+      "likes": 3,
+      "avg_watch": 5.2,
+      "watch_pct": 4.1
+     }
     },
     "48h": {
      "at": "2026-12-25T02:19:51+00:00",
@@ -29475,12 +29768,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1823998459734111",
    "url": "https://www.facebook.com/reel/1823998459734111/",
    "published": "2026-12-22T14:46:14+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "«هو فعلاً كده!»… وحسناتك ممكن تروح له",
    "seconds": 126.1,
    "fb_status": {
@@ -29544,8 +29837,8 @@
   "instagram:18449425627198433": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 107.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 131.3,
      "m": {
       "views": 708,
       "reach": 636,
@@ -29574,7 +29867,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18449425627198433",
    "url": "https://www.instagram.com/reel/DhQS-r4Bu6W/",
@@ -29594,9 +29887,17 @@
   "facebook:1179074557907527": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 104.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 128.3,
+     "m": {
+      "views": 269,
+      "replays": 39,
+      "follows": 3,
+      "likes": 21,
+      "shares": 2,
+      "avg_watch": 4.7,
+      "watch_pct": 26.4
+     }
     },
     "48h": {
      "at": "2026-12-25T02:19:51+00:00",
@@ -29612,12 +29913,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1179074557907527",
    "url": "https://www.facebook.com/reel/1179074557907527/",
    "published": "2026-12-22T17:45:46+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 17/38",
    "seconds": 17.8,
    "fb_status": {
@@ -29663,8 +29964,8 @@
   "instagram:18123191630083445": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 104.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 128.3,
      "m": {
       "views": 140,
       "reach": 114,
@@ -29693,7 +29994,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18123191630083445",
    "url": "https://www.instagram.com/reel/DhQnnTvhhG0/",
@@ -29715,8 +30016,8 @@
   "youtube:mJIKf-tiZbU": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 104.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 128.3,
      "m": {
       "views": 999,
       "likes": 98,
@@ -29730,7 +30031,7 @@
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-22",
       "2026-12-24"
@@ -29750,7 +30051,7 @@
    },
    "platform": "youtube",
    "id": "mJIKf-tiZbU",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/mJIKf-tiZbU",
    "published": "2026-12-22T17:47:22+00:00",
    "kind_meta": "youtube-short",
@@ -29770,42 +30071,42 @@
   "youtube:DkGBfYMSasg": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 107.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 131.3,
      "m": {
       "views": 688,
       "likes": 31,
       "comments": 0,
       "avg_watch": 39.0,
-      "watch_pct": 31.4,
+      "watch_pct": 31.3,
       "shares": 5,
       "follows": 5,
-      "engaged": 407,
+      "engaged": 408,
       "search_pct": 1.3
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-22",
       "2026-12-24"
      ],
      "m": {
-      "views": 683,
+      "views": 682,
       "likes": 30,
       "comments": 0,
       "shares": 5,
       "follows": 5,
-      "engaged": 407,
+      "engaged": 406,
       "avg_watch": 39.2,
-      "watch_pct": 31.4
+      "watch_pct": 31.5
      },
      "age_h": 65.2
     }
    },
    "platform": "youtube",
    "id": "DkGBfYMSasg",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/DkGBfYMSasg",
    "published": "2026-12-22T14:47:55+00:00",
    "kind_meta": "youtube-short",
@@ -29823,22 +30124,22 @@
   "youtube:Rc_jm9u4vrg": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 113.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 137.2,
      "m": {
       "views": 918,
       "likes": 49,
       "comments": 0,
       "avg_watch": 36.0,
-      "watch_pct": 74.4,
+      "watch_pct": 74.9,
       "shares": 0,
       "follows": 4,
-      "engaged": 202,
-      "search_pct": 9.3
+      "engaged": 203,
+      "search_pct": 9.4
      }
     },
     "48h": {
-     "at": "2026-12-27T02:12:50+00:00",
+     "at": "2026-12-28T02:03:37+00:00",
      "days": [
       "2026-12-22",
       "2026-12-24"
@@ -29851,14 +30152,14 @@
       "follows": 4,
       "engaged": 202,
       "avg_watch": 36.3,
-      "watch_pct": 74.7
+      "watch_pct": 75.2
      },
      "age_h": 71.1
     }
    },
    "platform": "youtube",
    "id": "Rc_jm9u4vrg",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/Rc_jm9u4vrg",
    "published": "2026-12-22T08:53:31+00:00",
    "kind_meta": "youtube-short",
@@ -29878,9 +30179,16 @@
   "facebook:1391670292971826": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 89.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 113.2,
+     "m": {
+      "views": 268,
+      "replays": 20,
+      "follows": 0,
+      "likes": 5,
+      "avg_watch": 6.7,
+      "watch_pct": 9.6
+     }
     },
     "48h": {
      "at": "2026-12-26T02:16:31+00:00",
@@ -29895,12 +30203,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1391670292971826",
    "url": "https://www.facebook.com/reel/1391670292971826/",
    "published": "2026-12-23T08:49:59+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الفجر · Surah Al-Fajr (89:1-14)",
    "seconds": 69.6,
    "fb_status": {
@@ -29922,52 +30230,52 @@
    "retention": {
     "0": 1,
     "1": 1,
-    "2": 0.913,
-    "3": 0.6957,
-    "4": 0.6087,
-    "5": 0.5652,
-    "6": 0.5652,
-    "7": 0.5,
-    "8": 0.5,
-    "9": 0.4783,
-    "10": 0.4783,
-    "11": 0.4565,
-    "12": 0.4348,
-    "13": 0.4348,
-    "14": 0.413,
-    "15": 0.3913,
-    "16": 0.3261,
-    "17": 0.3043,
-    "18": 0.3043,
-    "19": 0.3043,
-    "20": 0.2826,
-    "21": 0.2609,
-    "22": 0.2609,
-    "23": 0.2609,
-    "24": 0.2609,
-    "25": 0.2609,
-    "26": 0.2609,
-    "27": 0.2391,
-    "28": 0.2391,
-    "29": 0.2391,
-    "30": 0.2391,
-    "31": 0.2391,
-    "32": 0.2391,
-    "33": 0.2391,
-    "34": 0.2391,
-    "35": 0.2391,
-    "36": 0.2391,
-    "37": 0.2391,
-    "38": 0.2174,
-    "39": 0.2174,
-    "40": 0.1739
+    "2": 0.9149,
+    "3": 0.6809,
+    "4": 0.5957,
+    "5": 0.5532,
+    "6": 0.5532,
+    "7": 0.4894,
+    "8": 0.4894,
+    "9": 0.4681,
+    "10": 0.4681,
+    "11": 0.4468,
+    "12": 0.4255,
+    "13": 0.4255,
+    "14": 0.4043,
+    "15": 0.383,
+    "16": 0.3191,
+    "17": 0.2979,
+    "18": 0.2979,
+    "19": 0.2979,
+    "20": 0.2766,
+    "21": 0.2553,
+    "22": 0.2553,
+    "23": 0.2553,
+    "24": 0.2553,
+    "25": 0.2553,
+    "26": 0.2553,
+    "27": 0.234,
+    "28": 0.234,
+    "29": 0.234,
+    "30": 0.234,
+    "31": 0.234,
+    "32": 0.234,
+    "33": 0.234,
+    "34": 0.234,
+    "35": 0.234,
+    "36": 0.234,
+    "37": 0.234,
+    "38": 0.2128,
+    "39": 0.2128,
+    "40": 0.1702
    }
   },
   "instagram:17919978129472621": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 89.3,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 113.2,
      "m": {
       "views": 155,
       "reach": 127,
@@ -29996,7 +30304,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17919978129472621",
    "url": "https://www.instagram.com/reel/DhSPC93qx4f/",
@@ -30018,9 +30326,15 @@
   "facebook:1714513576723403": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 83.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 107.3,
+     "m": {
+      "views": 170,
+      "replays": 5,
+      "follows": 0,
+      "avg_watch": 4.0,
+      "watch_pct": 4.8
+     }
     },
     "48h": {
      "at": "2026-12-26T02:16:31+00:00",
@@ -30034,12 +30348,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1714513576723403",
    "url": "https://www.facebook.com/reel/1714513576723403/",
    "published": "2026-12-23T14:44:36+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "«شوف فلان قال عليك إيه»… القرآن سمّاها",
    "seconds": 82.5,
    "fb_status": {
@@ -30103,16 +30417,16 @@
   "instagram:18080675483479732": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 83.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 107.3,
      "m": {
-      "views": 366,
-      "reach": 323,
+      "views": 367,
+      "reach": 324,
       "likes": 14,
       "comments": 0,
       "shares": 4,
       "saves": 5,
-      "hook": 36.7,
+      "hook": 36.9,
       "avg_watch": 8.8,
       "watch_pct": 10.7
      }
@@ -30133,7 +30447,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18080675483479732",
    "url": "https://www.instagram.com/reel/DhS3oLuOjCx/",
@@ -30153,9 +30467,16 @@
   "facebook:2473501393058229": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 80.5,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 104.3,
+     "m": {
+      "views": 208,
+      "replays": 41,
+      "follows": 2,
+      "likes": 8,
+      "avg_watch": 4.6,
+      "watch_pct": 31.3
+     }
     },
     "48h": {
      "at": "2026-12-26T02:16:31+00:00",
@@ -30170,12 +30491,12 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2473501393058229",
    "url": "https://www.facebook.com/reel/2473501393058229/",
    "published": "2026-12-23T17:43:44+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 18/38",
    "seconds": 14.7,
    "fb_status": {
@@ -30217,8 +30538,8 @@
   "instagram:18142233031733373": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 80.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 104.3,
      "m": {
       "views": 172,
       "reach": 135,
@@ -30247,7 +30568,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18142233031733373",
    "url": "https://www.instagram.com/reel/DhTMMEwhq7A/",
@@ -30269,24 +30590,42 @@
   "youtube:GI3rUzsR_eQ": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 80.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 104.2,
      "m": {
-      "views": 1021,
+      "views": 1024,
       "likes": 97,
       "comments": 4,
       "avg_watch": 31.0,
-      "watch_pct": 174.7,
+      "watch_pct": 173.2,
       "shares": 0,
       "follows": 6,
-      "engaged": 270,
-      "search_pct": 5.3
+      "engaged": 274,
+      "search_pct": 5.5
      }
+    },
+    "48h": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "days": [
+      "2026-12-23",
+      "2026-12-25"
+     ],
+     "m": {
+      "views": 1005,
+      "likes": 94,
+      "comments": 2,
+      "shares": 0,
+      "follows": 6,
+      "engaged": 274,
+      "avg_watch": 31.1,
+      "watch_pct": 177.3
+     },
+     "age_h": 62.2
     }
    },
    "platform": "youtube",
    "id": "GI3rUzsR_eQ",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/GI3rUzsR_eQ",
    "published": "2026-12-23T17:48:40+00:00",
    "kind_meta": "youtube-short",
@@ -30306,24 +30645,42 @@
   "youtube:BcI0SRJM3BI": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 83.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 107.3,
      "m": {
-      "views": 999,
+      "views": 1002,
       "likes": 33,
       "comments": 0,
       "avg_watch": 28.0,
-      "watch_pct": 33.7,
+      "watch_pct": 33.9,
       "shares": 5,
       "follows": 0,
-      "engaged": 377,
-      "search_pct": 1.5
+      "engaged": 391,
+      "search_pct": 1.7
      }
+    },
+    "48h": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "days": [
+      "2026-12-23",
+      "2026-12-25"
+     ],
+     "m": {
+      "views": 988,
+      "likes": 31,
+      "comments": 0,
+      "shares": 5,
+      "follows": 0,
+      "engaged": 391,
+      "avg_watch": 27.5,
+      "watch_pct": 34.1
+     },
+     "age_h": 65.2
     }
    },
    "platform": "youtube",
    "id": "BcI0SRJM3BI",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/BcI0SRJM3BI",
    "published": "2026-12-23T14:46:11+00:00",
    "kind_meta": "youtube-short",
@@ -30341,24 +30698,42 @@
   "youtube:AMh-T1iQoEs": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 89.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 113.1,
      "m": {
-      "views": 1010,
+      "views": 1011,
       "likes": 52,
       "comments": 0,
-      "avg_watch": 47.0,
-      "watch_pct": 98.5,
+      "avg_watch": 46.0,
+      "watch_pct": 96.6,
       "shares": 1,
       "follows": 8,
-      "engaged": 221,
-      "search_pct": 19.4
+      "engaged": 226,
+      "search_pct": 20.0
      }
+    },
+    "48h": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "days": [
+      "2026-12-23",
+      "2026-12-25"
+     ],
+     "m": {
+      "views": 1006,
+      "likes": 51,
+      "comments": 2,
+      "shares": 1,
+      "follows": 8,
+      "engaged": 226,
+      "avg_watch": 46.6,
+      "watch_pct": 98.2
+     },
+     "age_h": 71.1
     }
    },
    "platform": "youtube",
    "id": "AMh-T1iQoEs",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/AMh-T1iQoEs",
    "published": "2026-12-23T08:55:03+00:00",
    "kind_meta": "youtube-short",
@@ -30378,9 +30753,16 @@
   "facebook:2133136300723323": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 65.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 89.2,
+     "m": {
+      "views": 223,
+      "replays": 17,
+      "follows": 0,
+      "likes": 10,
+      "avg_watch": 4.2,
+      "watch_pct": 7.9
+     }
     },
     "48h": {
      "at": "2026-12-27T02:11:04+00:00",
@@ -30388,12 +30770,12 @@
      "m": {}
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2133136300723323",
    "url": "https://www.facebook.com/reel/2133136300723323/",
    "published": "2026-12-24T08:48:17+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الفجر · Surah Al-Fajr (89:15-20)",
    "seconds": 52.9,
    "fb_status": {
@@ -30416,51 +30798,51 @@
     "0": 1,
     "1": 1,
     "2": 1,
-    "3": 0.7838,
-    "4": 0.5946,
-    "5": 0.5135,
-    "6": 0.4595,
-    "7": 0.4054,
-    "8": 0.3514,
-    "9": 0.3514,
-    "10": 0.2973,
-    "11": 0.2703,
-    "12": 0.2703,
-    "13": 0.2703,
-    "14": 0.2432,
-    "15": 0.2432,
-    "16": 0.1892,
-    "17": 0.1892,
-    "18": 0.1892,
-    "19": 0.1892,
-    "20": 0.1892,
-    "21": 0.1892,
-    "22": 0.1892,
-    "23": 0.1892,
-    "24": 0.1892,
-    "25": 0.1892,
-    "26": 0.1892,
-    "27": 0.1892,
-    "28": 0.1892,
-    "29": 0.1892,
-    "30": 0.1892,
-    "31": 0.1892,
-    "32": 0.1892,
-    "33": 0.1892,
-    "34": 0.1892,
-    "35": 0.1892,
-    "36": 0.1892,
-    "37": 0.1892,
-    "38": 0.1892,
-    "39": 0.1892,
-    "40": 0.1622
+    "3": 0.7895,
+    "4": 0.6053,
+    "5": 0.5263,
+    "6": 0.4737,
+    "7": 0.4211,
+    "8": 0.3684,
+    "9": 0.3684,
+    "10": 0.3158,
+    "11": 0.2895,
+    "12": 0.2895,
+    "13": 0.2895,
+    "14": 0.2632,
+    "15": 0.2632,
+    "16": 0.2105,
+    "17": 0.2105,
+    "18": 0.2105,
+    "19": 0.2105,
+    "20": 0.2105,
+    "21": 0.2105,
+    "22": 0.2105,
+    "23": 0.2105,
+    "24": 0.2105,
+    "25": 0.2105,
+    "26": 0.2105,
+    "27": 0.2105,
+    "28": 0.2105,
+    "29": 0.2105,
+    "30": 0.2105,
+    "31": 0.2105,
+    "32": 0.2105,
+    "33": 0.2105,
+    "34": 0.2105,
+    "35": 0.2105,
+    "36": 0.2105,
+    "37": 0.2105,
+    "38": 0.2105,
+    "39": 0.2105,
+    "40": 0.1579
    }
   },
   "instagram:18027643163723756": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 65.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 89.2,
      "m": {
       "views": 178,
       "reach": 138,
@@ -30489,7 +30871,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18027643163723756",
    "url": "https://www.instagram.com/reel/DhUzplPIKEC/",
@@ -30511,9 +30893,16 @@
   "facebook:1684661846468042": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 59.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 83.3,
+     "m": {
+      "views": 238,
+      "replays": 7,
+      "follows": 0,
+      "likes": 1,
+      "avg_watch": 5.1,
+      "watch_pct": 4.8
+     }
     },
     "48h": {
      "at": "2026-12-27T02:11:04+00:00",
@@ -30521,12 +30910,12 @@
      "m": {}
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1684661846468042",
    "url": "https://www.facebook.com/reel/1684661846468042/",
    "published": "2026-12-24T14:45:50+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "عملتها عشان يتقال… واتقال",
    "seconds": 105.8,
    "fb_status": {
@@ -30590,12 +30979,12 @@
   "instagram:18122087351134821": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 59.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 83.3,
      "m": {
       "views": 126,
       "reach": 115,
-      "likes": 4,
+      "likes": 3,
       "comments": 0,
       "shares": 0,
       "saves": 0,
@@ -30620,7 +31009,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18122087351134821",
    "url": "https://www.instagram.com/reel/DhVcgskIxKi/",
@@ -30640,9 +31029,17 @@
   "facebook:1558715996313386": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 56.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 80.3,
+     "m": {
+      "views": 220,
+      "replays": 28,
+      "follows": 1,
+      "likes": 11,
+      "shares": 1,
+      "avg_watch": 7.7,
+      "watch_pct": 28.2
+     }
     },
     "48h": {
      "at": "2026-12-27T02:11:04+00:00",
@@ -30650,12 +31047,12 @@
      "m": {}
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1558715996313386",
    "url": "https://www.facebook.com/reel/1558715996313386/",
    "published": "2026-12-24T17:45:08+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 19/38",
    "seconds": 27.3,
    "fb_status": {
@@ -30709,8 +31106,8 @@
   "instagram:17874624081659694": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 56.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 80.3,
      "m": {
       "views": 127,
       "reach": 116,
@@ -30739,7 +31136,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17874624081659694",
    "url": "https://www.instagram.com/reel/DhVxJABz-by/",
@@ -30761,24 +31158,24 @@
   "youtube:oi2QQthZoiY": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 56.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 80.2,
      "m": {
-      "views": 1012,
+      "views": 1014,
       "likes": 138,
       "comments": 0,
-      "avg_watch": 22.0,
-      "watch_pct": 67.8,
+      "avg_watch": 21.0,
+      "watch_pct": 65.9,
       "shares": 1,
-      "follows": 6,
-      "engaged": 145,
-      "search_pct": 4.2
+      "follows": 7,
+      "engaged": 170,
+      "search_pct": 4.3
      }
     }
    },
    "platform": "youtube",
    "id": "oi2QQthZoiY",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/oi2QQthZoiY",
    "published": "2026-12-24T17:50:20+00:00",
    "kind_meta": "youtube-short",
@@ -30798,24 +31195,24 @@
   "youtube:1PlF3CJIDAs": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 59.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 83.3,
      "m": {
-      "views": 469,
-      "likes": 15,
-      "comments": 1,
-      "avg_watch": 24.0,
-      "watch_pct": 22.7,
+      "views": 475,
+      "likes": 17,
+      "comments": 2,
+      "avg_watch": 26.0,
+      "watch_pct": 25.3,
       "shares": 0,
-      "follows": 0,
-      "engaged": 171,
+      "follows": 1,
+      "engaged": 215,
       "search_pct": 2.4
      }
     }
    },
    "platform": "youtube",
    "id": "1PlF3CJIDAs",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/1PlF3CJIDAs",
    "published": "2026-12-24T14:47:28+00:00",
    "kind_meta": "youtube-short",
@@ -30833,24 +31230,24 @@
   "youtube:yDIiB6iXd1s": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 65.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 89.2,
      "m": {
-      "views": 1042,
-      "likes": 48,
+      "views": 1045,
+      "likes": 49,
       "comments": 0,
-      "avg_watch": 42.0,
-      "watch_pct": 79.8,
+      "avg_watch": 43.0,
+      "watch_pct": 82.2,
       "shares": 2,
       "follows": 6,
-      "engaged": 337,
-      "search_pct": 10.7
+      "engaged": 361,
+      "search_pct": 12.1
      }
     }
    },
    "platform": "youtube",
    "id": "yDIiB6iXd1s",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/yDIiB6iXd1s",
    "published": "2026-12-24T08:49:46+00:00",
    "kind_meta": "youtube-short",
@@ -30870,17 +31267,36 @@
   "facebook:1725749255826280": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 41.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 65.3,
+     "m": {
+      "views": 345,
+      "replays": 43,
+      "follows": 0,
+      "likes": 12,
+      "avg_watch": 8.3,
+      "watch_pct": 16.0
+     }
+    },
+    "48h": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 65.3,
+     "m": {
+      "views": 345,
+      "replays": 43,
+      "follows": 0,
+      "likes": 12,
+      "avg_watch": 8.3,
+      "watch_pct": 16.0
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1725749255826280",
    "url": "https://www.facebook.com/reel/1725749255826280/",
    "published": "2026-12-25T08:47:53+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 7/36",
    "seconds": 51.9,
    "fb_status": {
@@ -30903,51 +31319,66 @@
     "0": 1,
     "1": 1,
     "2": 1,
-    "3": 0.86,
-    "4": 0.78,
-    "5": 0.73,
-    "6": 0.65,
-    "7": 0.58,
-    "8": 0.54,
-    "9": 0.51,
-    "10": 0.48,
-    "11": 0.45,
-    "12": 0.43,
-    "13": 0.41,
-    "14": 0.41,
-    "15": 0.4,
-    "16": 0.4,
-    "17": 0.4,
-    "18": 0.39,
-    "19": 0.31,
-    "20": 0.25,
-    "21": 0.24,
-    "22": 0.23,
-    "23": 0.22,
-    "24": 0.21,
-    "25": 0.21,
-    "26": 0.21,
-    "27": 0.21,
-    "28": 0.21,
-    "29": 0.21,
-    "30": 0.21,
-    "31": 0.21,
-    "32": 0.21,
-    "33": 0.21,
-    "34": 0.21,
-    "35": 0.21,
-    "36": 0.21,
-    "37": 0.21,
-    "38": 0.21,
-    "39": 0.19,
-    "40": 0.12
+    "3": 0.8627,
+    "4": 0.7745,
+    "5": 0.7157,
+    "6": 0.6373,
+    "7": 0.5686,
+    "8": 0.5294,
+    "9": 0.5,
+    "10": 0.4706,
+    "11": 0.4412,
+    "12": 0.4216,
+    "13": 0.402,
+    "14": 0.402,
+    "15": 0.3922,
+    "16": 0.3922,
+    "17": 0.3922,
+    "18": 0.3824,
+    "19": 0.3039,
+    "20": 0.2451,
+    "21": 0.2353,
+    "22": 0.2255,
+    "23": 0.2157,
+    "24": 0.2059,
+    "25": 0.2059,
+    "26": 0.2059,
+    "27": 0.2059,
+    "28": 0.2059,
+    "29": 0.2059,
+    "30": 0.2059,
+    "31": 0.2059,
+    "32": 0.2059,
+    "33": 0.2059,
+    "34": 0.2059,
+    "35": 0.2059,
+    "36": 0.2059,
+    "37": 0.2059,
+    "38": 0.2059,
+    "39": 0.1863,
+    "40": 0.1176
    }
   },
   "instagram:18105307997653851": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 41.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 65.2,
+     "m": {
+      "views": 146,
+      "reach": 130,
+      "likes": 38,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "hook": 34.6,
+      "avg_watch": 10.9,
+      "watch_pct": 21.0
+     }
+    },
+    "48h": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 65.2,
      "m": {
       "views": 146,
       "reach": 130,
@@ -30961,7 +31392,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18105307997653851",
    "url": "https://www.instagram.com/reel/DhXYdJ2CG-m/",
@@ -30983,17 +31414,36 @@
   "facebook:2424490698316107": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 35.2,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 59.1,
+     "m": {
+      "views": 238,
+      "replays": 7,
+      "follows": 0,
+      "likes": 3,
+      "avg_watch": 4.1,
+      "watch_pct": 4.1
+     }
+    },
+    "48h": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 59.1,
+     "m": {
+      "views": 238,
+      "replays": 7,
+      "follows": 0,
+      "likes": 3,
+      "avg_watch": 4.1,
+      "watch_pct": 4.1
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "2424490698316107",
    "url": "https://www.facebook.com/reel/2424490698316107/",
    "published": "2026-12-25T14:57:12+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "مرة قال «أنا»… ومرة قال «ربنا»",
    "seconds": 100.1,
    "fb_status": {
@@ -31057,22 +31507,37 @@
   "instagram:18115494791289523": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 35.2,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 59.1,
      "m": {
-      "views": 123,
-      "reach": 110,
+      "views": 124,
+      "reach": 111,
       "likes": 8,
       "comments": 0,
       "shares": 0,
       "saves": 1,
-      "hook": 30.7,
-      "avg_watch": 11.9,
-      "watch_pct": 11.9
+      "hook": 31.3,
+      "avg_watch": 11.8,
+      "watch_pct": 11.8
+     }
+    },
+    "48h": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 59.1,
+     "m": {
+      "views": 124,
+      "reach": 111,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "hook": 31.3,
+      "avg_watch": 11.8,
+      "watch_pct": 11.8
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18115494791289523",
    "url": "https://www.instagram.com/reel/DhYCqQJPuMB/",
@@ -31092,17 +31557,36 @@
   "facebook:1470568821895864": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 32.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 56.3,
+     "m": {
+      "views": 195,
+      "replays": 31,
+      "follows": 0,
+      "likes": 4,
+      "avg_watch": 5.3,
+      "watch_pct": 29.6
+     }
+    },
+    "48h": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 56.3,
+     "m": {
+      "views": 195,
+      "replays": 31,
+      "follows": 0,
+      "likes": 4,
+      "avg_watch": 5.3,
+      "watch_pct": 29.6
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1470568821895864",
    "url": "https://www.facebook.com/reel/1470568821895864/",
    "published": "2026-12-25T17:44:35+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 20/38",
    "seconds": 17.9,
    "fb_status": {
@@ -31126,30 +31610,45 @@
     "1": 1,
     "2": 1,
     "3": 1,
-    "4": 0.9091,
-    "5": 0.8909,
-    "6": 0.7818,
-    "7": 0.7455,
-    "8": 0.7455,
-    "9": 0.7091,
-    "10": 0.6545,
-    "11": 0.6,
-    "12": 0.5091,
-    "13": 0.4545,
-    "14": 0.4364,
-    "15": 0.4182,
-    "16": 0.4182,
-    "17": 0.4182,
-    "18": 0.3818,
-    "19": 0.3455,
-    "20": 0.2545
+    "4": 0.9107,
+    "5": 0.8929,
+    "6": 0.7857,
+    "7": 0.75,
+    "8": 0.75,
+    "9": 0.7143,
+    "10": 0.6607,
+    "11": 0.6071,
+    "12": 0.5179,
+    "13": 0.4643,
+    "14": 0.4464,
+    "15": 0.4107,
+    "16": 0.4107,
+    "17": 0.4107,
+    "18": 0.375,
+    "19": 0.3393,
+    "20": 0.25
    }
   },
   "instagram:17996454225062318": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 32.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 56.3,
+     "m": {
+      "views": 6,
+      "reach": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "hook": 0.0,
+      "avg_watch": 4.5,
+      "watch_pct": 25.1
+     }
+    },
+    "48h": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 56.3,
      "m": {
       "views": 6,
       "reach": 5,
@@ -31163,7 +31662,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "17996454225062318",
    "url": "https://www.instagram.com/reel/DhYV3z_IrB0/",
@@ -31185,18 +31684,24 @@
   "youtube:Wt1xj2QTrtE": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 32.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 56.3,
      "m": {
-      "views": 974,
-      "likes": 104,
-      "comments": 0
+      "views": 999,
+      "likes": 103,
+      "comments": 0,
+      "avg_watch": 12.0,
+      "watch_pct": 68.0,
+      "shares": 0,
+      "follows": 3,
+      "engaged": 112,
+      "search_pct": 3.7
      }
     }
    },
    "platform": "youtube",
    "id": "Wt1xj2QTrtE",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/Wt1xj2QTrtE",
    "published": "2026-12-25T17:46:21+00:00",
    "kind_meta": "youtube-short",
@@ -31216,18 +31721,24 @@
   "youtube:n8QVgIQ41oY": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 35.2,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 59.1,
      "m": {
-      "views": 220,
+      "views": 237,
       "likes": 7,
-      "comments": 0
+      "comments": 0,
+      "avg_watch": 54.0,
+      "watch_pct": 53.9,
+      "shares": 0,
+      "follows": 2,
+      "engaged": 74,
+      "search_pct": 5.1
      }
     }
    },
    "platform": "youtube",
    "id": "n8QVgIQ41oY",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/n8QVgIQ41oY",
    "published": "2026-12-25T14:58:42+00:00",
    "kind_meta": "youtube-short",
@@ -31245,18 +31756,24 @@
   "youtube:0hVjRvgxCbs": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 41.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 65.2,
      "m": {
-      "views": 904,
+      "views": 973,
       "likes": 59,
-      "comments": 2
+      "comments": 2,
+      "avg_watch": 41.0,
+      "watch_pct": 73.7,
+      "shares": 1,
+      "follows": 3,
+      "engaged": 311,
+      "search_pct": 4.0
      }
     }
    },
    "platform": "youtube",
    "id": "0hVjRvgxCbs",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/0hVjRvgxCbs",
    "published": "2026-12-25T08:52:37+00:00",
    "kind_meta": "youtube-short",
@@ -31276,17 +31793,25 @@
   "facebook:1486530300215563": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 17.3,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 41.2,
+     "m": {
+      "views": 235,
+      "replays": 11,
+      "follows": 0,
+      "likes": 7,
+      "shares": 1,
+      "avg_watch": 3.5,
+      "watch_pct": 5.2
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1486530300215563",
    "url": "https://www.facebook.com/reel/1486530300215563/",
    "published": "2026-12-26T08:50:59+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "سورة الفجر · Surah Al-Fajr (89:21-30)",
    "seconds": 67.6,
    "fb_status": {
@@ -31304,13 +31829,56 @@
     "item": "juz-amma/89:21-30",
     "passage": "89:21-30",
     "reciter": "budair"
+   },
+   "retention": {
+    "0": 1,
+    "1": 1,
+    "2": 0.9167,
+    "3": 0.6667,
+    "4": 0.4444,
+    "5": 0.4167,
+    "6": 0.3611,
+    "7": 0.3056,
+    "8": 0.25,
+    "9": 0.2222,
+    "10": 0.2222,
+    "11": 0.2222,
+    "12": 0.2222,
+    "13": 0.2222,
+    "14": 0.2222,
+    "15": 0.2222,
+    "16": 0.1667,
+    "17": 0.1667,
+    "18": 0.1667,
+    "19": 0.1667,
+    "20": 0.1389,
+    "21": 0.1389,
+    "22": 0.1389,
+    "23": 0.1389,
+    "24": 0.1389,
+    "25": 0.1389,
+    "26": 0.1111,
+    "27": 0.1111,
+    "28": 0.1111,
+    "29": 0.1111,
+    "30": 0.1111,
+    "31": 0.1111,
+    "32": 0.1111,
+    "33": 0.1111,
+    "34": 0.1111,
+    "35": 0.1111,
+    "36": 0.1111,
+    "37": 0.1111,
+    "38": 0.1111,
+    "39": 0.0278,
+    "40": 0.0278
    }
   },
   "instagram:18118378880272732": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 17.3,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 41.2,
      "m": {
       "views": 15,
       "reach": 6,
@@ -31324,7 +31892,7 @@
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18118378880272732",
    "url": "https://www.instagram.com/reel/DhZ9izVOpm0/",
@@ -31346,17 +31914,25 @@
   "facebook:4568233826784390": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 11.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 35.3,
+     "m": {
+      "views": 1848,
+      "replays": 99,
+      "follows": 2,
+      "likes": 15,
+      "shares": 1,
+      "avg_watch": 6.3,
+      "watch_pct": 7.4
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "4568233826784390",
    "url": "https://www.facebook.com/reel/4568233826784390/",
    "published": "2026-12-26T14:45:20+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "كلمة في القرآن… يمكن توصفك",
    "seconds": 85.7,
    "fb_status": {
@@ -31372,27 +31948,70 @@
     "theme": "kalima/short-1",
     "series": "A Word of the Quran · كلمة من القرآن",
     "part": "Short 1"
+   },
+   "retention": {
+    "0": 1,
+    "1": 1,
+    "2": 0.8629,
+    "3": 0.707,
+    "4": 0.6344,
+    "5": 0.5269,
+    "6": 0.4866,
+    "7": 0.4489,
+    "8": 0.4086,
+    "9": 0.3817,
+    "10": 0.3495,
+    "11": 0.3387,
+    "12": 0.3306,
+    "13": 0.3226,
+    "14": 0.3199,
+    "15": 0.3199,
+    "16": 0.3145,
+    "17": 0.3091,
+    "18": 0.2957,
+    "19": 0.2876,
+    "20": 0.2849,
+    "21": 0.2769,
+    "22": 0.2527,
+    "23": 0.2285,
+    "24": 0.207,
+    "25": 0.1962,
+    "26": 0.1882,
+    "27": 0.172,
+    "28": 0.1505,
+    "29": 0.1452,
+    "30": 0.1478,
+    "31": 0.1425,
+    "32": 0.1344,
+    "33": 0.1129,
+    "34": 0.0968,
+    "35": 0.0914,
+    "36": 0.0833,
+    "37": 0.0699,
+    "38": 0.0672,
+    "39": 0.0618,
+    "40": 0.0376
    }
   },
   "instagram:18030171503953041": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 11.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 35.3,
      "m": {
-      "views": 765,
-      "reach": 664,
-      "likes": 52,
-      "comments": 0,
-      "shares": 3,
-      "saves": 4,
-      "hook": 44.5,
-      "avg_watch": 15.5,
-      "watch_pct": 18.2
+      "views": 1242,
+      "reach": 1046,
+      "likes": 80,
+      "comments": 1,
+      "shares": 28,
+      "saves": 10,
+      "hook": 45.9,
+      "avg_watch": 17.6,
+      "watch_pct": 20.7
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18030171503953041",
    "url": "https://www.instagram.com/reel/DhamG9LtOyD/",
@@ -31412,17 +32031,25 @@
   "facebook:1198919146419442": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 8.4,
-     "m": {}
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 32.3,
+     "m": {
+      "views": 1040,
+      "replays": 140,
+      "follows": 4,
+      "likes": 55,
+      "shares": 2,
+      "avg_watch": 5.5,
+      "watch_pct": 21.8
+     }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "facebook",
    "id": "1198919146419442",
    "url": "https://www.facebook.com/reel/1198919146419442/",
    "published": "2026-12-26T17:44:42+00:00",
-   "kind_meta": "facebook-video",
+   "kind_meta": "facebook-reel",
    "first_line": "آيات الدعاء · Supplications from the Quran · 21/38",
    "seconds": 25.2,
    "fb_status": {
@@ -31440,27 +32067,58 @@
     "item": "dua/14:40-41",
     "passage": "14:40-41",
     "reciter": "minshawi"
+   },
+   "retention": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 0.9134,
+    "5": 0.8442,
+    "6": 0.7532,
+    "7": 0.7186,
+    "8": 0.684,
+    "9": 0.6537,
+    "10": 0.632,
+    "11": 0.5931,
+    "12": 0.5758,
+    "13": 0.5238,
+    "14": 0.4935,
+    "15": 0.4459,
+    "16": 0.4113,
+    "17": 0.381,
+    "18": 0.3636,
+    "19": 0.342,
+    "20": 0.3377,
+    "21": 0.3247,
+    "22": 0.316,
+    "23": 0.316,
+    "24": 0.3117,
+    "25": 0.303,
+    "26": 0.2554,
+    "27": 0.2208,
+    "28": 0.1732
    }
   },
   "instagram:18112021643528121": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:11:04+00:00",
-     "age_h": 8.4,
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 32.3,
      "m": {
-      "views": 140,
-      "reach": 131,
+      "views": 144,
+      "reach": 136,
       "likes": 50,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "hook": 22.8,
-      "avg_watch": 4.9,
-      "watch_pct": 19.4
+      "hook": 22.0,
+      "avg_watch": 4.8,
+      "watch_pct": 19.0
      }
     }
    },
-   "seen": "2026-12-27T02:11:04+00:00",
+   "seen": "2026-12-28T02:02:59+00:00",
    "platform": "instagram",
    "id": "18112021643528121",
    "url": "https://www.instagram.com/reel/Dha6rT8BdQk/",
@@ -31482,18 +32140,18 @@
   "youtube:WAdLjMOhaxw": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 8.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 32.3,
      "m": {
-      "views": 876,
-      "likes": 75,
+      "views": 888,
+      "likes": 76,
       "comments": 1
      }
     }
    },
    "platform": "youtube",
    "id": "WAdLjMOhaxw",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/WAdLjMOhaxw",
    "published": "2026-12-26T17:48:34+00:00",
    "kind_meta": "youtube-short",
@@ -31513,18 +32171,18 @@
   "youtube:Nc-m67ZaJkk": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 11.4,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 35.3,
      "m": {
-      "views": 1114,
-      "likes": 78,
+      "views": 1638,
+      "likes": 130,
       "comments": 0
      }
     }
    },
    "platform": "youtube",
    "id": "Nc-m67ZaJkk",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/Nc-m67ZaJkk",
    "published": "2026-12-26T14:46:51+00:00",
    "kind_meta": "youtube-short",
@@ -31542,18 +32200,18 @@
   "youtube:SK0BxaUIiGI": {
    "snapshots": {
     "latest": {
-     "at": "2026-12-27T02:12:50+00:00",
-     "age_h": 17.3,
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 41.1,
      "m": {
-      "views": 770,
-      "likes": 28,
+      "views": 847,
+      "likes": 30,
       "comments": 1
      }
     }
    },
    "platform": "youtube",
    "id": "SK0BxaUIiGI",
-   "seen": "2026-12-27T02:12:50+00:00",
+   "seen": "2026-12-28T02:03:37+00:00",
    "url": "https://www.youtube.com/shorts/SK0BxaUIiGI",
    "published": "2026-12-26T08:57:36+00:00",
    "kind_meta": "youtube-short",
@@ -31568,6 +32226,427 @@
     "item": "juz-amma/89:21-30",
     "passage": "89:21-30",
     "reciter": "budair"
+   }
+  },
+  "facebook:1814879996268389": {
+   "snapshots": {
+    "latest": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 17.2,
+     "m": {
+      "views": 608,
+      "replays": 64,
+      "follows": 1,
+      "likes": 8,
+      "shares": 1,
+      "avg_watch": 5.5,
+      "watch_pct": 10.0
+     }
+    }
+   },
+   "seen": "2026-12-28T02:02:59+00:00",
+   "platform": "facebook",
+   "id": "1814879996268389",
+   "url": "https://www.facebook.com/reel/1814879996268389/",
+   "published": "2026-12-27T08:50:39+00:00",
+   "kind_meta": "facebook-reel",
+   "first_line": "سورة الغاشية · Surah Al-Ghashiyah (88:1-16)",
+   "seconds": 54.8,
+   "fb_status": {
+    "published": true,
+    "phase": "complete",
+    "publish_status": "published",
+    "video_status": "ready"
+   },
+   "key": "slot:2026-12-27/morning",
+   "kind": "reel-morning",
+   "label": "88:1-16",
+   "ref": {
+    "slot": "2026-12-27/morning",
+    "queue": "reading",
+    "item": "juz-amma/88:1-16",
+    "passage": "88:1-16",
+    "reciter": "sayegh"
+   },
+   "retention": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 0.7255,
+    "4": 0.5784,
+    "5": 0.5,
+    "6": 0.4902,
+    "7": 0.4804,
+    "8": 0.4412,
+    "9": 0.4314,
+    "10": 0.4118,
+    "11": 0.402,
+    "12": 0.3922,
+    "13": 0.3725,
+    "14": 0.3725,
+    "15": 0.3627,
+    "16": 0.3627,
+    "17": 0.3431,
+    "18": 0.3431,
+    "19": 0.3333,
+    "20": 0.3333,
+    "21": 0.3333,
+    "22": 0.3333,
+    "23": 0.3333,
+    "24": 0.3333,
+    "25": 0.3235,
+    "26": 0.3235,
+    "27": 0.3235,
+    "28": 0.3235,
+    "29": 0.3235,
+    "30": 0.3235,
+    "31": 0.3235,
+    "32": 0.3235,
+    "33": 0.3137,
+    "34": 0.3039,
+    "35": 0.2941,
+    "36": 0.2941,
+    "37": 0.2941,
+    "38": 0.2843,
+    "39": 0.2843,
+    "40": 0.2647
+   }
+  },
+  "instagram:17997573750120926": {
+   "snapshots": {
+    "latest": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 17.2,
+     "m": {
+      "views": 143,
+      "reach": 126,
+      "likes": 31,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "hook": 23.2,
+      "avg_watch": 8.4,
+      "watch_pct": 15.3
+     }
+    }
+   },
+   "seen": "2026-12-28T02:02:59+00:00",
+   "platform": "instagram",
+   "id": "17997573750120926",
+   "url": "https://www.instagram.com/reel/DhciT8uh_Fc/",
+   "published": "2026-12-27T08:51:28+00:00",
+   "kind_meta": "instagram-reel",
+   "first_line": "سورة الغاشية · Surah Al-Ghashiyah (88:1-16)",
+   "key": "slot:2026-12-27/morning",
+   "kind": "reel-morning",
+   "label": "88:1-16",
+   "ref": {
+    "slot": "2026-12-27/morning",
+    "queue": "reading",
+    "item": "juz-amma/88:1-16",
+    "passage": "88:1-16",
+    "reciter": "sayegh"
+   },
+   "seconds": 54.8
+  },
+  "facebook:1164745123096528": {
+   "snapshots": {
+    "latest": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 11.3,
+     "m": {
+      "views": 207,
+      "replays": 22,
+      "follows": 1,
+      "likes": 3,
+      "avg_watch": 7.3,
+      "watch_pct": 21.6
+     }
+    }
+   },
+   "seen": "2026-12-28T02:02:59+00:00",
+   "platform": "facebook",
+   "id": "1164745123096528",
+   "url": "https://www.facebook.com/reel/1164745123096528/",
+   "published": "2026-12-27T14:43:21+00:00",
+   "kind_meta": "facebook-reel",
+   "first_line": "تعبت ومحدش شايف تعبك؟",
+   "seconds": 33.8,
+   "fb_status": {
+    "published": true,
+    "phase": "complete",
+    "publish_status": "published",
+    "video_status": "ready"
+   },
+   "key": "theme:bonhomme/short-8",
+   "kind": "theme-episode",
+   "label": "Worked hard and nobody sees it? · تعبت ومحدش شايف تعبك؟",
+   "ref": {
+    "theme": "bonhomme/short-8",
+    "series": "But Allah Said · بس ربنا قال",
+    "part": "Short 8"
+   },
+   "retention": {
+    "0": 1,
+    "1": 1,
+    "2": 0.9841,
+    "3": 0.9841,
+    "4": 0.7619,
+    "5": 0.6349,
+    "6": 0.4444,
+    "7": 0.3333,
+    "8": 0.3175,
+    "9": 0.3175,
+    "10": 0.2857,
+    "11": 0.2698,
+    "12": 0.254,
+    "13": 0.254,
+    "14": 0.254,
+    "15": 0.2381,
+    "16": 0.254,
+    "17": 0.2381,
+    "18": 0.2222,
+    "19": 0.2063,
+    "20": 0.2063,
+    "21": 0.1905,
+    "22": 0.1746,
+    "23": 0.1587,
+    "24": 0.1587,
+    "25": 0.1587,
+    "26": 0.1587,
+    "27": 0.1587,
+    "28": 0.1587,
+    "29": 0.1587,
+    "30": 0.1429,
+    "31": 0.127,
+    "32": 0.127,
+    "33": 0.1111,
+    "34": 0.1111,
+    "35": 0.1111,
+    "36": 0.0635
+   }
+  },
+  "instagram:18063469865810589": {
+   "snapshots": {
+    "latest": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 11.3,
+     "m": {
+      "views": 198,
+      "reach": 188,
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "saves": 0,
+      "hook": 32.3,
+      "avg_watch": 5.0,
+      "watch_pct": 15.2
+     }
+    }
+   },
+   "seen": "2026-12-28T02:02:59+00:00",
+   "platform": "instagram",
+   "id": "18063469865810589",
+   "url": "https://www.instagram.com/reel/DhdKuC0O7CE/",
+   "published": "2026-12-27T14:44:07+00:00",
+   "kind_meta": "instagram-reel",
+   "first_line": "تعبت ومحدش شايف تعبك؟",
+   "key": "theme:bonhomme/short-8",
+   "kind": "theme-episode",
+   "label": "Worked hard and nobody sees it? · تعبت ومحدش شايف تعبك؟",
+   "ref": {
+    "theme": "bonhomme/short-8",
+    "series": "But Allah Said · بس ربنا قال",
+    "part": "Short 8"
+   },
+   "seconds": 33
+  },
+  "facebook:2086201235669312": {
+   "snapshots": {
+    "latest": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 8.3,
+     "m": {
+      "views": 482,
+      "replays": 61,
+      "follows": 0,
+      "likes": 22,
+      "shares": 1,
+      "avg_watch": 3.4,
+      "watch_pct": 28.3
+     }
+    }
+   },
+   "seen": "2026-12-28T02:02:59+00:00",
+   "platform": "facebook",
+   "id": "2086201235669312",
+   "url": "https://www.facebook.com/reel/2086201235669312/",
+   "published": "2026-12-27T17:44:45+00:00",
+   "kind_meta": "facebook-reel",
+   "first_line": "آيات الدعاء · Supplications from the Quran · 22/38",
+   "seconds": 12.0,
+   "fb_status": {
+    "published": true,
+    "phase": "complete",
+    "publish_status": "published",
+    "video_status": "ready"
+   },
+   "key": "slot:2026-12-27/evening",
+   "kind": "reel-series",
+   "label": "17:24-24",
+   "ref": {
+    "slot": "2026-12-27/evening",
+    "queue": "themes",
+    "item": "dua/17:24-24",
+    "passage": "17:24-24",
+    "reciter": "fares_abbad"
+   },
+   "retention": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 0.9901,
+    "5": 0.9109,
+    "6": 0.802,
+    "7": 0.7525,
+    "8": 0.7129,
+    "9": 0.6535,
+    "10": 0.6238,
+    "11": 0.6139,
+    "12": 0.5941,
+    "13": 0.5545,
+    "14": 0.4455,
+    "15": 0.3663,
+    "16": 0.297
+   }
+  },
+  "instagram:17928305808530556": {
+   "snapshots": {
+    "latest": {
+     "at": "2026-12-28T02:02:59+00:00",
+     "age_h": 8.3,
+     "m": {
+      "views": 601,
+      "reach": 538,
+      "likes": 130,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "hook": 14.0,
+      "avg_watch": 12.0,
+      "watch_pct": 100.0
+     }
+    }
+   },
+   "seen": "2026-12-28T02:02:59+00:00",
+   "platform": "instagram",
+   "id": "17928305808530556",
+   "url": "https://www.instagram.com/reel/DhdfegRz2DX/",
+   "published": "2026-12-27T17:45:25+00:00",
+   "kind_meta": "instagram-reel",
+   "first_line": "آيات الدعاء · Supplications from the Quran · 22/38",
+   "key": "slot:2026-12-27/evening",
+   "kind": "reel-series",
+   "label": "17:24-24",
+   "ref": {
+    "slot": "2026-12-27/evening",
+    "queue": "themes",
+    "item": "dua/17:24-24",
+    "passage": "17:24-24",
+    "reciter": "fares_abbad"
+   },
+   "seconds": 12.0
+  },
+  "youtube:Iuj_sz4tz0w": {
+   "snapshots": {
+    "latest": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 8.2,
+     "m": {
+      "views": 970,
+      "likes": 109,
+      "comments": 1
+     }
+    }
+   },
+   "platform": "youtube",
+   "id": "Iuj_sz4tz0w",
+   "seen": "2026-12-28T02:03:37+00:00",
+   "url": "https://www.youtube.com/shorts/Iuj_sz4tz0w",
+   "published": "2026-12-27T17:48:41+00:00",
+   "kind_meta": "youtube-short",
+   "first_line": "آيات الدعاء · Supplications from the Quran · 22/38 · سورة الإسراء · Surah Al-Isra (17:24)",
+   "seconds": 14.0,
+   "key": "slot:2026-12-27/evening",
+   "kind": "reel-series",
+   "label": "17:24-24",
+   "ref": {
+    "slot": "2026-12-27/evening",
+    "queue": "themes",
+    "item": "dua/17:24-24",
+    "passage": "17:24-24",
+    "reciter": "fares_abbad"
+   }
+  },
+  "youtube:ratc5UHCwxE": {
+   "snapshots": {
+    "latest": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 11.3,
+     "m": {
+      "views": 934,
+      "likes": 27,
+      "comments": 0
+     }
+    }
+   },
+   "platform": "youtube",
+   "id": "ratc5UHCwxE",
+   "seen": "2026-12-28T02:03:37+00:00",
+   "url": "https://www.youtube.com/shorts/ratc5UHCwxE",
+   "published": "2026-12-27T14:44:47+00:00",
+   "kind_meta": "youtube-short",
+   "first_line": "تعبت ومحدش شايف تعبك؟ · Worked hard and nobody sees it?",
+   "seconds": 34.0,
+   "key": "theme:bonhomme/short-8",
+   "kind": "theme-episode",
+   "label": "Worked hard and nobody sees it? · تعبت ومحدش شايف تعبك؟",
+   "ref": {
+    "theme": "bonhomme/short-8",
+    "series": "But Allah Said · بس ربنا قال",
+    "part": "Short 8"
+   }
+  },
+  "youtube:GbcxaIZauXI": {
+   "snapshots": {
+    "latest": {
+     "at": "2026-12-28T02:03:37+00:00",
+     "age_h": 17.2,
+     "m": {
+      "views": 985,
+      "likes": 58,
+      "comments": 1
+     }
+    }
+   },
+   "platform": "youtube",
+   "id": "GbcxaIZauXI",
+   "seen": "2026-12-28T02:03:37+00:00",
+   "url": "https://www.youtube.com/shorts/GbcxaIZauXI",
+   "published": "2026-12-27T08:52:08+00:00",
+   "kind_meta": "youtube-short",
+   "first_line": "سورة الغاشية · Surah Al-Ghashiyah (88:1-16)",
+   "seconds": 55.0,
+   "key": "slot:2026-12-27/morning",
+   "kind": "reel-morning",
+   "label": "88:1-16",
+   "ref": {
+    "slot": "2026-12-27/morning",
+    "queue": "reading",
+    "item": "juz-amma/88:1-16",
+    "passage": "88:1-16",
+    "reciter": "sayegh"
    }
   }
  },
@@ -31740,6 +32819,10 @@
    "2026-12-27": {
     "followers_count": 234,
     "fan_count": 234
+   },
+   "2026-12-28": {
+    "followers_count": 245,
+    "fan_count": 245
    }
   },
   "instagram": {
@@ -31910,6 +32993,10 @@
    "2026-12-27": {
     "followers_count": 146,
     "media_count": 153
+   },
+   "2026-12-28": {
+    "followers_count": 149,
+    "media_count": 156
    }
   },
   "youtube": {
@@ -32084,6 +33171,10 @@
    "2026-12-27": {
     "followers_count": 518,
     "media_count": 126
+   },
+   "2026-12-28": {
+    "followers_count": 537,
+    "media_count": 129
    }
   }
  },
@@ -42949,15 +44040,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-28T02:09:00+00:00",
-   "calls": 41,
-   "usage": 0,
-   "read": 34,
-   "stopped": "",
-   "errors": [],
-   "notes": []
-  },
-  {
    "at": "2026-11-29T02:12:01+00:00",
    "calls": 41,
    "usage": 0,
@@ -43219,9 +44301,18 @@
     "GET 1494879297031390/video_reels: An unexpected error has occurred. Please retry your request later. (HTTP 500, code 2, fbtrace_id AL7p4D7ar4Eg5nYEC5u4gxM)"
    ],
    "notes": []
+  },
+  {
+   "at": "2026-12-28T02:02:59+00:00",
+   "calls": 60,
+   "usage": 0,
+   "read": 52,
+   "stopped": "",
+   "errors": [],
+   "notes": []
   }
  ],
- "updated": "2026-12-27T02:11:04+00:00",
- "listed": "2026-12-27T02:11:04+00:00",
- "listed_youtube": "2026-12-27T02:12:50+00:00"
+ "updated": "2026-12-28T02:02:59+00:00",
+ "listed": "2026-12-28T02:02:59+00:00",
+ "listed_youtube": "2026-12-28T02:03:37+00:00"
 }
