@@ -667,7 +667,10 @@ Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
   générée depuis le 26 novembre ; Facebook et YouTube ne doivent pas baisser. Puis la question (choix) : garder les clips,
   revenir aux scènes, ou les scènes seulement pour les reels courts.
 - **La production après le 26 janvier** (son choix du 20 décembre) : des sketches en shorts sans film 16:9, ou un film
-  chaque lundi ; avec deux films de plus mesurés (« وتحسبونه هيّنًا » le 21, « سؤال صعب » le 28).
+  chaque lundi ; avec deux films de plus mesurés (« وتحسبونه هيّنًا » le 21, « سؤال صعب » le 28). Depuis le 28 décembre, le
+  stock va jusqu'au dimanche 31 janvier. À lui dire à ce moment : **le ramadan commence vers le 8 février 2027** et rien n'est
+  prévu pour lui ; et **« الصاحب ساحب »** (trois shorts validés le 19 novembre) n'a toujours pas de date.
+- **L'abeille en 3D**, sortie la veille (2 janvier) : trop tôt pour la juger, elle l'est à la revue du 10.
 - **book-vs-science reprend** (son choix du 27 décembre, question à choix : « book-vs-science élargie », une seule chaîne
   de savoir plutôt que cinq chaînes par niche ; `docs/conception.md` §11 de ce dépôt-là) : son temps de validation et la
   voix (10 requêtes par jour partagées, 3 au plus pour cette chaîne tant que la clé est la même) comptent dans la
@@ -691,6 +694,13 @@ Ticket #166 ; le propriétaire a répondu le soir même (questions à choix) :
   vidéos qui « ne circulent pas » tombent sur une seule plateforme à la fois (le 15 décembre : 18 vues sur Facebook,
   4 098 sur YouTube). L'essai des clips filmés change le fond des reels la même semaine : il se lit d'abord sur ceux du
   matin.
+
+## À la revue du dimanche 10 janvier
+
+- **L'abeille en 3D** (« أعطى كل شيء خلقه » 1, 2 janvier ; `trials`) : au niveau des sketches ou au-dessus à 3 s sur Instagram,
+  la question (choix) de lancer l'épisode 2, l'éléphant sans sa trompe ; sinon, dire ce que la 3D coûte (une heure de
+  quatorze machines par rendu) pour ce qu'elle rapporte.
+- **« الكوتش ولعة » 1**, sorti la veille (9 janvier) : la série se juge à la revue du 24, après ses trois épisodes.
 
 ## À la revue du dimanche 20 décembre : TikTok, Instagram, YouTube
 
