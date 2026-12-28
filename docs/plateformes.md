@@ -375,7 +375,7 @@ github.com → photo de profil → Settings → Developer settings → Personal 
     c'est la même vidéo, sinon une à elle (brouillon Facebook supprimé, conteneur Instagram
     jamais publié, comme une demande « YouTube seul »). Pas propre : pas mise sur YouTube (`blocked`)
     et le ticket d'alerte le dit. Content ID ne se lit pas par l'API pour une chaîne comme la
-    nôtre : la seule garde est Tawfiq, jamais revendiqué jusqu'ici, comme à la main.
+    nôtre : la seule garde est Tawfiq, revendiqué une seule fois jusqu'ici (al-Hadid, 2026-12-10), comme à la main.
   - **Jamais deux fois** : un envoi qui n'a rien donné à YouTube (pas d'identifiant : réseau,
     quota, jeton) fait échouer le run (ticket d'alerte) et le run suivant du créneau le refait,
     seul ; un envoi qui a un identifiant (YouTube l'a refusé, ou l'a gardé privé) n'est jamais
@@ -397,8 +397,10 @@ github.com → photo de profil → Settings → Developer settings → Personal 
   revendication n'est pas un avertissement pour la chaîne ; ne pas la contester (enregistrement
   du récitateur).
 - **Sur YouTube, toujours Tawfiq As-Sayegh** (choix du propriétaire, 2026-11-11 :
-  `platforms.youtube.reciter: sayegh`) : aucune revendication constatée sur ses récitations, et
-  c'est la voix des épisodes thématiques de la même chaîne. La rotation ne change pas pour
+  `platforms.youtube.reciter: sayegh`) : aucune revendication constatée sur ses récitations, **sauf
+  al-Hadid** (57:22 dans un short thématique du 2026-12-10, bloqué cinq minutes après sa sortie, le son de
+  la partie coupé par le propriétaire dans Studio ; constaté le 2026-12-28 : toute vidéo de plus d'une minute
+  qui récite la sourate 57 par lui s'essaie d'abord en privé), et c'est la voix des épisodes thématiques de la même chaîne. La rotation ne change pas pour
   Facebook, Instagram et TikTok. Quand elle choisit un autre récitateur (environ 4 créneaux sur
   5), le run `daily` publie comme d'habitude, puis rend le passage une seconde fois par Tawfiq :
   `out/youtube/<passage>.mp4`, envoyé dans la release `reels` ; le ticket « 📋 Légendes à
