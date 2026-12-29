@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-29T14:48:07+00:00",
+ "updated": "2026-12-29T17:50:37+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-29-evening",
+   "kind": "daily",
+   "key": "2026-12-29/evening",
+   "day": "2026-12-29",
+   "time": "19:00",
+   "created": "2026-12-29T17:50:36+00:00",
+   "title": "20:25-28 · Surah Taha · سورة طه",
+   "passage": "20:25-28",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1534415895279432/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhipO_XvpUa/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "brouillon, non publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/iMONeTohU7o",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 24/38\nسورة طه · Surah Taha (20:25-28)\n\nقَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى ﴿٢٥﴾\nوَيَسِّرْ لِىٓ أَمْرِى ﴿٢٦﴾\nوَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى ﴿٢٧﴾\nيَفْقَهُوا۟ قَوْلِى ﴿٢٨﴾\n\nRecitation: Muhammad Siddiq Al-Minshawi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_طه #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-29-evening-020_025-028.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-29-evening-020_025-028-youtube.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 24/38 · سورة طه · Surah Taha (20:25-28)",
+    "description": "آيات الدعاء · Supplications from the Quran · 24/38\nسورة طه · Surah Taha (20:25-28)\n\nقَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى ﴿٢٥﴾\n25. [Moses] said, \"My Lord, expand [i.e., relax] for me my breast [with assurance]\n\nوَيَسِّرْ لِىٓ أَمْرِى ﴿٢٦﴾\n26. And ease for me my task\n\nوَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى ﴿٢٧﴾\n27. And untie the knot from my tongue\n\nيَفْقَهُوا۟ قَوْلِى ﴿٢٨﴾\n28. That they may understand my speech.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahTaha #سورة_طه #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-29-evening-020_025-028-youtube.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-29/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-29",
    "kind": "theme",
