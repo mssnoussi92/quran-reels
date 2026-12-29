@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-29T08:53:09+00:00",
+ "updated": "2026-12-29T14:48:07+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-29",
+   "kind": "theme",
+   "key": "theme:2026-12-29",
+   "day": "2026-12-29",
+   "time": "16:00",
+   "created": "2026-12-29T14:48:06+00:00",
+   "title": "Far from God… and living in comfort? · بعيد عن ربنا… وعايش مرتاح؟",
+   "passage": "« سؤال صعب » 1 : بعيد عن ربنا… وعايش مرتاح؟ (20:124 et 6:44)",
+   "label": "Far from God… and living in comfort? · بعيد عن ربنا… وعايش مرتاح؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1083520971441938/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhiUgGmOuOz/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/dwW3asMDRkM",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "بعيد عن ربنا… وعايش مرتاح؟ · Far from God… and living in comfort?",
+    "description": "القرآن بيقول اللي يبعد عن ذكر ربنا حياته تبقى ضنك (طه 124). طب ليه ناس كتير بعيدة عن ربنا وعايشين مرتاحين؟ الرد الأول في معنى الآية نفسها: الضيق في القلب. وآية تانية بتقول حاجة أخطر (الأنعام 44).\n\nThe Quran says whoever turns away from God's remembrance will have a narrow life (20:124). So why do so many who are far from God seem to live in comfort? The verse's own meaning answers first: the narrowness is in the heart. And another verse goes further (6:44).\n\nسؤال صعب · ١ · A Hard Question · 1\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah Taha (20:124) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/20/124\n• Meaning after Al-Tafsir al-Muyassar (20:124) · https://quran.com/20:124/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir Ibn Kathir (20:124) · https://quran.com/20:124/tafsirs/ar-tafsir-ibn-kathir\n• Surah Al-An'am (6:44) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/6/44\n• Meaning after Al-Tafsir al-Muyassar (6:44) · https://quran.com/6:44/tafsirs/ar-tafsir-muyassar\n\nFootage: Pixabay (engrahmad2653) · Ambience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#ذكر_الله #القرآن_الكريم #سؤال_صعب #Quran #الاستدراج",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-sual/sual-short-1-dank.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-sual/sual-short-1-dank-cover.jpg",
+    "url": "https://youtube.com/shorts/dwW3asMDRkM"
+   },
+   "notes": [],
+   "match": [
+    "theme:sual/short-1"
+   ]
+  },
   {
    "id": "daily/2026-12-29-morning",
    "kind": "daily",
