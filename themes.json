@@ -2259,6 +2259,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-29": {
+   "label": "« سؤال صعب » 1 : بعيد عن ربنا… وعايش مرتاح؟ (20:124 et 6:44)",
+   "videos": {
+    "facebook": "sual/short-1",
+    "instagram": "sual/short-1",
+    "youtube": "sual/short-1"
+   },
+   "at": "2026-12-29T14:41:31+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1083520971441938",
+     "url": "https://www.facebook.com/reel/1083520971441938/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.17520101399998111,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18162850540508229",
+     "url": "https://www.instagram.com/reel/DhiUgGmOuOz/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.02098290799995,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "dwW3asMDRkM",
+     "url": "https://youtube.com/shorts/dwW3asMDRkM",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
