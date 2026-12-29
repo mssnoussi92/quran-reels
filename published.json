@@ -35,7 +35,8 @@
     "juz-amma/89:15-20",
     "juz-amma/89:21-30",
     "juz-amma/88:1-16",
-    "juz-amma/88:17-26"
+    "juz-amma/88:17-26",
+    "juz-amma/87:1-13"
    ]
   },
   "themes": {
@@ -2682,6 +2683,41 @@
    "reciter": "sayegh",
    "background": "pb-forest-waterfall",
    "seconds": 15.8
+  },
+  "2026-12-29/morning": {
+   "queue": "reading",
+   "item": "juz-amma/87:1-13",
+   "passage": "87:1-13",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1176617208287006",
+     "url": "https://www.facebook.com/reel/1176617208287006/",
+     "error": null,
+     "at": "2026-12-29T08:48:58+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18055789985829394",
+     "url": "https://www.instagram.com/reel/Dhhrk_yz06p/",
+     "error": null,
+     "at": "2026-12-29T08:48:58+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "Ylwt_xegs-E",
+     "url": "https://youtube.com/shorts/Ylwt_xegs-E",
+     "error": null,
+     "at": "2026-12-29T08:52:31+00:00"
+    }
+   },
+   "reciter": "fares_abbad",
+   "background": "pb-forest-waterfall",
+   "seconds": 54.0,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/087_001-013.mp4"
+   }
   }
  },
  "removed": [
