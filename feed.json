@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-30T11:01:20+00:00",
+ "updated": "2026-12-30T14:47:05+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-30",
+   "kind": "theme",
+   "key": "theme:2026-12-30",
+   "day": "2026-12-30",
+   "time": "16:00",
+   "created": "2026-12-30T14:47:04+00:00",
+   "title": "A believer… with a hard life? · مؤمن… وحياته صعبة؟",
+   "passage": "« سؤال صعب » 2 : مؤمن… وحياته صعبة؟ (16:97 et 29:2)",
+   "label": "A believer… with a hard life? · مؤمن… وحياته صعبة؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1191289176938075/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dhk5M2gBCnl/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/6KyQ-75yKZQ",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "مؤمن… وحياته صعبة؟ · A believer… with a hard life?",
+    "description": "القرآن بيوعد المؤمن اللي يعمل الخير بحياة طيبة (النحل 97). طب ليه ناس كتير بتصلي وبتعمل الخير وحياتها صعبة؟ الرد في معنى الآية نفسها: الحياة الطيبة حياة مطمئنة، ولو الفلوس قليلة. وآية تانية بتقول الحكاية كلها (العنكبوت 2).\n\nThe Quran promises the believer who does good a good life (16:97). So why is life hard for so many who pray and do good? The verse's own meaning answers: a good life is a life at peace, even with little money. And another verse tells the whole story (29:2).\n\nسؤال صعب · ٢ · A Hard Question · 2\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah An-Nahl (16:97) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/16/97\n• Meaning after Al-Tafsir al-Muyassar (16:97) · https://quran.com/16:97/tafsirs/ar-tafsir-muyassar\n• Meaning after Tafsir Ibn Kathir (16:97) · https://quran.com/16:97/tafsirs/ar-tafsir-ibn-kathir\n• Sahih Muslim 1054 (told in the narration's own words) · https://sunnah.com/muslim:1054\n• Surah Al-'Ankabut (29:2) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/29/2\n• Meaning after Al-Tafsir al-Muyassar (29:2) · https://quran.com/29:2/tafsirs/ar-tafsir-muyassar\n\nFootage: Pixabay (Iconikmg) · Ambience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#الحياة_الطيبة #القرآن_الكريم #سؤال_صعب #Quran #الابتلاء",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-sual/sual-short-2-tayyiba.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-sual/sual-short-2-tayyiba-cover.jpg",
+    "url": "https://youtube.com/shorts/6KyQ-75yKZQ"
+   },
+   "notes": [],
+   "match": [
+    "theme:sual/short-2"
+   ]
+  },
   {
    "id": "daily/2026-12-30-morning",
    "kind": "daily",
