@@ -36,7 +36,8 @@
     "juz-amma/89:21-30",
     "juz-amma/88:1-16",
     "juz-amma/88:17-26",
-    "juz-amma/87:1-13"
+    "juz-amma/87:1-13",
+    "juz-amma/87:14-19"
    ]
   },
   "themes": {
@@ -2760,6 +2761,34 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/020_025-028.mp4"
+   }
+  },
+  "2026-12-30/morning": {
+   "queue": "reading",
+   "item": "juz-amma/87:14-19",
+   "passage": "87:14-19",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1182612310805130",
+     "url": "https://www.facebook.com/reel/1182612310805130/",
+     "error": null,
+     "at": "2026-12-30T08:47:54+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18357167551271663",
+     "url": "https://www.instagram.com/reel/DhkQWIqKRjd/",
+     "error": null,
+     "at": "2026-12-30T08:47:54+00:00"
+    }
+   },
+   "reciter": "omar_hisham",
+   "background": "forest-sunrise",
+   "seconds": 27.9,
+   "youtube": {
+    "reciter": null,
+    "error": "87:19 pas encore vérifiées"
    }
   }
  },
