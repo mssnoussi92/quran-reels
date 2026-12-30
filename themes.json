@@ -2315,6 +2315,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-30": {
+   "label": "« سؤال صعب » 2 : مؤمن… وحياته صعبة؟ (16:97 et 29:2)",
+   "videos": {
+    "facebook": "sual/short-2",
+    "instagram": "sual/short-2",
+    "youtube": "sual/short-2"
+   },
+   "at": "2026-12-30T14:41:28+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1191289176938075",
+     "url": "https://www.facebook.com/reel/1191289176938075/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.1509772720000342,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18258492415311439",
+     "url": "https://www.instagram.com/reel/Dhk5M2gBCnl/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.559602961999985,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "6KyQ-75yKZQ",
+     "url": "https://youtube.com/shorts/6KyQ-75yKZQ",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
