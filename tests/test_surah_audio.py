@@ -157,6 +157,54 @@ def test_a_segment_refused_again_with_the_same_cuts_is_not_kept_as_checked():
     assert kept_scores(before, segments, {"2": 0.9}, None, labels) == {"2": 0.9}
 
 
+def test_checking_one_passage_never_loses_the_checks_of_another(tmp_path, monkeypatch):
+    """Tawfiq As-Sayegh's 87 (2026-12-30): 87:19 checked every night in a split that had lost 87:1, 10 and 11, their cuts
+    having moved a little; the committed split, with more ayahs checked, was read instead, and YouTube had no 87:14-19."""
+    from quran_reels.sources import recognition, surah_audio
+    from quran_reels.sources.http import write_json
+
+    committed = {"segments": {"basmala": [0.31, 3.036], "1": [4.197, 7.6], "2": [7.6, 41.53], "10": [41.53, 44.12],
+                              "11": [44.12, 46.51], "18": [46.51, 76.86], "19": [76.86, 79.87]},
+                 "match": {"basmala": 1.0, "1": 1.0, "2": 1.0, "10": 1.0, "11": 0.76, "18": 1.0}}
+    night = {"basmala": (0.31, 2.94), "1": (4.2, 7.6), "2": (7.6, 41.53), "10": (41.53, 43.76), "11": (43.76, 46.51),
+             "18": (46.51, 76.86), "19": (76.86, 82.073)}
+    repo, state = tmp_path / "repo", tmp_path / "state"
+    write_json(repo / "087.json", committed)
+    labels = list(night)
+    files = surah_audio.SurahFiles(tmp_path / "cache", None, "tawfeeq-sayegh", "https://x/{surah:03d}.mp3", [repo, state],
+                                   lambda s: {1: 3.0, **{int(k): 3.0 for k in labels[1:]}},
+                                   lambda s: dict.fromkeys(labels, "x"))
+    monkeypatch.setattr(files, "recording", lambda surah: tmp_path / "087.mp3")
+    monkeypatch.setattr(recognition, "Recognizer", lambda: None)
+    monkeypatch.setattr(surah_audio, "find_split",
+                        lambda *a, **k: (night, {"basmala": 1.0, "18": 1.0, "19": 0.97}))
+    files.make_split(87, {"basmala", "18", "19"})
+    assert files.split_path(87) == state / "087.json"
+    assert files.matches(87) == {**committed["match"], "19": 0.97}
+    segments = files.segments(87)
+    assert segments["19"] == (76.86, 82.073) and segments["basmala"] == (0.31, 2.94)        # checked again
+    assert segments["10"] == (41.53, 44.12) and segments["11"] == (44.12, 46.51)            # as they were checked
+
+
+def test_a_checked_segment_is_not_put_back_over_its_neighbour():
+    from quran_reels.sources.surah_audio import kept_cuts
+
+    labels = ["1", "2", "3", "4"]
+    before = {"segments": {"1": [0, 5], "2": [5, 9.6], "3": [9.6, 14], "4": [14, 20]},
+              "match": {"1": 1.0, "2": 0.9, "3": 1.0}}
+    night = {"1": (0, 4.9), "2": (4.9, 9.0), "3": (9.0, 14.2), "4": (14.2, 20)}
+    # 3 checked again from 9.0 on: the old 2 ran to 9.6, over it, so it stays out; then the old 1, over the new 2, too
+    assert kept_cuts(before, night, {"3": 1.0}, {"3"}, labels) == (
+        {"1": (0, 4.9), "2": (4.9, 9.0), "3": (9.0, 14.2), "4": (14.2, 20)}, {"3": 1.0})
+    # 4 checked: the three others are put back together, as they were checked
+    segments, scores = kept_cuts(before, night, {"4": 0.8}, {"4"}, labels)
+    assert segments == {"1": (0, 5), "2": (5, 9.6), "3": (9.6, 14), "4": (14.2, 20)}
+    assert scores == {"1": 1.0, "2": 0.9, "3": 1.0, "4": 0.8}
+    # a segment checked again and refused is not put back; a whole surah checked: nothing is
+    assert "3" not in kept_cuts(before, night, {"4": 0.8}, {"3", "4"}, labels)[1]
+    assert kept_cuts(before, night, {"4": 0.8}, None, labels) == (night, {"4": 0.8})
+
+
 @pytest.mark.skipif(shutil.which("ffmpeg") is None, reason="needs ffmpeg")
 def test_a_cut_that_starts_on_a_tiny_frame(tmp_path):
     # ffmpeg 9.0.2 (the workflows' static build) refused this cut of an MP3 with «flac:
