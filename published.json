@@ -2781,14 +2781,21 @@
      "url": "https://www.instagram.com/reel/DhkQWIqKRjd/",
      "error": null,
      "at": "2026-12-30T08:47:54+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "s3oTH5sAySo",
+     "url": "https://youtube.com/shorts/s3oTH5sAySo",
+     "error": null,
+     "at": "2026-12-30T11:01:05+00:00"
     }
    },
    "reciter": "omar_hisham",
    "background": "forest-sunrise",
    "seconds": 27.9,
    "youtube": {
-    "reciter": null,
-    "error": "87:19 pas encore vérifiées"
+    "reciter": "sayegh",
+    "video": "youtube/087_014-019.mp4"
    }
   }
  },
