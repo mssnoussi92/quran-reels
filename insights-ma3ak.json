@@ -1430,7 +1430,7 @@
      }
     }
    },
-   "seen": "2026-12-29T02:19:55+00:00",
+   "seen": "2026-12-30T02:12:17+00:00",
    "platform": "facebook",
    "id": "1667770361418631",
    "url": "https://www.facebook.com/reel/1667770361418631/",
@@ -1559,7 +1559,7 @@
      }
     }
    },
-   "seen": "2026-12-29T02:19:55+00:00",
+   "seen": "2026-12-30T02:12:17+00:00",
    "platform": "instagram",
    "id": "18132444337868070",
    "url": "https://www.instagram.com/reel/DgLADNeBqme/",
@@ -1627,7 +1627,7 @@
      }
     }
    },
-   "seen": "2026-12-29T02:19:55+00:00",
+   "seen": "2026-12-30T02:12:17+00:00",
    "platform": "facebook",
    "id": "1171922492007893",
    "url": "https://www.facebook.com/reel/1171922492007893/",
@@ -1756,7 +1756,7 @@
      }
     }
    },
-   "seen": "2026-12-29T02:19:55+00:00",
+   "seen": "2026-12-30T02:12:17+00:00",
    "platform": "instagram",
    "id": "17942108844402378",
    "url": "https://www.instagram.com/reel/DgNkoLThl8N/",
@@ -1820,7 +1820,7 @@
      }
     }
    },
-   "seen": "2026-12-29T02:19:55+00:00",
+   "seen": "2026-12-30T02:12:17+00:00",
    "platform": "facebook",
    "id": "1784222743710097",
    "url": "https://www.facebook.com/reel/1784222743710097/",
@@ -1949,7 +1949,7 @@
      }
     }
    },
-   "seen": "2026-12-29T02:19:55+00:00",
+   "seen": "2026-12-30T02:12:17+00:00",
    "platform": "instagram",
    "id": "18121059301998574",
    "url": "https://www.instagram.com/reel/DgQI6pmNhPW/",
@@ -2128,6 +2128,10 @@
    "2026-12-29": {
     "followers_count": 41,
     "fan_count": 41
+   },
+   "2026-12-30": {
+    "followers_count": 41,
+    "fan_count": 41
    }
   },
   "instagram": {
@@ -2290,6 +2294,10 @@
    "2026-12-29": {
     "followers_count": 3,
     "media_count": 10
+   },
+   "2026-12-30": {
+    "followers_count": 3,
+    "media_count": 10
    }
   }
  },
@@ -2300,15 +2308,6 @@
  },
  "manual": [],
  "runs": [
-  {
-   "at": "2026-11-30T02:16:28+00:00",
-   "calls": 17,
-   "usage": 0,
-   "read": 12,
-   "stopped": "",
-   "errors": [],
-   "notes": []
-  },
   {
    "at": "2026-12-01T02:07:22+00:00",
    "calls": 15,
@@ -2569,9 +2568,18 @@
    "stopped": "",
    "errors": [],
    "notes": []
+  },
+  {
+   "at": "2026-12-30T02:12:17+00:00",
+   "calls": 5,
+   "usage": 0,
+   "read": 0,
+   "stopped": "",
+   "errors": [],
+   "notes": []
   }
  ],
  "version": 2,
- "listed": "2026-12-29T02:19:55+00:00",
- "updated": "2026-12-29T02:19:55+00:00"
+ "listed": "2026-12-30T02:12:17+00:00",
+ "updated": "2026-12-30T02:12:17+00:00"
 }
