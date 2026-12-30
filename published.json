@@ -74,7 +74,8 @@
     "dua/14:40-41",
     "dua/17:24-24",
     "dua/18:10-10",
-    "dua/20:25-28"
+    "dua/20:25-28",
+    "dua/21:83-84"
    ]
   },
   "kahf-first-ten": {
@@ -2796,6 +2797,48 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/087_014-019.mp4"
+   }
+  },
+  "2026-12-30/evening": {
+   "queue": "themes",
+   "item": "dua/21:83-84",
+   "passage": "21:83-84",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1070934606042610",
+     "url": "https://www.facebook.com/reel/1070934606042610/",
+     "error": null,
+     "at": "2026-12-30T17:47:11+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18139710856842840",
+     "url": "https://www.instagram.com/reel/DhlN_WVBffE/",
+     "error": null,
+     "at": "2026-12-30T17:47:11+00:00"
+    },
+    "tiktok": {
+     "status": "draft",
+     "id": "v_inbox_file~v2.7725154791046940694",
+     "url": null,
+     "error": null,
+     "at": "2026-12-30T17:47:11+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "z0nS6JC250k",
+     "url": "https://youtube.com/shorts/z0nS6JC250k",
+     "error": null,
+     "at": "2026-12-30T17:50:33+00:00"
+    }
+   },
+   "reciter": "fares_abbad",
+   "background": "pb-aurora-trees",
+   "seconds": 32.0,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/021_083-084.mp4"
    }
   }
  },
