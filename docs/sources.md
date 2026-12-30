@@ -104,6 +104,11 @@
   jusqu'à 35,2 s ; la coupe est tombée sur un souffle de « الفجر », l'ayah entendue à 0,62, rien pour YouTube sur 97:1-5).
   Depuis, la fin de la récitation est essayée aussi et gardée quand la dernière ayah y est mieux reconnue (97:5 : 0,97,
   4,5 s) ; des mots qui ne sont pas la sourate la font moins bien reconnaître, ils restent dehors (`find_split`).
+  **Vérifier un passage ne perd plus les vérifications des autres** (2026-12-30, `kept_cuts`) : 87:14-19 est sorti sans
+  version YouTube, « 87:19 pas encore vérifiées », alors que `prepare` la vérifiait chaque nuit depuis le 23 (0,97). En
+  la vérifiant, il déplaçait un peu les coupes de 87:1, 10 et 11 sans les réécouter, et les perdait : 17 ayahs vérifiées
+  contre 19 dans la découpe commitée, qui était donc lue à sa place (`split_path` : la plus vérifiée) et n'a pas 87:19.
+  Depuis, un segment vérifié qu'on ne réécoute pas garde sa coupe, sauf s'il chevauche son voisin.
   **La basmala est aussi vérifiée sur l'enregistrement lui-même, sans reconnaissance**
   (2026-11-11, `surah_audio.stops`, `basmala_break`) : la version YouTube du reel 29:60 par
   Tawfiq As-Sayegh disait « Alif » après sa basmala. Dans son fichier, la basmala finit à

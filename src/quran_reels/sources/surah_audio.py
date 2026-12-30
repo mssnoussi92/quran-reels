@@ -522,6 +522,34 @@ def kept_scores(before: dict, segments: dict, scores: dict[str, float],
     return {k: out[k] for k in labels if k in out}
 
 
+def kept_cuts(before: dict, segments: dict, scores: dict[str, float],
+              check: set[str] | None, labels: list[str]
+              ) -> tuple[dict[str, tuple[float, float]], dict[str, float]]:
+    """The new split with the previous split's checked segments put back where their cuts moved
+    without being checked again: checking one passage of a surah must not lose another one's
+    checks. Not where such a segment would overlap its neighbour of the new split.
+    (Tawfiq As-Sayegh's 87, 2026-12-30: each night 87:19 was checked at last, but the cuts of
+    87:1, 10 and 11 moved; with 17 checked ayahs against the committed split's 19, the new split
+    was never read (split_path), 87:19 stayed « not checked » and YouTube had nothing.)"""
+    segments = {k: tuple(v) for k, v in segments.items()}
+    if check is None:
+        return segments, scores
+    old = {k: tuple(v) for k, v in before.get("segments", {}).items()}
+    back = {k for k, score in before.get("match", {}).items()
+            if k not in scores and k not in check and k in segments and k in old
+            and enough(k, score)}
+    order = [k for k in labels if k in segments]
+    while True:
+        out = {k: old[k] if k in back else segments[k] for k in segments}
+        clash = {k for left, right in pairwise(order) if out[left][1] > out[right][0] + 1e-6
+                 for k in (left, right) if k in back}
+        if not clash:
+            break
+        back -= clash
+    kept = {**scores, **{k: before["match"][k] for k in back}}
+    return out, {k: kept[k] for k in labels if k in kept}
+
+
 class SurahFiles:
     """One file per surah ({surah:03d} in `url`), split into the basmala and the ayahs.
 
@@ -694,6 +722,7 @@ class SurahFiles:
         except SplitError as e:
             raise SystemExit(f"{self.reciter}, surah {surah}: {e}; nothing rendered") from e
         scores = kept_scores(before, segments, scores, check, labels)
+        segments, scores = kept_cuts(before, segments, scores, check, labels)
         print(f"{self.reciter} {surah}: " + ", ".join(
             f"{k} {b - a:.1f} s ({scores[k]:.2f})" for k, (a, b) in segments.items()
             if k in scores), file=sys.stderr)
