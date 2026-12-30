@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-30T14:47:05+00:00",
+ "updated": "2026-12-30T17:50:50+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-30-evening",
+   "kind": "daily",
+   "key": "2026-12-30/evening",
+   "day": "2026-12-30",
+   "time": "19:00",
+   "created": "2026-12-30T17:50:49+00:00",
+   "title": "21:83-84 · Surah Al-Anbya · سورة الأنبياء",
+   "passage": "21:83-84",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1070934606042610/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhlN_WVBffE/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "brouillon, non publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/z0nS6JC250k",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 25/38\nسورة الأنبياء · Surah Al-Anbya (21:83-84)\n\n۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ ﴿٨٣﴾\nفَٱسْتَجَبْنَا لَهُۥ فَكَشَفْنَا مَا بِهِۦ مِن ضُرٍّ ۖ وَءَاتَيْنَـٰهُ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنْ عِندِنَا وَذِكْرَىٰ لِلْعَـٰبِدِينَ ﴿٨٤﴾\n\nRecitation: Fares Abbad · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الأنبياء #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-30-evening-021_083-084.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-30-evening-021_083-084-youtube.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 25/38 · سورة الأنبياء · Surah Al-Anbya (21:83-84)",
+    "description": "آيات الدعاء · Supplications from the Quran · 25/38\nسورة الأنبياء · Surah Al-Anbya (21:83-84)\n\n۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ ﴿٨٣﴾\n83. And [mention] Job, when he called to his Lord, \"Indeed, adversity has touched me, and You are the most merciful of the merciful.\"\n\nفَٱسْتَجَبْنَا لَهُۥ فَكَشَفْنَا مَا بِهِۦ مِن ضُرٍّ ۖ وَءَاتَيْنَـٰهُ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنْ عِندِنَا وَذِكْرَىٰ لِلْعَـٰبِدِينَ ﴿٨٤﴾\n84. So We responded to him and removed what afflicted him of adversity. And We gave him [back] his family and the like thereof with them as mercy from Us and a reminder for the worshippers [of Allāh].\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahAlAnbya #سورة_الأنبياء #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-30-evening-021_083-084-youtube.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-30/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-30",
    "kind": "theme",
