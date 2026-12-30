@@ -3,20 +3,21 @@
  "id": "daily/2026-12-30-morning",
  "stage": "daily",
  "stage_label": "Publié par le calendrier",
- "created": "2026-12-30T08:47:59+00:00",
+ "created": "2026-12-30T11:01:19+00:00",
  "passage": "87:14-19",
  "surah": {
   "en": "Al-A'la",
   "ar": "الأعلى"
  },
  "title": "87:14-19 · Surah Al-A'la · سورة الأعلى",
- "reciter": "Omar Hisham Al-Arabi",
+ "reciter": "Tawfiq As-Sayegh",
  "seconds": null,
  "background": "",
  "platforms": [
   "Facebook",
   "Instagram",
-  "TikTok (brouillon)"
+  "TikTok (brouillon)",
+  "YouTube (à la main)"
  ],
  "issue": {
   "title": "📋 Légendes à copier (TikTok, YouTube)",
@@ -24,24 +25,30 @@
  },
  "video": {
   "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-30-morning-087_014-019.mp4",
-  "youtube": null
+  "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-30-morning-087_014-019-youtube.mp4"
  },
  "frames": [],
  "captions": [
   {
    "label": "Facebook",
-   "text": "سورة الأعلى · Surah Al-A'la (87:14-19)\n\nRecitation: Omar Hisham Al-Arabi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran_words_daily\n\n#QuranWordsDaily #Quran #JuzAmma #SurahAlAla #سورة_الأعلى #القرآن_الكريم #جزء_عم #OmarHisham"
+   "text": "سورة الأعلى · Surah Al-A'la (87:14-19)\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran_words_daily\n\n#QuranWordsDaily #Quran #JuzAmma #SurahAlAla #سورة_الأعلى #القرآن_الكريم #جزء_عم #TawfiqAsSayegh"
   },
   {
    "label": "Instagram",
-   "text": "سورة الأعلى · Surah Al-A'la (87:14-19)\n\nRecitation: Omar Hisham Al-Arabi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran_words_daily\n\n#القرآن_الكريم #سورة_الأعلى #جزء_عم #QuranWordsDaily #Quran\n"
+   "text": "سورة الأعلى · Surah Al-A'la (87:14-19)\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran_words_daily\n\n#القرآن_الكريم #سورة_الأعلى #جزء_عم #QuranWordsDaily #Quran\n"
   },
   {
    "label": "TikTok",
-   "text": "سورة الأعلى · Surah Al-A'la (87:14-19)\n\nقَدْ أَفْلَحَ مَن تَزَكَّىٰ ﴿١٤﴾\nوَذَكَرَ ٱسْمَ رَبِّهِۦ فَصَلَّىٰ ﴿١٥﴾\nبَلْ تُؤْثِرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا ﴿١٦﴾\nوَٱلْـَٔاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ ﴿١٧﴾\nإِنَّ هَـٰذَا لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ ﴿١٨﴾\nصُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ ﴿١٩﴾\n\nRecitation: Omar Hisham Al-Arabi · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الأعلى #جزء_عم #QuranWordsDaily #Quran\n"
+   "text": "سورة الأعلى · Surah Al-A'la (87:14-19)\n\nقَدْ أَفْلَحَ مَن تَزَكَّىٰ ﴿١٤﴾\nوَذَكَرَ ٱسْمَ رَبِّهِۦ فَصَلَّىٰ ﴿١٥﴾\nبَلْ تُؤْثِرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا ﴿١٦﴾\nوَٱلْـَٔاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ ﴿١٧﴾\nإِنَّ هَـٰذَا لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ ﴿١٨﴾\nصُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ ﴿١٩﴾\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran_words_daily\n\n#القرآن_الكريم #سورة_الأعلى #جزء_عم #QuranWordsDaily #Quran\n"
   }
  ],
- "youtube": null,
+ "youtube": {
+  "title": "سورة الأعلى · Surah Al-A'la (87:14-19)",
+  "description": "سورة الأعلى · Surah Al-A'la (87:14-19)\n\nقَدْ أَفْلَحَ مَن تَزَكَّىٰ ﴿١٤﴾\n14. He has certainly succeeded who purifies himself\n\nوَذَكَرَ ٱسْمَ رَبِّهِۦ فَصَلَّىٰ ﴿١٥﴾\n15. And mentions the name of his Lord and prays.\n\nبَلْ تُؤْثِرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا ﴿١٦﴾\n16. But you prefer the worldly life,\n\nوَٱلْـَٔاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ ﴿١٧﴾\n17. While the Hereafter is better and more enduring.\n\nإِنَّ هَـٰذَا لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ ﴿١٨﴾\n18. Indeed, this is in the former scriptures,\n\nصُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ ﴿١٩﴾\n19. The scriptures of Abraham and Moses.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+  "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAlAla #سورة_الأعلى #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+  "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-30-morning-087_014-019-youtube.mp4",
+  "command": "/youtube 2026-12-30/morning"
+ },
  "results": [
   {
    "name": "Facebook",
@@ -52,11 +59,14 @@
    "name": "Instagram",
    "url": "https://www.instagram.com/reel/DhkQWIqKRjd/",
    "label": "publié"
+  },
+  {
+   "name": "YouTube (à la main)",
+   "url": "https://youtube.com/shorts/s3oTH5sAySo",
+   "label": "publié"
   }
  ],
- "notes": [
-  "YouTube : rien pour ce créneau, ne pas y mettre cette vidéo : sur YouTube, toujours Tawfiq As-Sayegh, et il n'est pas prêt pour ce passage."
- ],
+ "notes": [],
  "key": "2026-12-30/morning",
  "day": "2026-12-30",
  "time": "10:00",
