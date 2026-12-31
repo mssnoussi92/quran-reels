@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-31T08:53:34+00:00",
+ "updated": "2026-12-31T14:47:44+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "theme/2026-12-31",
+   "kind": "theme",
+   "key": "theme:2026-12-31",
+   "day": "2026-12-31",
+   "time": "16:00",
+   "created": "2026-12-31T14:47:43+00:00",
+   "title": "God is forgiving… so can I do what I want? · ربنا غفور رحيم… أعمل اللي أنا عايزه؟",
+   "passage": "« سؤال صعب » 3 : ربنا غفور رحيم… أعمل اللي أنا عايزه؟ (15:49 et 15:50)",
+   "label": "God is forgiving… so can I do what I want? · ربنا غفور رحيم… أعمل اللي أنا عايزه؟",
+   "reciter": "",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/2355386075242464/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhneAj0qFDO/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/shorts/uFS-9Wnnoj4",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "",
+   "video": {
+    "tiktok": null
+   },
+   "youtube": {
+    "title": "ربنا غفور رحيم… أعمل اللي أنا عايزه؟ · God is forgiving… so can I do what I want?",
+    "description": "ربنا بيبلّغ عباده إنه الغفور الرحيم (الحجر 49). وفي ناس بتاخدها حجة: أعمل اللي أنا عايزه وأستغفر بعدين. والرد في الآية اللي بعدها على طول (الحجر 50): المغفرة للي يتوب، والعذاب الأليم للي يصرّ.\n\n\"Inform My servants that I am the Forgiving, the Merciful\" (15:49). Some take it as leave to do anything and repent later. The answer is in the very next verse (15:50): forgiveness for those who return, the painful punishment for those who persist.\n\nسؤال صعب · ٣ · A Hard Question · 3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+    "credits": "Quoted:\n• Surah Al-Hijr (15:49) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/15/49\n• Meaning after Al-Tafsir al-Muyassar (15:49) · https://quran.com/15:49/tafsirs/ar-tafsir-muyassar\n• Surah Al-Hijr (15:50) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/15/50\n\nFootage: Pixabay (adege) · Ambience: BigSoundBank (Joseph Sardin)",
+    "hashtags": "#التوبة #القرآن_الكريم #سؤال_صعب #Quran #رحمة_الله",
+    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-sual/sual-short-3-ghafur.mp4",
+    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-sual/sual-short-3-ghafur-cover.jpg",
+    "url": "https://youtube.com/shorts/uFS-9Wnnoj4"
+   },
+   "notes": [],
+   "match": [
+    "theme:sual/short-3"
+   ]
+  },
   {
    "id": "daily/2026-12-31-morning",
    "kind": "daily",
