@@ -2371,6 +2371,62 @@
      "rights_after": null
     }
    }
+  },
+  "2026-12-31": {
+   "label": "« سؤال صعب » 3 : ربنا غفور رحيم… أعمل اللي أنا عايزه؟ (15:49 et 15:50)",
+   "videos": {
+    "facebook": "sual/short-3",
+    "instagram": "sual/short-3",
+    "youtube": "sual/short-3"
+   },
+   "at": "2026-12-31T14:41:20+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2355386075242464",
+     "url": "https://www.facebook.com/reel/2355386075242464/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.1359972550000066,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18010275729009749",
+     "url": "https://www.instagram.com/reel/DhneAj0qFDO/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 92.33249019700003,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "uFS-9Wnnoj4",
+     "url": "https://youtube.com/shorts/uFS-9Wnnoj4",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
