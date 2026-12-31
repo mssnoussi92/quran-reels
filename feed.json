@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-31T14:47:44+00:00",
+ "updated": "2026-12-31T17:47:02+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2026-12-31-evening",
+   "kind": "daily",
+   "key": "2026-12-31/evening",
+   "day": "2026-12-31",
+   "time": "19:00",
+   "created": "2026-12-31T17:47:01+00:00",
+   "title": "21:87-88 · Surah Al-Anbya · سورة الأنبياء",
+   "passage": "21:87-88",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1679442570331774/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/DhnyoTqM20o/",
+     "label": "publié"
+    },
+    {
+     "name": "TikTok (brouillon)",
+     "url": null,
+     "label": "brouillon, non publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/PX7b9GVghX8",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "آيات الدعاء · Supplications from the Quran · 26/38\nسورة الأنبياء · Surah Al-Anbya (21:87-88)\n\nوَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ ﴿٨٧﴾\nفَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَـٰهُ مِنَ ٱلْغَمِّ ۚ وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ ﴿٨٨﴾\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الأنبياء #أدعية_قرآنية #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-31-evening-021_087-088.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-31-evening-021_087-088.mp4"
+   },
+   "youtube": {
+    "title": "آيات الدعاء · Supplications from the Quran · 26/38 · سورة الأنبياء · Surah Al-Anbya (21:87-88)",
+    "description": "آيات الدعاء · Supplications from the Quran · 26/38\nسورة الأنبياء · Surah Al-Anbya (21:87-88)\n\nوَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ ﴿٨٧﴾\n87. And [mention] the man of the fish [i.e., Jonah], when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\"\n\nفَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَـٰهُ مِنَ ٱلْغَمِّ ۚ وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ ﴿٨٨﴾\n88. So We responded to him and saved him from the distress. And thus do We save the believers.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahAlAnbya #سورة_الأنبياء #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-31-evening-021_087-088.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2026-12-31/evening"
+   ]
+  },
   {
    "id": "theme/2026-12-31",
    "kind": "theme",
