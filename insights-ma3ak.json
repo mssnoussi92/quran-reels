@@ -1820,7 +1820,7 @@
      }
     }
    },
-   "seen": "2026-12-31T02:05:58+00:00",
+   "seen": "2027-01-01T02:00:59+00:00",
    "platform": "facebook",
    "id": "1784222743710097",
    "url": "https://www.facebook.com/reel/1784222743710097/",
@@ -1949,7 +1949,7 @@
      }
     }
    },
-   "seen": "2026-12-31T02:05:58+00:00",
+   "seen": "2027-01-01T02:00:59+00:00",
    "platform": "instagram",
    "id": "18121059301998574",
    "url": "https://www.instagram.com/reel/DgQI6pmNhPW/",
@@ -2136,6 +2136,10 @@
    "2026-12-31": {
     "followers_count": 42,
     "fan_count": 42
+   },
+   "2027-01-01": {
+    "followers_count": 43,
+    "fan_count": 43
    }
   },
   "instagram": {
@@ -2306,6 +2310,10 @@
    "2026-12-31": {
     "followers_count": 3,
     "media_count": 10
+   },
+   "2027-01-01": {
+    "followers_count": 3,
+    "media_count": 10
    }
   }
  },
@@ -2316,15 +2324,6 @@
  },
  "manual": [],
  "runs": [
-  {
-   "at": "2026-12-02T02:12:08+00:00",
-   "calls": 13,
-   "usage": 0,
-   "read": 8,
-   "stopped": "",
-   "errors": [],
-   "notes": []
-  },
   {
    "at": "2026-12-03T01:55:31+00:00",
    "calls": 11,
@@ -2585,9 +2584,18 @@
    "stopped": "",
    "errors": [],
    "notes": []
+  },
+  {
+   "at": "2027-01-01T02:00:59+00:00",
+   "calls": 5,
+   "usage": 0,
+   "read": 0,
+   "stopped": "",
+   "errors": [],
+   "notes": []
   }
  ],
  "version": 2,
- "listed": "2026-12-31T02:05:58+00:00",
- "updated": "2026-12-31T02:05:58+00:00"
+ "listed": "2027-01-01T02:00:59+00:00",
+ "updated": "2027-01-01T02:00:59+00:00"
 }
