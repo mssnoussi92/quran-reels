@@ -2427,6 +2427,62 @@
      "rights_after": null
     }
    }
+  },
+  "2027-01-01": {
+   "label": "« لاحظت الفرق؟ » 3 : la justice (4:135 et 5:8)",
+   "videos": {
+    "facebook": "farq/short-3",
+    "instagram": "farq/short-3",
+    "youtube": "farq/short-3"
+   },
+   "at": "2027-01-01T14:41:21+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "1057239393386862",
+     "url": "https://www.facebook.com/reel/1057239393386862/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.13854778200004603,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18111416687001880",
+     "url": "https://www.instagram.com/reel/DhqCw8_BY49/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 31.788653820000036,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "dHeFNDLwEQ8",
+     "url": "https://youtube.com/shorts/dHeFNDLwEQ8",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
