@@ -77,7 +77,8 @@
     "dua/18:10-10",
     "dua/20:25-28",
     "dua/21:83-84",
-    "dua/21:87-88"
+    "dua/21:87-88",
+    "dua/21:89-90"
    ]
   },
   "kahf-first-ten": {
@@ -2950,6 +2951,48 @@
    "youtube": {
     "reciter": "sayegh",
     "video": "youtube/018_027-028.mp4"
+   }
+  },
+  "2027-01-01/evening": {
+   "queue": "themes",
+   "item": "dua/21:89-90",
+   "passage": "21:89-90",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "2046099272702923",
+     "url": "https://www.facebook.com/reel/2046099272702923/",
+     "error": null,
+     "at": "2027-01-01T17:48:48+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18162131608524611",
+     "url": "https://www.instagram.com/reel/DhqXp38hayy/",
+     "error": null,
+     "at": "2027-01-01T17:48:48+00:00"
+    },
+    "tiktok": {
+     "status": "draft",
+     "id": "v_inbox_file~v2.7725897245488367638",
+     "url": null,
+     "error": null,
+     "at": "2027-01-01T17:48:48+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "8GWZUozq0ZY",
+     "url": "https://youtube.com/shorts/8GWZUozq0ZY",
+     "error": null,
+     "at": "2027-01-01T17:52:31+00:00"
+    }
+   },
+   "reciter": "minshawi",
+   "background": "pb-autumn-birches",
+   "seconds": 42.4,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/021_089-090.mp4"
    }
   }
  },
