@@ -1,0 +1,45 @@
+{
+ "kind": "theme",
+ "id": "theme/2027-01-01",
+ "created": "2027-01-01T14:46:07+00:00",
+ "key": "theme:2027-01-01",
+ "day": "2027-01-01",
+ "time": "16:00",
+ "title": "The same words… in reverse · نفس الكلمات… بالمقلوب",
+ "passage": "« لاحظت الفرق؟ » 3 : la justice (4:135 et 5:8)",
+ "label": "The same words… in reverse · نفس الكلمات… بالمقلوب",
+ "results": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/reel/1057239393386862/",
+   "label": "publié"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/reel/DhqCw8_BY49/",
+   "label": "publié"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://youtube.com/shorts/dHeFNDLwEQ8",
+   "label": "publié"
+  }
+ ],
+ "tiktok": "",
+ "video": {
+  "tiktok": null
+ },
+ "youtube": {
+  "title": "نفس الكلمات… بالمقلوب · The same words… in reverse",
+  "description": "نفس الكلمات بالمقلوب في آيتين: العدل حتى على نفسك واللي بتحبهم، والعدل حتى مع اللي بتكرهه. العدل مش على مزاجك.\n\nThe same words in reverse order, in two verses: justice even against yourself and those you love, and justice even toward someone you dislike.\n\nلاحظت الفرق؟ · ٣ · Did You Notice the Difference? · 3\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
+  "credits": "Quoted:\n• Surah An-Nisa (4:135) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/4/135\n• Surah Al-Ma'idah (5:8) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/5/8\n• Meaning after Tafsir as-Sa'di (4:135) · https://quran.com/4:135/tafsirs/ar-tafseer-al-saddi\n• Meaning after Tafsir as-Sa'di (5:8) · https://quran.com/5:8/tafsirs/ar-tafseer-al-saddi\n\nAmbience: BigSoundBank (Joseph Sardin)",
+  "hashtags": "#العدل #القرآن_الكريم #لاحظت_الفرق #Quran #تدبر_القرآن",
+  "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-farq/farq-short-3-qist.mp4",
+  "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-farq/farq-short-3-qist-cover.jpg",
+  "url": "https://youtube.com/shorts/dHeFNDLwEQ8"
+ },
+ "match": [
+  "theme:farq/short-3"
+ ],
+ "notes": []
+}
