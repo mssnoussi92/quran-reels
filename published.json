@@ -38,7 +38,8 @@
     "juz-amma/88:17-26",
     "juz-amma/87:1-13",
     "juz-amma/87:14-19",
-    "juz-amma/86:1-10"
+    "juz-amma/86:1-10",
+    "juz-amma/86:11-17"
    ]
   },
   "themes": {
@@ -2994,6 +2995,37 @@
     "reciter": "sayegh",
     "video": "youtube/021_089-090.mp4"
    }
+  },
+  "2027-01-02/morning": {
+   "queue": "reading",
+   "item": "juz-amma/86:11-17",
+   "passage": "86:11-17",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1508142368116490",
+     "url": "https://www.facebook.com/reel/1508142368116490/",
+     "error": null,
+     "at": "2027-01-02T08:46:58+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18091851434526108",
+     "url": "https://www.instagram.com/reel/Dhr-oO1ggaB/",
+     "error": null,
+     "at": "2027-01-02T08:46:58+00:00"
+    },
+    "youtube": {
+     "status": "published",
+     "id": "EM4Rh_gTms4",
+     "url": "https://youtube.com/shorts/EM4Rh_gTms4",
+     "error": null,
+     "at": "2027-01-02T08:47:30+00:00"
+    }
+   },
+   "reciter": "sayegh",
+   "background": "mountains-clouds",
+   "seconds": 24.2
   }
  },
  "removed": [
