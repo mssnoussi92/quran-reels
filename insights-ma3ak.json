@@ -2140,6 +2140,10 @@
    "2027-01-01": {
     "followers_count": 43,
     "fan_count": 43
+   },
+   "2027-01-02": {
+    "followers_count": 43,
+    "fan_count": 43
    }
   },
   "instagram": {
@@ -2314,6 +2318,10 @@
    "2027-01-01": {
     "followers_count": 3,
     "media_count": 10
+   },
+   "2027-01-02": {
+    "followers_count": 3,
+    "media_count": 10
    }
   }
  },
@@ -2324,15 +2332,6 @@
  },
  "manual": [],
  "runs": [
-  {
-   "at": "2026-12-03T01:55:31+00:00",
-   "calls": 11,
-   "usage": 0,
-   "read": 6,
-   "stopped": "",
-   "errors": [],
-   "notes": []
-  },
   {
    "at": "2026-12-04T01:53:23+00:00",
    "calls": 9,
@@ -2593,9 +2592,18 @@
    "stopped": "",
    "errors": [],
    "notes": []
+  },
+  {
+   "at": "2027-01-02T02:06:34+00:00",
+   "calls": 5,
+   "usage": 0,
+   "read": 0,
+   "stopped": "",
+   "errors": [],
+   "notes": []
   }
  ],
  "version": 2,
- "listed": "2027-01-01T02:00:59+00:00",
- "updated": "2027-01-01T02:00:59+00:00"
+ "listed": "2027-01-02T02:06:34+00:00",
+ "updated": "2027-01-02T02:06:34+00:00"
 }
