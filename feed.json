@@ -1,7 +1,53 @@
 {
- "updated": "2027-01-01T17:53:02+00:00",
+ "updated": "2027-01-02T08:47:36+00:00",
  "days": 14,
  "entries": [
+  {
+   "id": "daily/2027-01-02-morning",
+   "kind": "daily",
+   "key": "2027-01-02/morning",
+   "day": "2027-01-02",
+   "time": "10:00",
+   "created": "2027-01-02T08:47:35+00:00",
+   "title": "86:11-17 · Surah At-Tariq · سورة الطارق",
+   "passage": "86:11-17",
+   "label": "",
+   "reciter": "Tawfiq As-Sayegh",
+   "results": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/reel/1508142368116490/",
+     "label": "publié"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/reel/Dhr-oO1ggaB/",
+     "label": "publié"
+    },
+    {
+     "name": "YouTube (à la main)",
+     "url": "https://youtube.com/shorts/EM4Rh_gTms4",
+     "label": "publié"
+    }
+   ],
+   "tiktok": "سورة الطارق · Surah At-Tariq (86:11-17)\n\nوَٱلسَّمَآءِ ذَاتِ ٱلرَّجْعِ ﴿١١﴾\nوَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ ﴿١٢﴾\nإِنَّهُۥ لَقَوْلٌ فَصْلٌ ﴿١٣﴾\nوَمَا هُوَ بِٱلْهَزْلِ ﴿١٤﴾\nإِنَّهُمْ يَكِيدُونَ كَيْدًا ﴿١٥﴾\nوَأَكِيدُ كَيْدًا ﴿١٦﴾\nفَمَهِّلِ ٱلْكَـٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا ﴿١٧﴾\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الطارق #جزء_عم #QuranWordsDaily #Quran\n",
+   "video": {
+    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2027-01-02-morning-086_011-017.mp4",
+    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2027-01-02-morning-086_011-017.mp4"
+   },
+   "youtube": {
+    "title": "سورة الطارق · Surah At-Tariq (86:11-17)",
+    "description": "سورة الطارق · Surah At-Tariq (86:11-17)\n\nوَٱلسَّمَآءِ ذَاتِ ٱلرَّجْعِ ﴿١١﴾\n11. By the sky which sends back\n\nوَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ ﴿١٢﴾\n12. And [by] the earth which splits,\n\nإِنَّهُۥ لَقَوْلٌ فَصْلٌ ﴿١٣﴾\n13. Indeed, it [i.e., the Qur’ān] is a decisive statement,\n\nوَمَا هُوَ بِٱلْهَزْلِ ﴿١٤﴾\n14. And it is not amusement.\n\nإِنَّهُمْ يَكِيدُونَ كَيْدًا ﴿١٥﴾\n15. Indeed, they are planning a plan,\n\nوَأَكِيدُ كَيْدًا ﴿١٦﴾\n16. But I am planning a plan.\n\nفَمَهِّلِ ٱلْكَـٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا ﴿١٧﴾\n17. So allow time for the disbelievers. Leave them awhile.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
+    "credits": "",
+    "hashtags": "#QuranWordsDaily #Quran #JuzAmma #SurahAtTariq #سورة_الطارق #القرآن_الكريم #جزء_عم #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
+    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2027-01-02-morning-086_011-017.mp4",
+    "thumbnail": ""
+   },
+   "notes": [],
+   "match": [
+    "slot:2027-01-02/morning"
+   ]
+  },
   {
    "id": "daily/2027-01-01-evening",
    "kind": "daily",
@@ -2134,149 +2180,6 @@
    "notes": [],
    "match": [
     "theme:nas/short-5"
-   ]
-  },
-  {
-   "id": "daily/2026-12-18-evening",
-   "kind": "daily",
-   "key": "2026-12-18/evening",
-   "day": "2026-12-18",
-   "time": "18:00",
-   "created": "2026-12-18T16:51:31+00:00",
-   "title": "3:190-191 · Surah Ali 'Imran · سورة آل عمران",
-   "passage": "3:190-191",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/1623170509497850/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DhGNiDTvaNO/",
-     "label": "publié"
-    },
-    {
-     "name": "TikTok (brouillon)",
-     "url": null,
-     "label": "brouillon, non publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/EoSGQJ6fI8s",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "آيات الدعاء · Supplications from the Quran · 13/38\nسورة آل عمران · Surah Ali 'Imran (3:190-191)\n\nإِنَّ فِى خَلْقِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَـٰفِ ٱلَّيْلِ وَٱلنَّهَارِ لَـَٔايَـٰتٍ لِّأُو۟لِى ٱلْأَلْبَـٰبِ ﴿١٩٠﴾\nٱلَّذِينَ يَذْكُرُونَ ٱللَّهَ قِيَـٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِى خَلْقِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَـٰذَا بَـٰطِلًا سُبْحَـٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ﴿١٩١﴾\n\nRecitation: Fares Abbad · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_آل_عمران #أدعية_قرآنية #QuranWordsDaily #Quran\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-18-evening-003_190-191.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-18-evening-003_190-191-youtube.mp4"
-   },
-   "youtube": {
-    "title": "آيات الدعاء · Supplications from the Quran · 13/38 · سورة آل عمران · Surah Ali 'Imran (3:190-191)",
-    "description": "آيات الدعاء · Supplications from the Quran · 13/38\nسورة آل عمران · Surah Ali 'Imran (3:190-191)\n\nإِنَّ فِى خَلْقِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَـٰفِ ٱلَّيْلِ وَٱلنَّهَارِ لَـَٔايَـٰتٍ لِّأُو۟لِى ٱلْأَلْبَـٰبِ ﴿١٩٠﴾\n190. Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding -\n\nٱلَّذِينَ يَذْكُرُونَ ٱللَّهَ قِيَـٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِى خَلْقِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَـٰذَا بَـٰطِلًا سُبْحَـٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ﴿١٩١﴾\n191. Who remember Allāh while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire.\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #Dua #SurahAliImran #سورة_آل_عمران #القرآن_الكريم #أدعية_قرآنية #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-18-evening-003_190-191-youtube.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-12-18/evening"
-   ]
-  },
-  {
-   "id": "theme/2026-12-18",
-   "kind": "theme",
-   "key": "theme:2026-12-18",
-   "day": "2026-12-18",
-   "time": "16:00",
-   "created": "2026-12-18T14:46:14+00:00",
-   "title": "Two words swapped places… why? · كلمتين اتبدّلوا… ليه؟",
-   "passage": "« لاحظت الفرق؟ » 1 : le rizq (6:151 et 17:31)",
-   "label": "Two words swapped places… why? · كلمتين اتبدّلوا… ليه؟",
-   "reciter": "",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/2179947733399438/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DhF_qBMg5Ra/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/shorts/98mBFlneihc",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "",
-   "video": {
-    "tiktok": null
-   },
-   "youtube": {
-    "title": "كلمتين اتبدّلوا… ليه؟ · Two words swapped places… why?",
-    "description": "آيتين تقريبًا نفس الكلام، بس كلمتين بدّلوا مكانهم. في الأولى الفقر موجود، فطمّنك إنت الأول؛ وفي التانية الخوف من فقر جاي، فطمّنك عليهم هما الأول. رزقهم على ربنا.\n\nTwo verses, almost the same words: 'We provide for you and them' and 'We provide for them and you'. In the first, poverty is already there; in the second, it is feared. Their provision is on God.\n\nلاحظت الفرق؟ · ١ · Did You Notice the Difference? · 1\n\nصوت الراوي مولَّد بالذكاء الاصطناعي · AI-generated voice (Gemini TTS, Egyptian Arabic)\n\n@quran_words_daily",
-    "credits": "Quoted:\n• Surah Al-An'am (6:151) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/6/151\n• Surah Al-Isra (17:31) · Recitation: Tawfiq As-Sayegh · Translation: Saheeh International · https://quran.com/17/31\n• Meaning after Tafsir Ibn Kathir (6:151) · https://quran.com/6:151/tafsirs/ar-tafsir-ibn-kathir\n• Meaning after Tafsir Ibn Kathir (17:31) · https://quran.com/17:31/tafsirs/ar-tafsir-ibn-kathir\n\nAmbience: BigSoundBank (Joseph Sardin)",
-    "hashtags": "#الرزق #القرآن_الكريم #لاحظت_الفرق #Quran #تدبر_القرآن",
-    "file": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-farq/farq-short-1-rizq.mp4",
-    "thumbnail": "https://github.com/mssnoussi92/quran-themes-demo/releases/download/page-farq/farq-short-1-rizq-cover.jpg",
-    "url": "https://youtube.com/shorts/98mBFlneihc"
-   },
-   "notes": [],
-   "match": [
-    "theme:farq/short-1"
-   ]
-  },
-  {
-   "id": "daily/2026-12-18-morning",
-   "kind": "daily",
-   "key": "2026-12-18/morning",
-   "day": "2026-12-18",
-   "time": "10:00",
-   "created": "2026-12-18T08:48:56+00:00",
-   "title": "18:22-22 · Surah Al-Kahf · سورة الكهف",
-   "passage": "18:22-22",
-   "label": "",
-   "reciter": "Tawfiq As-Sayegh",
-   "results": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/reel/2608522082926499/",
-     "label": "publié"
-    },
-    {
-     "name": "Instagram",
-     "url": "https://www.instagram.com/reel/DhFW0PoyHv9/",
-     "label": "publié"
-    },
-    {
-     "name": "YouTube (à la main)",
-     "url": "https://youtube.com/shorts/ZNsOPKDCrhU",
-     "label": "publié"
-    }
-   ],
-   "tiktok": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 6/36\nسورة الكهف · Surah Al-Kahf (18:22)\n\nسَيَقُولُونَ ثَلَـٰثَةٌ رَّابِعُهُمْ كَلْبُهُمْ وَيَقُولُونَ خَمْسَةٌ سَادِسُهُمْ كَلْبُهُمْ رَجْمًۢا بِٱلْغَيْبِ ۖ وَيَقُولُونَ سَبْعَةٌ وَثَامِنُهُمْ كَلْبُهُمْ ۚ قُل رَّبِّىٓ أَعْلَمُ بِعِدَّتِهِم مَّا يَعْلَمُهُمْ إِلَّا قَلِيلٌ ۗ فَلَا تُمَارِ فِيهِمْ إِلَّا مِرَآءً ظَـٰهِرًا وَلَا تَسْتَفْتِ فِيهِم مِّنْهُمْ أَحَدًا ﴿٢٢﴾\n\nRecitation: Tawfiq As-Sayegh · Translation: Sahih International · Word meanings: Tafsir al-Muyassar, King Fahd Complex\n\n@quran.words.daily\n\n#القرآن_الكريم #سورة_الكهف #يوم_الجمعة #QuranWordsDaily #Quran\n",
-   "video": {
-    "full": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-18-morning-018_022-022.mp4",
-    "youtube": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-18-morning-018_022-022.mp4"
-   },
-   "youtube": {
-    "title": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 6/36 · سورة الكهف · Surah Al-Kahf (18:22)",
-    "description": "سورة الكهف يوم الجمعة · Surah Al-Kahf on Friday · 6/36\nسورة الكهف · Surah Al-Kahf (18:22)\n\nسَيَقُولُونَ ثَلَـٰثَةٌ رَّابِعُهُمْ كَلْبُهُمْ وَيَقُولُونَ خَمْسَةٌ سَادِسُهُمْ كَلْبُهُمْ رَجْمًۢا بِٱلْغَيْبِ ۖ وَيَقُولُونَ سَبْعَةٌ وَثَامِنُهُمْ كَلْبُهُمْ ۚ قُل رَّبِّىٓ أَعْلَمُ بِعِدَّتِهِم مَّا يَعْلَمُهُمْ إِلَّا قَلِيلٌ ۗ فَلَا تُمَارِ فِيهِمْ إِلَّا مِرَآءً ظَـٰهِرًا وَلَا تَسْتَفْتِ فِيهِم مِّنْهُمْ أَحَدًا ﴿٢٢﴾\n22. They [i.e., people] will say there were three, the fourth of them being their dog; and they will say there were five, the sixth of them being their dog - guessing at the unseen; and they will say there were seven, and the eighth of them was their dog. Say, [O Muḥammad], \"My Lord is most knowing of their number. None knows them except a few. So do not argue about them except with an obvious argument and do not inquire about them among [the speculators] from anyone.\"\n\nRecitation: Tawfiq As-Sayegh\nTranslation: Sahih International\nWord meanings: التفسير الميسر، مجمع الملك فهد\n\n@quran_words_daily\n",
-    "credits": "",
-    "hashtags": "#QuranWordsDaily #Quran #Jumuah #SurahAlKahf #سورة_الكهف #القرآن_الكريم #يوم_الجمعة #TawfiqAsSayegh #توفيق_الصايغ #تفسير_القرآن #التفسير_الميسر",
-    "file": "https://github.com/mssnoussi92/quran-reels/releases/download/reels/2026-12-18-morning-018_022-022.mp4",
-    "thumbnail": ""
-   },
-   "notes": [],
-   "match": [
-    "slot:2026-12-18/morning"
    ]
   }
  ]
