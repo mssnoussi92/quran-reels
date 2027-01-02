@@ -2483,6 +2483,62 @@
      "rights_after": null
     }
    }
+  },
+  "2027-01-02": {
+   "label": "« أعطى كل شيء خلقه » 1 : إنت نحلة ولا دبّانة؟! (l'abeille en argile, 16:68)",
+   "videos": {
+    "facebook": "khalq/short-1",
+    "instagram": "khalq/short-1",
+    "youtube": "khalq/short-1"
+   },
+   "at": "2027-01-02T14:41:11+00:00",
+   "results": {
+    "facebook": {
+     "platform": "facebook",
+     "status": "published",
+     "remote_id": "2245297476063952",
+     "url": "https://www.facebook.com/reel/2245297476063952/",
+     "error": null,
+     "rights": {
+      "platform": "facebook",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 0.21807744399998796,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "instagram": {
+     "platform": "instagram",
+     "status": "published",
+     "remote_id": "18131123635694686",
+     "url": "https://www.instagram.com/reel/DhsnlbOpYam/",
+     "error": null,
+     "rights": {
+      "platform": "instagram",
+      "status": "complete",
+      "matches_found": false,
+      "matches": [],
+      "detail": "",
+      "seconds": 32.18949334299998,
+      "clear": true,
+      "summary": "aucune correspondance"
+     },
+     "rights_after": null
+    },
+    "youtube": {
+     "platform": "youtube",
+     "status": "published",
+     "remote_id": "GT6IPMF1U60",
+     "url": "https://youtube.com/shorts/GT6IPMF1U60",
+     "error": null,
+     "rights": null,
+     "rights_after": null
+    }
+   }
   }
  }
 }
