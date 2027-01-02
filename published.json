@@ -3055,11 +3055,11 @@
      "at": "2027-01-02T17:45:03+00:00"
     },
     "youtube": {
-     "status": "blocked",
-     "id": null,
-     "url": null,
-     "error": "droits (Meta) : facebook : aucune correspondance ; instagram : vérification non terminée après 606 s — pas mise sur YouTube",
-     "at": "2027-01-02T17:56:41+00:00"
+     "status": "published",
+     "id": "ipiQavks4TQ",
+     "url": "https://youtube.com/shorts/ipiQavks4TQ",
+     "error": null,
+     "at": "2027-01-02T18:02:28+00:00"
     }
    },
    "reciter": "fares_abbad",
