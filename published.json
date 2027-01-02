@@ -79,7 +79,8 @@
     "dua/20:25-28",
     "dua/21:83-84",
     "dua/21:87-88",
-    "dua/21:89-90"
+    "dua/21:89-90",
+    "dua/23:97-98"
    ]
   },
   "kahf-first-ten": {
@@ -3026,6 +3027,48 @@
    "reciter": "sayegh",
    "background": "mountains-clouds",
    "seconds": 24.2
+  },
+  "2027-01-02/evening": {
+   "queue": "themes",
+   "item": "dua/23:97-98",
+   "passage": "23:97-98",
+   "results": {
+    "facebook": {
+     "status": "published",
+     "id": "1273796902271027",
+     "url": "https://www.facebook.com/reel/1273796902271027/",
+     "error": null,
+     "at": "2027-01-02T17:45:03+00:00"
+    },
+    "instagram": {
+     "status": "published",
+     "id": "18189106906427147",
+     "url": "https://www.instagram.com/reel/Dhs8KfAMjow/",
+     "error": null,
+     "at": "2027-01-02T17:45:03+00:00"
+    },
+    "tiktok": {
+     "status": "draft",
+     "id": "v_inbox_file~v2.7726267412823410710",
+     "url": null,
+     "error": null,
+     "at": "2027-01-02T17:45:03+00:00"
+    },
+    "youtube": {
+     "status": "blocked",
+     "id": null,
+     "url": null,
+     "error": "droits (Meta) : facebook : aucune correspondance ; instagram : vérification non terminée après 606 s — pas mise sur YouTube",
+     "at": "2027-01-02T17:56:41+00:00"
+    }
+   },
+   "reciter": "fares_abbad",
+   "background": "pb-aurora-trees",
+   "seconds": 13.7,
+   "youtube": {
+    "reciter": "sayegh",
+    "video": "youtube/023_097-098.mp4"
+   }
   }
  },
  "removed": [
