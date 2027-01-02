@@ -3,7 +3,7 @@
  "id": "daily/2027-01-02-evening",
  "stage": "daily",
  "stage_label": "Publié par le calendrier",
- "created": "2027-01-02T17:56:59+00:00",
+ "created": "2027-01-02T18:02:40+00:00",
  "passage": "23:97-98",
  "surah": {
   "en": "Al-Mu'minun",
@@ -67,8 +67,8 @@
   },
   {
    "name": "YouTube (à la main)",
-   "url": null,
-   "label": "non publié (droits)"
+   "url": "https://youtube.com/shorts/ipiQavks4TQ",
+   "label": "publié"
   }
  ],
  "notes": [],
